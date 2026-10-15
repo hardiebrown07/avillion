@@ -1,8 +1,11 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import Icon from './Icon.svelte';
-	import packs from '$lib/packs.json';
+	import allPacks from '$lib/packs.json';
 	import { loadRun, runKey } from '$lib/client/state';
+
+	// A pack with no content yet (partial content builds) is hidden rather than linking to a 404.
+	const packs = allPacks.filter((p) => p.count > 0);
 
 	type Progress = { cleared: number; answered: number; done: boolean };
 	let progress: Record<string, Progress | null> = $state({});
