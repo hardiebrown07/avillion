@@ -7,14 +7,26 @@ import { readFileSync, readdirSync, writeFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 
 const RAW = process.argv.includes('--fixtures') ? 'content/fixtures' : 'content/raw';
-const DAILY_DOMAINS = ['airliners', 'airlines', 'airports', 'military', 'industry', 'history', 'flightdeck'];
+/**
+ * The seven daily slots. Each flight takes one prompt per slot; a slot with several domains spreads
+ * them evenly over the days (so military and supersonic alternate, etc.).
+ */
+const DAILY_SLOTS = [
+	['airliners'],
+	['airlines', 'airline-ops'],
+	['airports'],
+	['routes'],
+	['incidents'],
+	['military', 'supersonic'],
+	['history', 'industry']
+];
 const PACKS = [
 	{ id: 'warbirds', domain: 'pack-warbirds', name: 'WWII Warbirds', blurb: 'Spitfires, Mustangs, Zeros and the engines that powered them.' },
 	{ id: 'airlines-iata', domain: 'pack-airlines-iata', name: 'Airlines & IATA', blurb: 'Three-letter codes, hub carriers and the airlines behind them.' },
 	{ id: 'supersonic', domain: 'pack-supersonic', name: 'Experimental & Supersonic', blurb: 'Mach 3 spy planes, X-planes and the race past the sound barrier.' }
 ];
-/** Prompts per daily domain held back for Unlimited Climb (never appear as a daily). */
-const RESERVE_PER_DOMAIN = RAW === 'content/raw' ? 10 : 0;
+/** Prompts per daily slot held back for Unlimited Climb (never appear as a daily). */
+const RESERVE_PER_SLOT = RAW === 'content/raw' ? 10 : 0;
 const PER_FLIGHT = 7;
 
 function mulberry32(seed) {
@@ -55,31 +67,36 @@ const addPrompt = (p) => {
 	};
 };
 
-// Daily schedule: one prompt per domain per day (seven domains → seven prompts), easiest first.
+// Daily schedule: one prompt per slot per day (seven slots → seven prompts), easiest first.
 const queues = new Map();
 const reserve = [];
-for (const d of DAILY_DOMAINS) {
-	const list = byDomain.get(d);
-	if (!list?.length) {
-		console.warn(`! no content for daily domain "${d}"`);
-		continue;
+DAILY_SLOTS.forEach((domains, slot) => {
+	// Each domain is shuffled, then the domains are spread evenly through the slot's queue.
+	const spread = [];
+	for (const d of domains) {
+		const list = byDomain.get(d);
+		if (!list?.length) {
+			console.warn(`! no content for daily domain "${d}"`);
+			continue;
+		}
+		list.forEach(addPrompt);
+		shuffle(list.map((p) => p.id), `v1:${d}`).forEach((id, i, all) => spread.push({ id, at: (i + 0.5) / all.length }));
 	}
-	list.forEach(addPrompt);
-	const shuffled = shuffle(list.map((p) => p.id), `v1:${d}`);
-	const keep = Math.max(0, shuffled.length - RESERVE_PER_DOMAIN);
-	queues.set(d, shuffled.slice(0, keep));
-	reserve.push(...shuffled.slice(keep));
-}
+	if (!spread.length) return;
+	const queue = spread.sort((a, b) => a.at - b.at).map((x) => x.id);
+	const keep = Math.max(0, queue.length - RESERVE_PER_SLOT);
+	queues.set(slot, queue.slice(0, keep));
+	reserve.push(...queue.slice(keep));
+});
 
 const schedule = [];
 for (let day = 0; ; day++) {
-	const order = shuffle([...queues.keys()], `day:${day}`);
 	const picks = [];
-	for (const d of order) if (queues.get(d).length) picks.push(queues.get(d).shift());
-	// A short domain ran out: top up from whichever domains still have the most left.
+	for (const q of queues.values()) if (q.length) picks.push(q.shift());
+	// A short slot ran out: top up from whichever slots still have the most left.
 	while (picks.length < PER_FLIGHT) {
 		const [d] = [...queues.entries()].sort((a, b) => b[1].length - a[1].length)[0] ?? [];
-		if (!d || !queues.get(d).length) break;
+		if (d === undefined || !queues.get(d).length) break;
 		picks.push(queues.get(d).shift());
 	}
 	if (picks.length < PER_FLIGHT) break;
@@ -94,6 +111,9 @@ for (const pack of PACKS) {
 	list.forEach(addPrompt);
 	packs.push({ ...pack, promptIds: list.map((p) => p.id) });
 }
+
+const used = new Set([...DAILY_SLOTS.flat(), ...PACKS.map((p) => p.domain)]);
+for (const d of byDomain.keys()) if (!used.has(d)) console.warn(`! domain "${d}" is not in any daily slot or pack; skipped`);
 
 if (schedule.length === 0) throw new Error('Not enough content to build a single flight.');
 

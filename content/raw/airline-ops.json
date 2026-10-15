@@ -1,0 +1,1955 @@
+{
+	"domain": "airline-ops",
+	"prompts": [
+		{
+			"id": "airline-ops-ground-vehicle",
+			"text": "Name an airport ground support vehicle",
+			"kind": "vehicle",
+			"difficulty": 1,
+			"answers": [
+				{
+					"id": "pushback-tug",
+					"name": "Pushback tug",
+					"aliases": [
+						"tug",
+						"pushback tractor",
+						"aircraft tug",
+						"towbarless tug",
+						"tow tractor",
+						"pushback",
+						"tow truck",
+						"aircraft tractor",
+						"tug truck",
+						"Pushback tugs",
+						"tugs",
+						"pushback tractors",
+						"aircraft tugs",
+						"towbarless tugs",
+						"tow tractors",
+						"pushbacks",
+						"tow trucks",
+						"aircraft tractors",
+						"tug trucks"
+					],
+					"p": 0.177
+				},
+				{
+					"id": "fuel-truck",
+					"name": "Fuel truck",
+					"aliases": [
+						"refueler",
+						"refueller",
+						"fuel tanker",
+						"tanker",
+						"bowser",
+						"fuel bowser",
+						"hydrant dispenser",
+						"hydrant cart",
+						"fuel servicer",
+						"refuelling truck",
+						"fuel bowser truck",
+						"Fuel trucks",
+						"refuelers",
+						"refuellers",
+						"fuel tankers",
+						"tankers",
+						"bowsers",
+						"fuel bowsers",
+						"hydrant dispensers",
+						"hydrant carts",
+						"fuel servicers",
+						"refuelling trucks",
+						"fuel bowser trucks"
+					],
+					"p": 0.157
+				},
+				{
+					"id": "baggage-tractor",
+					"name": "Baggage tractor",
+					"aliases": [
+						"baggage tug",
+						"bag tug",
+						"luggage tractor",
+						"luggage tug",
+						"tractor",
+						"baggage car",
+						"tow motor",
+						"tug and trailers",
+						"Baggage tractors",
+						"baggage tugs",
+						"bag tugs",
+						"luggage tractors",
+						"luggage tugs",
+						"tractors",
+						"baggage cars",
+						"tow motors"
+					],
+					"p": 0.118
+				},
+				{
+					"id": "fire-truck",
+					"name": "Fire truck",
+					"aliases": [
+						"fire engine",
+						"crash tender",
+						"fire tender",
+						"arff truck",
+						"arff vehicle",
+						"rescue and firefighting vehicle",
+						"Fire trucks",
+						"fire engines",
+						"crash tenders",
+						"fire tenders",
+						"arff trucks",
+						"arff vehicles",
+						"rescue and firefighting vehicles"
+					],
+					"p": 0.079
+				},
+				{
+					"id": "catering-truck",
+					"name": "Catering truck",
+					"aliases": [
+						"catering lorry",
+						"catering vehicle",
+						"catering hi-loader",
+						"catering high loader",
+						"Catering trucks",
+						"catering lorries",
+						"catering vehicles",
+						"catering hi-loaders",
+						"catering high loaders"
+					],
+					"p": 0.069
+				},
+				{
+					"id": "belt-loader",
+					"name": "Belt loader",
+					"aliases": [
+						"conveyor belt",
+						"baggage conveyor",
+						"conveyor",
+						"belt loader truck",
+						"conveyor belt loader",
+						"Belt loaders",
+						"conveyor belts",
+						"baggage conveyors",
+						"conveyors",
+						"belt loader trucks",
+						"conveyor belt loaders"
+					],
+					"p": 0.059
+				},
+				{
+					"id": "passenger-stairs",
+					"name": "Passenger stairs",
+					"aliases": [
+						"stairs truck",
+						"stair truck",
+						"mobile stairs",
+						"airstairs",
+						"boarding stairs",
+						"steps",
+						"stairs",
+						"aircraft stairs",
+						"stairs trucks",
+						"stair trucks"
+					],
+					"p": 0.059
+				},
+				{
+					"id": "de-icing-truck",
+					"name": "De-icing truck",
+					"aliases": [
+						"deicer",
+						"de-icing vehicle",
+						"deicing rig",
+						"De-icing trucks",
+						"deicers",
+						"de-icing vehicles",
+						"deicing rigs"
+					],
+					"p": 0.049
+				},
+				{
+					"id": "apron-bus",
+					"name": "Apron bus",
+					"aliases": [
+						"airport bus",
+						"airside bus",
+						"shuttle bus",
+						"bus",
+						"cobus",
+						"crew bus",
+						"crew van",
+						"passenger bus",
+						"crew vans"
+					],
+					"p": 0.049
+				},
+				{
+					"id": "baggage-cart",
+					"name": "Baggage cart",
+					"aliases": [
+						"dolly",
+						"baggage dolly",
+						"luggage cart",
+						"baggage trolley",
+						"baggage trailer",
+						"cart",
+						"container dolly",
+						"uld dolly",
+						"Baggage carts",
+						"dollies",
+						"baggage dollies",
+						"luggage carts",
+						"baggage trolleys",
+						"baggage trailers",
+						"carts",
+						"container dollies",
+						"uld dollies"
+					],
+					"p": 0.039
+				},
+				{
+					"id": "ground-power-unit",
+					"name": "Ground power unit",
+					"aliases": [
+						"gpu",
+						"ground power",
+						"power unit",
+						"Ground power units",
+						"gpus",
+						"ground powers",
+						"power units"
+					],
+					"p": 0.029
+				},
+				{
+					"id": "follow-me-car",
+					"name": "Follow-me car",
+					"aliases": [
+						"follow me",
+						"follow-me vehicle",
+						"follow me truck",
+						"marshalling car",
+						"Follow-me cars",
+						"follow mes",
+						"follow-me vehicles",
+						"follow me trucks",
+						"marshalling cars"
+					],
+					"p": 0.029
+				},
+				{
+					"id": "cargo-loader",
+					"name": "Cargo loader",
+					"aliases": [
+						"container loader",
+						"uld loader",
+						"k-loader",
+						"main deck loader",
+						"loader",
+						"cargo lift",
+						"high loader",
+						"pallet loader",
+						"Cargo loaders",
+						"container loaders",
+						"uld loaders",
+						"k-loaders",
+						"main deck loaders",
+						"loaders",
+						"cargo lifts",
+						"high loaders",
+						"pallet loaders"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "lavatory-service-truck",
+					"name": "Lavatory service truck",
+					"aliases": [
+						"lav truck",
+						"toilet truck",
+						"waste truck",
+						"honey wagon",
+						"lavatory truck",
+						"lav cart",
+						"toilet service truck",
+						"blue juice truck",
+						"Lavatory service trucks",
+						"lav trucks",
+						"toilet trucks",
+						"waste trucks",
+						"honey wagons",
+						"lavatory trucks",
+						"lav carts",
+						"toilet service trucks",
+						"blue juice trucks"
+					],
+					"p": 0.015
+				},
+				{
+					"id": "snowplough",
+					"name": "Snowplough",
+					"aliases": [
+						"snowplow",
+						"snow blower",
+						"snow removal vehicle",
+						"Snowploughs",
+						"snowplows",
+						"snow blowers",
+						"snow removal vehicles"
+					],
+					"p": 0.015
+				},
+				{
+					"id": "potable-water-truck",
+					"name": "Potable water truck",
+					"aliases": [
+						"water truck",
+						"water cart",
+						"water service truck",
+						"water bowser",
+						"Potable water trucks",
+						"water trucks",
+						"water carts",
+						"water service trucks",
+						"water bowsers"
+					],
+					"p": 0.01
+				},
+				{
+					"id": "air-start-unit",
+					"name": "Air start unit",
+					"aliases": [
+						"asu",
+						"air starter",
+						"start cart",
+						"air start cart",
+						"huffer",
+						"Air start units",
+						"asus",
+						"air starters",
+						"start carts",
+						"air start carts",
+						"huffers"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "runway-sweeper",
+					"name": "Runway sweeper",
+					"aliases": [
+						"sweeper",
+						"fod sweeper",
+						"apron sweeper",
+						"Runway sweepers",
+						"sweepers",
+						"fod sweepers",
+						"apron sweepers"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "ambulift",
+					"name": "Ambulift",
+					"aliases": [
+						"prm lift",
+						"accessible lift",
+						"highlift",
+						"medical lift",
+						"disabled lift",
+						"Ambulifts",
+						"prm lifts",
+						"accessible lifts",
+						"highlifts",
+						"medical lifts",
+						"disabled lifts"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "ambulance",
+					"name": "Ambulance",
+					"aliases": [
+						"Ambulances"
+					],
+					"p": 0.003
+				},
+				{
+					"id": "air-conditioning-unit",
+					"name": "Air conditioning unit",
+					"aliases": [
+						"pca",
+						"preconditioned air",
+						"air cart",
+						"acu",
+						"aircon cart",
+						"air conditioning cart",
+						"Air conditioning units",
+						"pcas",
+						"preconditioned airs",
+						"air carts",
+						"acus",
+						"aircon carts",
+						"air conditioning carts"
+					],
+					"p": 0.003
+				},
+				{
+					"id": "forklift",
+					"name": "Forklift",
+					"aliases": [
+						"forklift truck",
+						"Forklifts",
+						"forklift trucks"
+					],
+					"p": 0.003
+				},
+				{
+					"id": "maintenance-lift",
+					"name": "Maintenance lift",
+					"aliases": [
+						"cherry picker",
+						"scissor lift",
+						"maintenance platform",
+						"hydraulic platform",
+						"Maintenance lifts",
+						"cherry pickers",
+						"scissor lifts",
+						"maintenance platforms",
+						"hydraulic platforms"
+					],
+					"p": 0.002
+				},
+				{
+					"id": "mobile-lounge",
+					"name": "Mobile lounge",
+					"aliases": [
+						"plane mate",
+						"people mover",
+						"Mobile lounges",
+						"plane mates",
+						"people movers"
+					],
+					"p": 0.002
+				},
+				{
+					"id": "friction-tester",
+					"name": "Friction tester",
+					"aliases": [
+						"runway friction tester",
+						"mu meter",
+						"friction testing vehicle",
+						"Friction testers",
+						"runway friction testers",
+						"mu meters",
+						"friction testing vehicles"
+					],
+					"p": 0.001
+				}
+			],
+			"review": "Jet bridges excluded (fixed infrastructure, not a vehicle)."
+		},
+		{
+			"id": "airline-ops-safety-equipment",
+			"text": "Name a piece of aircraft safety or emergency equipment",
+			"kind": "equipment",
+			"difficulty": 1,
+			"answers": [
+				{
+					"id": "life-jacket",
+					"name": "Life jacket",
+					"aliases": [
+						"life vest",
+						"flotation device",
+						"life preserver",
+						"infant life jacket",
+						"life belt",
+						"Life jackets",
+						"life vests",
+						"flotation devices",
+						"life preservers",
+						"infant life jackets",
+						"life belts"
+					],
+					"p": 0.235
+				},
+				{
+					"id": "oxygen-mask",
+					"name": "Oxygen mask",
+					"aliases": [
+						"o2 mask",
+						"drop-down mask",
+						"oxygen",
+						"oxygen masks drop",
+						"Oxygen masks",
+						"o2 masks",
+						"drop-down masks",
+						"oxygens",
+						"oxygen masks drops"
+					],
+					"p": 0.207
+				},
+				{
+					"id": "fire-extinguisher",
+					"name": "Fire extinguisher",
+					"aliases": [
+						"halon extinguisher",
+						"water extinguisher",
+						"bcf extinguisher",
+						"extinguisher",
+						"halon",
+						"Fire extinguishers",
+						"halon extinguishers",
+						"water extinguishers",
+						"bcf extinguishers",
+						"extinguishers",
+						"halons"
+					],
+					"p": 0.094
+				},
+				{
+					"id": "evacuation-slide",
+					"name": "Evacuation slide",
+					"aliases": [
+						"slide",
+						"emergency slide",
+						"escape slide",
+						"slide raft",
+						"evacuation chute",
+						"chute",
+						"Evacuation slides",
+						"slides",
+						"emergency slides",
+						"escape slides",
+						"slide rafts",
+						"evacuation chutes",
+						"chutes"
+					],
+					"p": 0.094
+				},
+				{
+					"id": "seatbelt",
+					"name": "Seatbelt",
+					"aliases": [
+						"lap belt",
+						"shoulder harness",
+						"harness",
+						"safety belt",
+						"Seatbelts",
+						"lap belts",
+						"safety belts"
+					],
+					"p": 0.056
+				},
+				{
+					"id": "life-raft",
+					"name": "Life raft",
+					"aliases": [
+						"raft",
+						"dinghy",
+						"inflatable raft",
+						"Life rafts",
+						"rafts",
+						"dinghies",
+						"inflatable rafts"
+					],
+					"p": 0.047
+				},
+				{
+					"id": "first-aid-kit",
+					"name": "First aid kit",
+					"aliases": [
+						"first aid box",
+						"First aid kits",
+						"first aid boxes"
+					],
+					"p": 0.047
+				},
+				{
+					"id": "defibrillator",
+					"name": "Defibrillator",
+					"aliases": [
+						"aed",
+						"automated external defibrillator",
+						"defib",
+						"Defibrillators",
+						"aeds",
+						"automated external defibrillators",
+						"defibs"
+					],
+					"p": 0.038
+				},
+				{
+					"id": "emergency-exit",
+					"name": "Emergency exit",
+					"aliases": [
+						"exit",
+						"exits",
+						"overwing exit",
+						"escape hatch",
+						"emergency door",
+						"exit door",
+						"Emergency exits",
+						"overwing exits",
+						"escape hatches",
+						"emergency doors",
+						"exit doors"
+					],
+					"p": 0.028
+				},
+				{
+					"id": "smoke-hood",
+					"name": "Smoke hood",
+					"aliases": [
+						"pbe",
+						"protective breathing equipment",
+						"smoke mask",
+						"Smoke hoods",
+						"pbes",
+						"protective breathing equipments",
+						"smoke masks"
+					],
+					"p": 0.019
+				},
+				{
+					"id": "portable-oxygen-bottle",
+					"name": "Portable oxygen bottle",
+					"aliases": [
+						"oxygen bottle",
+						"portable oxygen",
+						"oxygen cylinder",
+						"o2 bottle",
+						"walkaround bottle",
+						"oxygen tank",
+						"Portable oxygen bottles",
+						"oxygen bottles",
+						"portable oxygens",
+						"oxygen cylinders",
+						"o2 bottles",
+						"walkaround bottles",
+						"oxygen tanks"
+					],
+					"p": 0.019
+				},
+				{
+					"id": "flashlight",
+					"name": "Flashlight",
+					"aliases": [
+						"torch",
+						"emergency torch",
+						"emergency flashlight",
+						"Flashlights",
+						"torches",
+						"emergency torches",
+						"emergency flashlights"
+					],
+					"p": 0.019
+				},
+				{
+					"id": "megaphone",
+					"name": "Megaphone",
+					"aliases": [
+						"loudhailer",
+						"bullhorn",
+						"loudspeaker",
+						"Megaphones",
+						"loudhailers",
+						"bullhorns",
+						"loudspeakers"
+					],
+					"p": 0.019
+				},
+				{
+					"id": "emergency-locator",
+					"name": "Emergency locator transmitter",
+					"aliases": [
+						"elt",
+						"emergency beacon",
+						"locator beacon",
+						"plb",
+						"personal locator beacon",
+						"epirb",
+						"distress beacon",
+						"Emergency locator transmitters",
+						"elts",
+						"emergency beacons",
+						"locator beacons",
+						"plbs",
+						"personal locator beacons",
+						"epirbs",
+						"distress beacons"
+					],
+					"p": 0.014
+				},
+				{
+					"id": "crash-axe",
+					"name": "Crash axe",
+					"aliases": [
+						"axe",
+						"fire axe",
+						"emergency axe",
+						"Crash axes",
+						"axes",
+						"fire axes",
+						"emergency axes"
+					],
+					"p": 0.009
+				},
+				{
+					"id": "safety-card",
+					"name": "Safety card",
+					"aliases": [
+						"safety instruction card",
+						"safety briefing card",
+						"emergency card",
+						"briefing card",
+						"Safety cards",
+						"safety instruction cards",
+						"safety briefing cards",
+						"emergency cards",
+						"briefing cards"
+					],
+					"p": 0.009
+				},
+				{
+					"id": "emergency-medical-kit",
+					"name": "Emergency medical kit",
+					"aliases": [
+						"emk",
+						"doctors kit",
+						"medical kit",
+						"physician kit",
+						"Emergency medical kits",
+						"emks",
+						"doctors kits",
+						"medical kits",
+						"physician kits"
+					],
+					"p": 0.009
+				},
+				{
+					"id": "emergency-lighting",
+					"name": "Emergency lighting",
+					"aliases": [
+						"floor path lighting",
+						"floor lighting",
+						"escape path lighting",
+						"exit signs",
+						"exit sign",
+						"exit lights",
+						"emergency lights",
+						"floor proximity lighting",
+						"Emergency lightings",
+						"floor path lightings",
+						"floor lightings",
+						"escape path lightings",
+						"floor proximity lightings"
+					],
+					"p": 0.009
+				},
+				{
+					"id": "smoke-detector",
+					"name": "Smoke detector",
+					"aliases": [
+						"smoke alarm",
+						"lavatory smoke detector",
+						"Smoke detectors",
+						"smoke alarms",
+						"lavatory smoke detectors"
+					],
+					"p": 0.009
+				},
+				{
+					"id": "survival-kit",
+					"name": "Survival kit",
+					"aliases": [
+						"survival pack",
+						"Survival kits",
+						"survival packs"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "parachute",
+					"name": "Parachute",
+					"aliases": [
+						"Parachutes"
+					],
+					"p": 0.003
+				},
+				{
+					"id": "escape-rope",
+					"name": "Escape rope",
+					"aliases": [
+						"cockpit escape rope",
+						"escape strap",
+						"Escape ropes",
+						"cockpit escape ropes",
+						"escape straps"
+					],
+					"p": 0.003
+				},
+				{
+					"id": "fire-gloves",
+					"name": "Fire gloves",
+					"aliases": [
+						"protective gloves",
+						"fire-resistant gloves",
+						"asbestos gloves"
+					],
+					"p": 0.003
+				},
+				{
+					"id": "fire-containment-bag",
+					"name": "Fire containment bag",
+					"aliases": [
+						"fire bag",
+						"battery fire bag",
+						"lithium battery bag",
+						"fire containment kit",
+						"fire blanket",
+						"Fire containment bags",
+						"fire bags",
+						"battery fire bags",
+						"lithium battery bags",
+						"fire containment kits",
+						"fire blankets"
+					],
+					"p": 0.002
+				},
+				{
+					"id": "restraint-kit",
+					"name": "Restraint kit",
+					"aliases": [
+						"restraints",
+						"flexicuffs",
+						"handcuffs",
+						"restraint device",
+						"plastic cuffs",
+						"Restraint kits",
+						"restraint devices"
+					],
+					"p": 0.002
+				}
+			]
+		},
+		{
+			"id": "airline-ops-flight-crew",
+			"text": "Name an airline flight deck crew position",
+			"kind": "role",
+			"difficulty": 1,
+			"answers": [
+				{
+					"id": "captain",
+					"name": "Captain",
+					"aliases": [
+						"pilot in command",
+						"pic",
+						"commander",
+						"skipper",
+						"aircraft commander"
+					],
+					"p": 0.399
+				},
+				{
+					"id": "first-officer",
+					"name": "First officer",
+					"aliases": [
+						"fo",
+						"co-pilot",
+						"second in command",
+						"sic"
+					],
+					"p": 0.349
+				},
+				{
+					"id": "flight-engineer",
+					"name": "Flight engineer",
+					"aliases": [
+						"fe",
+						"engineer",
+						"flight engineer officer"
+					],
+					"p": 0.08
+				},
+				{
+					"id": "second-officer",
+					"name": "Second officer",
+					"aliases": [
+						"so"
+					],
+					"p": 0.05
+				},
+				{
+					"id": "navigator",
+					"name": "Navigator",
+					"aliases": [
+						"flight navigator",
+						"nav"
+					],
+					"p": 0.05
+				},
+				{
+					"id": "radio-operator",
+					"name": "Radio operator",
+					"aliases": [
+						"radio officer",
+						"wireless operator",
+						"flight radio officer"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "relief-pilot",
+					"name": "Relief pilot",
+					"aliases": [
+						"cruise relief pilot",
+						"crp",
+						"relief first officer",
+						"relief captain",
+						"augmented crew",
+						"cruise relief"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "senior-first-officer",
+					"name": "Senior first officer",
+					"aliases": [
+						"sfo"
+					],
+					"p": 0.015
+				},
+				{
+					"id": "third-officer",
+					"name": "Third officer",
+					"aliases": [],
+					"p": 0.005
+				},
+				{
+					"id": "pilot-flying",
+					"name": "Pilot flying",
+					"aliases": [
+						"pf",
+						"handling pilot"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "pilot-monitoring",
+					"name": "Pilot monitoring",
+					"aliases": [
+						"pm",
+						"pilot not flying",
+						"pnf",
+						"non-handling pilot"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "training-captain",
+					"name": "Training captain",
+					"aliases": [
+						"check captain",
+						"line training captain",
+						"check airman",
+						"tri",
+						"tre",
+						"examiner",
+						"instructor"
+					],
+					"p": 0.003
+				}
+			],
+			"review": "PF/PM roles accepted alongside rank positions."
+		},
+		{
+			"id": "airline-ops-airside-area",
+			"text": "Name an airside area or facility at an airport",
+			"kind": "place",
+			"difficulty": 1,
+			"answers": [
+				{
+					"id": "runway",
+					"name": "Runway",
+					"aliases": [
+						"runways",
+						"airstrip",
+						"landing strip",
+						"airstrips",
+						"landing strips"
+					],
+					"p": 0.255
+				},
+				{
+					"id": "taxiway",
+					"name": "Taxiway",
+					"aliases": [
+						"Taxiways"
+					],
+					"p": 0.153
+				},
+				{
+					"id": "apron",
+					"name": "Apron",
+					"aliases": [
+						"ramp",
+						"tarmac",
+						"apron area",
+						"flight line",
+						"Aprons",
+						"ramps",
+						"tarmacs",
+						"apron areas",
+						"flight lines"
+					],
+					"p": 0.102
+				},
+				{
+					"id": "gate",
+					"name": "Gate",
+					"aliases": [
+						"stand",
+						"parking stand",
+						"aircraft stand",
+						"bay",
+						"hardstand",
+						"remote stand",
+						"gates",
+						"stands",
+						"parking stands",
+						"aircraft stands",
+						"bays",
+						"hardstands",
+						"remote stands"
+					],
+					"p": 0.102
+				},
+				{
+					"id": "control-tower",
+					"name": "Control tower",
+					"aliases": [
+						"tower",
+						"atc tower",
+						"air traffic control tower",
+						"Control towers",
+						"towers",
+						"atc towers",
+						"air traffic control towers"
+					],
+					"p": 0.102
+				},
+				{
+					"id": "jet-bridge",
+					"name": "Jet bridge",
+					"aliases": [
+						"airbridge",
+						"jetway",
+						"aerobridge",
+						"passenger boarding bridge",
+						"pbb",
+						"airbridges",
+						"skybridge",
+						"Jet bridges",
+						"jetways",
+						"aerobridges",
+						"passenger boarding bridges",
+						"pbbs",
+						"skybridges"
+					],
+					"p": 0.072
+				},
+				{
+					"id": "hangar",
+					"name": "Hangar",
+					"aliases": [
+						"hanger",
+						"maintenance hangar",
+						"mro",
+						"maintenance base",
+						"maintenance area",
+						"Hangars",
+						"hangers",
+						"maintenance hangars",
+						"mros",
+						"maintenance bases",
+						"maintenance areas"
+					],
+					"p": 0.072
+				},
+				{
+					"id": "fire-station",
+					"name": "Fire station",
+					"aliases": [
+						"arff station",
+						"crash station",
+						"fire and rescue station",
+						"airport fire station",
+						"rescue and firefighting",
+						"Fire stations",
+						"arff stations",
+						"crash stations",
+						"fire and rescue stations",
+						"airport fire stations",
+						"rescue and firefightings"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "fuel-farm",
+					"name": "Fuel farm",
+					"aliases": [
+						"fuel depot",
+						"fuel storage",
+						"fuel tanks",
+						"tank farm",
+						"Fuel farms",
+						"fuel depots",
+						"fuel storages",
+						"tank farms"
+					],
+					"p": 0.015
+				},
+				{
+					"id": "cargo-terminal",
+					"name": "Cargo terminal",
+					"aliases": [
+						"cargo area",
+						"freight terminal",
+						"cargo apron",
+						"cargo shed",
+						"cargo centre",
+						"cargo center",
+						"Cargo terminals",
+						"cargo areas",
+						"freight terminals",
+						"cargo aprons",
+						"cargo sheds",
+						"cargo centres",
+						"cargo centers"
+					],
+					"p": 0.015
+				},
+				{
+					"id": "holding-bay",
+					"name": "Holding bay",
+					"aliases": [
+						"holding point",
+						"run-up area",
+						"run-up bay",
+						"holding area",
+						"holding pad",
+						"engine run-up area",
+						"ground run-up enclosure",
+						"Holding bays",
+						"holding points",
+						"run-up areas",
+						"run-up bays",
+						"holding areas",
+						"holding pads",
+						"engine run-up areas",
+						"ground run-up enclosures"
+					],
+					"p": 0.01
+				},
+				{
+					"id": "de-icing-pad",
+					"name": "De-icing pad",
+					"aliases": [
+						"de-icing apron",
+						"de-icing bay",
+						"de-icing area",
+						"De-icing pads",
+						"de-icing aprons",
+						"de-icing bays",
+						"de-icing areas"
+					],
+					"p": 0.01
+				},
+				{
+					"id": "baggage-hall",
+					"name": "Baggage hall",
+					"aliases": [
+						"baggage make-up area",
+						"baggage makeup",
+						"baggage sorting area",
+						"baggage handling area",
+						"baggage room",
+						"bag room",
+						"Baggage halls",
+						"baggage make-up areas",
+						"baggage makeups",
+						"baggage sorting areas",
+						"baggage handling areas",
+						"baggage rooms",
+						"bag rooms"
+					],
+					"p": 0.01
+				},
+				{
+					"id": "helipad",
+					"name": "Helipad",
+					"aliases": [
+						"heliport",
+						"helicopter pad",
+						"helideck",
+						"helicopter landing pad",
+						"Helipads",
+						"heliports",
+						"helicopter pads",
+						"helidecks",
+						"helicopter landing pads"
+					],
+					"p": 0.01
+				},
+				{
+					"id": "pier",
+					"name": "Pier",
+					"aliases": [
+						"concourse",
+						"satellite",
+						"terminal pier",
+						"finger pier",
+						"Piers",
+						"concourses",
+						"satellites",
+						"terminal piers",
+						"finger piers"
+					],
+					"p": 0.01
+				},
+				{
+					"id": "windsock",
+					"name": "Windsock",
+					"aliases": [
+						"wind cone",
+						"Windsocks",
+						"wind cones"
+					],
+					"p": 0.01
+				},
+				{
+					"id": "threshold",
+					"name": "Threshold",
+					"aliases": [
+						"runway threshold",
+						"displaced threshold",
+						"Thresholds",
+						"runway thresholds",
+						"displaced thresholds"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "taxilane",
+					"name": "Taxilane",
+					"aliases": [
+						"Taxilanes"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "blast-pad",
+					"name": "Blast pad",
+					"aliases": [
+						"overrun",
+						"stopway",
+						"overrun area",
+						"blast pad area",
+						"Blast pads",
+						"overruns",
+						"stopways",
+						"overrun areas",
+						"blast pad areas"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "radar",
+					"name": "Radar",
+					"aliases": [
+						"radar station",
+						"radar tower",
+						"radar antenna",
+						"surveillance radar",
+						"Radars",
+						"radar stations",
+						"radar towers",
+						"radar antennas",
+						"surveillance radars"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "runway-end-safety-area",
+					"name": "Runway end safety area",
+					"aliases": [
+						"resa",
+						"runway safety area",
+						"rsa",
+						"runway strip",
+						"Runway end safety areas",
+						"resas",
+						"runway safety areas",
+						"rsas",
+						"runway strips"
+					],
+					"p": 0.003
+				},
+				{
+					"id": "service-road",
+					"name": "Service road",
+					"aliases": [
+						"airside road",
+						"perimeter road",
+						"apron road",
+						"vehicle road",
+						"Service roads",
+						"airside roads",
+						"perimeter roads",
+						"apron roads",
+						"vehicle roads"
+					],
+					"p": 0.003
+				},
+				{
+					"id": "fbo",
+					"name": "FBO",
+					"aliases": [
+						"fixed base operator",
+						"ga terminal",
+						"general aviation terminal",
+						"FBOs",
+						"fixed base operators",
+						"ga terminals",
+						"general aviation terminals"
+					],
+					"p": 0.003
+				}
+			],
+			"review": "Somewhat open-ended; navaid antennas and fences not listed individually."
+		},
+		{
+			"id": "airline-ops-terminal-area",
+			"text": "Name an area of an airport passenger terminal",
+			"kind": "place",
+			"difficulty": 1,
+			"answers": [
+				{
+					"id": "check-in",
+					"name": "Check-in",
+					"aliases": [
+						"check-in desk",
+						"check-in counter",
+						"check-in hall",
+						"ticket counter",
+						"ticketing",
+						"check-in area",
+						"ticket desk",
+						"Check-ins",
+						"check-in desks",
+						"check-in counters",
+						"check-in halls",
+						"ticket counters",
+						"ticketings",
+						"check-in areas",
+						"ticket desks"
+					],
+					"p": 0.197
+				},
+				{
+					"id": "security",
+					"name": "Security",
+					"aliases": [
+						"security checkpoint",
+						"security screening",
+						"tsa checkpoint",
+						"screening",
+						"security check",
+						"security area",
+						"Securities",
+						"security checkpoints",
+						"security screenings",
+						"tsa checkpoints",
+						"screenings",
+						"security checks",
+						"security areas"
+					],
+					"p": 0.162
+				},
+				{
+					"id": "gate",
+					"name": "Gate",
+					"aliases": [
+						"boarding gate",
+						"gate area",
+						"gate lounge",
+						"departure gate",
+						"gates",
+						"boarding gates",
+						"gate areas",
+						"gate lounges",
+						"departure gates"
+					],
+					"p": 0.108
+				},
+				{
+					"id": "passport-control",
+					"name": "Passport control",
+					"aliases": [
+						"immigration",
+						"border control",
+						"emigration",
+						"passport check",
+						"border force",
+						"Passport controls",
+						"immigrations",
+						"border controls",
+						"emigrations",
+						"passport checks",
+						"border forces"
+					],
+					"p": 0.09
+				},
+				{
+					"id": "baggage-claim",
+					"name": "Baggage claim",
+					"aliases": [
+						"baggage reclaim",
+						"baggage carousel",
+						"carousel",
+						"luggage claim",
+						"baggage hall",
+						"reclaim hall",
+						"Baggage claims",
+						"baggage reclaims",
+						"baggage carousels",
+						"carousels",
+						"luggage claims",
+						"baggage halls",
+						"reclaim halls"
+					],
+					"p": 0.09
+				},
+				{
+					"id": "departure-lounge",
+					"name": "Departure lounge",
+					"aliases": [
+						"departures lounge",
+						"departure hall",
+						"departures",
+						"departures hall",
+						"waiting area",
+						"airside lounge",
+						"Departure lounges",
+						"departures lounges",
+						"departure halls",
+						"departures halls",
+						"waiting areas",
+						"airside lounges"
+					],
+					"p": 0.072
+				},
+				{
+					"id": "duty-free",
+					"name": "Duty free",
+					"aliases": [
+						"duty-free shop",
+						"shops",
+						"shopping area",
+						"retail",
+						"duty free shopping",
+						"Duty frees",
+						"duty-free shops",
+						"shopping areas",
+						"retails",
+						"duty free shoppings"
+					],
+					"p": 0.072
+				},
+				{
+					"id": "customs",
+					"name": "Customs",
+					"aliases": [
+						"customs hall",
+						"nothing to declare",
+						"customs halls",
+						"nothing to declares"
+					],
+					"p": 0.045
+				},
+				{
+					"id": "arrivals-hall",
+					"name": "Arrivals hall",
+					"aliases": [
+						"arrivals",
+						"arrival hall",
+						"meeting point",
+						"arrivals area",
+						"Arrivals halls",
+						"arrival halls",
+						"meeting points",
+						"arrivals areas"
+					],
+					"p": 0.036
+				},
+				{
+					"id": "airline-lounge",
+					"name": "Airline lounge",
+					"aliases": [
+						"lounge",
+						"vip lounge",
+						"business lounge",
+						"first class lounge",
+						"executive lounge",
+						"Airline lounges",
+						"lounges",
+						"vip lounges",
+						"business lounges",
+						"first class lounges",
+						"executive lounges"
+					],
+					"p": 0.036
+				},
+				{
+					"id": "food-court",
+					"name": "Food court",
+					"aliases": [
+						"restaurants",
+						"cafes",
+						"bars",
+						"restaurant",
+						"cafe",
+						"Food courts"
+					],
+					"p": 0.018
+				},
+				{
+					"id": "concourse",
+					"name": "Concourse",
+					"aliases": [
+						"pier",
+						"terminal pier",
+						"satellite",
+						"Concourses",
+						"piers",
+						"terminal piers",
+						"satellites"
+					],
+					"p": 0.018
+				},
+				{
+					"id": "bag-drop",
+					"name": "Bag drop",
+					"aliases": [
+						"baggage drop",
+						"bag drop-off",
+						"baggage drop-off",
+						"Bag drops",
+						"baggage drops",
+						"bag drop-offs",
+						"baggage drop-offs"
+					],
+					"p": 0.018
+				},
+				{
+					"id": "jet-bridge",
+					"name": "Jet bridge",
+					"aliases": [
+						"airbridge",
+						"jetway",
+						"aerobridge",
+						"boarding bridge",
+						"Jet bridges",
+						"airbridges",
+						"jetways",
+						"aerobridges",
+						"boarding bridges"
+					],
+					"p": 0.009
+				},
+				{
+					"id": "transfer-desk",
+					"name": "Transfer desk",
+					"aliases": [
+						"transfers",
+						"connections",
+						"transfer area",
+						"flight connections",
+						"transit area",
+						"Transfer desks",
+						"transfer areas",
+						"transit areas"
+					],
+					"p": 0.004
+				},
+				{
+					"id": "information-desk",
+					"name": "Information desk",
+					"aliases": [
+						"info desk",
+						"help desk",
+						"information",
+						"Information desks",
+						"info desks",
+						"help desks",
+						"informations"
+					],
+					"p": 0.004
+				},
+				{
+					"id": "toilets",
+					"name": "Toilets",
+					"aliases": [
+						"restrooms",
+						"bathrooms",
+						"toilet",
+						"restroom",
+						"washrooms",
+						"lavatories"
+					],
+					"p": 0.004
+				},
+				{
+					"id": "observation-deck",
+					"name": "Observation deck",
+					"aliases": [
+						"viewing deck",
+						"viewing area",
+						"spectator terrace",
+						"viewing gallery",
+						"observation area",
+						"Observation decks",
+						"viewing decks",
+						"viewing areas",
+						"spectator terraces",
+						"viewing galleries",
+						"observation areas"
+					],
+					"p": 0.004
+				},
+				{
+					"id": "lost-property",
+					"name": "Lost property",
+					"aliases": [
+						"lost and found",
+						"baggage services",
+						"lost luggage",
+						"left luggage",
+						"Lost properties",
+						"lost and founds",
+						"lost luggages",
+						"left luggages"
+					],
+					"p": 0.003
+				},
+				{
+					"id": "prayer-room",
+					"name": "Prayer room",
+					"aliases": [
+						"chapel",
+						"multi-faith room",
+						"quiet room",
+						"Prayer rooms",
+						"chapels",
+						"multi-faith rooms",
+						"quiet rooms"
+					],
+					"p": 0.003
+				},
+				{
+					"id": "currency-exchange",
+					"name": "Currency exchange",
+					"aliases": [
+						"bureau de change",
+						"forex",
+						"money exchange",
+						"Currency exchanges",
+						"bureau de changes",
+						"forexes",
+						"money exchanges"
+					],
+					"p": 0.002
+				},
+				{
+					"id": "car-rental",
+					"name": "Car rental",
+					"aliases": [
+						"car hire",
+						"rental cars",
+						"rental car desk",
+						"Car rentals",
+						"car hires",
+						"rental car desks"
+					],
+					"p": 0.002
+				},
+				{
+					"id": "drop-off-zone",
+					"name": "Drop-off zone",
+					"aliases": [
+						"drop off",
+						"kerbside",
+						"curbside",
+						"forecourt",
+						"kiss and fly",
+						"drop-off area",
+						"Drop-off zones",
+						"drop offs",
+						"kerbsides",
+						"curbsides",
+						"forecourts",
+						"kiss and flies",
+						"drop-off areas"
+					],
+					"p": 0.002
+				},
+				{
+					"id": "medical-centre",
+					"name": "Medical centre",
+					"aliases": [
+						"medical center",
+						"first aid room",
+						"first aid",
+						"Medical centres",
+						"medical centers",
+						"first aid rooms",
+						"first aids"
+					],
+					"p": 0.001
+				},
+				{
+					"id": "play-area",
+					"name": "Play area",
+					"aliases": [
+						"childrens play area",
+						"kids area",
+						"Play areas",
+						"childrens play areas",
+						"kids areas"
+					],
+					"p": 0.001
+				}
+			],
+			"review": "Open-ended; reasonably comprehensive list of common terminal areas."
+		},
+		{
+			"id": "airline-ops-cabin-class",
+			"text": "Name an airline cabin class of travel",
+			"kind": "class",
+			"difficulty": 1,
+			"answers": [
+				{
+					"id": "economy",
+					"name": "Economy",
+					"aliases": [
+						"economy class",
+						"coach",
+						"tourist class",
+						"main cabin",
+						"coach class",
+						"y class",
+						"economy cabin",
+						"standard"
+					],
+					"p": 0.354
+				},
+				{
+					"id": "business",
+					"name": "Business",
+					"aliases": [
+						"business class",
+						"club class",
+						"club world",
+						"club europe",
+						"executive class",
+						"polaris",
+						"upper class",
+						"delta one",
+						"j class"
+					],
+					"p": 0.303
+				},
+				{
+					"id": "first",
+					"name": "First",
+					"aliases": [
+						"first class",
+						"suites",
+						"the residence",
+						"la premiere",
+						"f class",
+						"domestic first"
+					],
+					"p": 0.202
+				},
+				{
+					"id": "premium-economy",
+					"name": "Premium economy",
+					"aliases": [
+						"premium",
+						"world traveller plus",
+						"premium select",
+						"premium plus",
+						"w class"
+					],
+					"p": 0.101
+				},
+				{
+					"id": "basic-economy",
+					"name": "Basic economy",
+					"aliases": [
+						"economy light",
+						"economy basic",
+						"saver",
+						"economy lite",
+						"light fare"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "extra-legroom-economy",
+					"name": "Extra-legroom economy",
+					"aliases": [
+						"economy plus",
+						"comfort plus",
+						"economy comfort",
+						"even more space",
+						"extra legroom",
+						"extra comfort",
+						"preferred economy",
+						"main cabin extra"
+					],
+					"p": 0.02
+				}
+			],
+			"review": "Only six generic classes exist; airline brand names (Club World, Polaris, Upper Class, Delta One, Suites) accepted as aliases."
+		},
+		{
+			"id": "airline-ops-cabin-crew-title",
+			"text": "Name a job title for airline cabin crew",
+			"kind": "role",
+			"difficulty": 1,
+			"answers": [
+				{
+					"id": "flight-attendant",
+					"name": "Flight attendant",
+					"aliases": [
+						"fa",
+						"cabin attendant",
+						"cabin crew",
+						"cabin crew member",
+						"ccm",
+						"flight attendants"
+					],
+					"p": 0.377
+				},
+				{
+					"id": "air-hostess",
+					"name": "Air hostess",
+					"aliases": [
+						"hostess",
+						"air hostesses"
+					],
+					"p": 0.162
+				},
+				{
+					"id": "stewardess",
+					"name": "Stewardess",
+					"aliases": [
+						"air stewardess",
+						"stewardesses"
+					],
+					"p": 0.162
+				},
+				{
+					"id": "steward",
+					"name": "Steward",
+					"aliases": [
+						"air steward",
+						"flight steward",
+						"air host",
+						"stewards"
+					],
+					"p": 0.108
+				},
+				{
+					"id": "purser",
+					"name": "Purser",
+					"aliases": [
+						"cabin purser",
+						"flight purser"
+					],
+					"p": 0.086
+				},
+				{
+					"id": "cabin-manager",
+					"name": "Cabin manager",
+					"aliases": [
+						"cabin service manager",
+						"csm",
+						"cabin service director",
+						"csd",
+						"inflight manager",
+						"inflight service manager",
+						"ism",
+						"inflight service director",
+						"cabin director",
+						"cabin crew manager",
+						"customer service manager"
+					],
+					"p": 0.043
+				},
+				{
+					"id": "senior-cabin-crew",
+					"name": "Senior cabin crew member",
+					"aliases": [
+						"sccm",
+						"senior flight attendant",
+						"lead flight attendant",
+						"lead fa",
+						"number one",
+						"no 1",
+						"cabin supervisor",
+						"senior crew",
+						"cabin chief",
+						"chief flight attendant",
+						"head flight attendant",
+						"senior steward"
+					],
+					"p": 0.032
+				},
+				{
+					"id": "chief-purser",
+					"name": "Chief purser",
+					"aliases": [],
+					"p": 0.022
+				},
+				{
+					"id": "galley-operator",
+					"name": "Galley operator",
+					"aliases": [
+						"galley fa",
+						"galley attendant",
+						"galley steward",
+						"galley position"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "onboard-chef",
+					"name": "Onboard chef",
+					"aliases": [
+						"flying chef",
+						"inflight chef",
+						"sky chef"
+					],
+					"p": 0.003
+				}
+			]
+		}
+	]
+}
