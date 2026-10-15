@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><title>AVILLION Tactical Feed</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "surface": "#0e1320", "on-surface": "#dee2f5", "on-error-container": "#ffdad6", "secondary-fixed-dim": "#ffba43", "on-primary-fixed": "#002022", "inverse-surface": "#dee2f5", "on-surface-variant": "#b9cacb", "tertiary-fixed-dim": "#2ae500", "primary-container": "#00f0ff", "on-tertiary-fixed-variant": "#095300", "surface-tint": "#00dbe9", "on-tertiary-fixed": "#022100", "surface-container": "#1a1f2d", "surface-container-low": "#161b29", "on-secondary": "#432c00", "on-primary-container": "#006970", "on-secondary-fixed-variant": "#614000", "surface-dim": "#0e1320", "on-tertiary": "#053900", "primary": "#dbfcff", "surface-bright": "#343947", "on-error": "#690005", "surface-variant": "#303443", "inverse-on-surface": "#2b303e", "secondary-container": "#fdaf00", "background": "#0e1320", "error": "#ffb4ab", "on-primary": "#00363a", "surface-container-high": "#252a38", "surface-container-highest": "#303443", "on-tertiary-container": "#106e00", "tertiary": "#e1ffd1", "surface-container-lowest": "#090e1b", "on-primary-fixed-variant": "#004f54", "on-secondary-container": "#694600", "error-container": "#93000a", "secondary": "#ffd393", "outline-variant": "#3b494b", "outline": "#849495", "tertiary-container": "#33fb0a", "primary-fixed": "#7df4ff", "tertiary-fixed": "#79ff5b", "secondary-fixed": "#ffddaf", "primary-fixed-dim": "#00dbe9", "on-background": "#dee2f5", "on-secondary-fixed": "#281800", "inverse-primary": "#006970" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-md": "1rem", "space-lg": "1.5rem", "gutter-mobile": "0.5rem", "gutter": "1rem", "margin": "1.5rem", "space-xl": "2.5rem", "space-xs": "0.25rem", "space-sm": "0.5rem", "margin-mobile": "0.75rem" }, "fontFamily": { "display-hero-mobile": ["Space Grotesk"], "body-sm": ["Space Mono"], "headline-lg": ["Space Grotesk"], "body-md": ["Space Mono"], "label-sm": ["Space Mono"], "label-md": ["Space Mono"], "headline-sm": ["Space Grotesk"], "headline-lg-mobile": ["Space Grotesk"], "display-hero": ["Space Grotesk"], "headline-md": ["Space Grotesk"], "body-lg": ["Space Mono"], "label-lg": ["Space Mono"] }, "fontSize": { "display-hero-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "body-sm": ["12px", { "lineHeight": "18px", "letterSpacing": "0.02em", "fontWeight": "400" }], "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "0em", "fontWeight": "700" }], "body-md": ["14px", { "lineHeight": "22px", "letterSpacing": "0em", "fontWeight": "400" }], "label-sm": ["9px", { "lineHeight": "12px", "letterSpacing": "0.12em", "fontWeight": "700" }], "label-md": ["11px", { "lineHeight": "14px", "letterSpacing": "0.1em", "fontWeight": "700" }], "headline-sm": ["16px", { "lineHeight": "24px", "letterSpacing": "0.04em", "fontWeight": "600" }], "headline-lg-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "0em", "fontWeight": "700" }], "display-hero": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "headline-md": ["20px", { "lineHeight": "28px", "letterSpacing": "0.02em", "fontWeight": "600" }], "body-lg": ["16px", { "lineHeight": "26px", "letterSpacing": "0em", "fontWeight": "400" }], "label-lg": ["13px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "700" }] } } } };</script><style>@layer base{html,body{width:100vw;margin:0;padding:0;background-color:#0e1320;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}.crt-overlay{background:linear-gradient(rgba(18,16,16,0) 50%,rgba(0,0,0,0.32) 50%),linear-gradient(90deg,rgba(255,0,0,0.03),rgba(0,255,0,0.01),rgba(0,0,255,0.03));background-size:100% 3px,6px 100%;pointer-events:none;}.vignette{box-shadow:inset 0 0 50px rgba(0,0,0,0.85);pointer-events:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body-md text-body-md text-on-surface flex flex-col min-h-screen relative antialiased selection:bg-primary-container selection:text-on-primary-container"><div class="fixed inset-0 crt-overlay z-40"></div><div class="fixed inset-0 vignette z-40"></div><header class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-xl shadow-[0_4px_20px_rgba(0,0,0,0.5)]"><div class="pt-safe"><div class="h-20 px-gutter-mobile flex items-center justify-between gap-space-xs"><div class="flex items-center gap-space-xs min-w-0"><button aria-label="Abort / Return" class="w-11 h-11 flex items-center justify-center text-primary-fixed-dim hover:text-primary active:scale-95 transition-transform flex-shrink-0" onclick="history.back()"><span class="material-symbols-outlined text-[24px]">arrow_back</span></button><img alt="Avillion Game Logo" class="h-8 w-auto object-contain flex-shrink-0" src="https://lh3.googleusercontent.com/aida/AEtjO1Vp2RKjqCYjWjiDtr5JokfPNKQlET-kBxlm1VFw32UnfXld57s7GtbLIbnrw1gIN3Z1BnmVYC8kYloIndq7e1Ick6p_hID4EEVn26p2VpdyW5UgDzuaVikWx-FXMYmB3yJl4joA-KCosOm8dMk8-gvaDXANGqZQfXe8PLNWP2Pbn4aLptoCJW7Xpk6dlK65_rqljxC1uuzbY6VPkAw64XJfu_n7SHlb_BnJOXZQMcctKQ"/><div class="flex flex-col min-w-0"><span class="font-headline-sm text-headline-sm text-primary tracking-wider uppercase font-bold truncate">AVILLION</span><span class="font-label-sm text-label-sm text-secondary uppercase font-bold truncate">Active Sortie</span></div></div><div class="flex items-center gap-1 flex-shrink-0"><span class="font-label-sm text-label-sm px-1.5 py-0.5 rounded bg-surface-container-high text-tertiary-fixed-dim font-bold uppercase tracking-wider">ENGAGED</span><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center ml-1"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></div></header><main class="flex-1 flex flex-col relative w-full pt-20 pb-safe bg-surface z-10"><div class="flex flex-col w-full relative select-none overflow-hidden pb-6">
+<!-- Sky / Stratosphere Horizon & Vector Pixel Atmosphere -->
+<div class="relative w-full h-44 bg-surface-container-lowest overflow-hidden flex items-center justify-center">
+<!-- Atmospheric Altitude Grid & Horizon -->
+<div class="absolute inset-0 opacity-25" style="background-image: radial-gradient(#00f0ff 1px, transparent 1px); background-size: 16px 16px;"></div>
+<!-- Retro Horizon Vector Line -->
+<div class="absolute w-full h-[2px] bg-primary/20 top-1/2 -translate-y-1/2 flex items-center justify-between px-4">
+<span class="font-label-sm text-label-sm text-primary/50 tracking-widest">[ -10° PITCH ]</span>
+<div class="flex items-center gap-2">
+<div class="w-8 h-[2px] bg-primary-container shadow-[0_0_8px_#00f0ff]"></div>
+<div class="w-3 h-3 border-2 border-primary-container rotate-45 flex items-center justify-center">
+<div class="w-1 h-1 bg-secondary-container"></div>
+</div>
+<div class="w-8 h-[2px] bg-primary-container shadow-[0_0_8px_#00f0ff]"></div>
+</div>
+<span class="font-label-sm text-label-sm text-primary/50 tracking-widest">[ +10° PITCH ]</span>
+</div>
+<!-- Drifting Pixel Clouds Generator Container -->
+<div class="absolute inset-0 pointer-events-none overflow-hidden" id="cloud-canopy">
+<div class="absolute w-16 h-4 bg-primary/10 rounded-sm top-6 left-6 animate-pulse"></div>
+<div class="absolute w-28 h-6 bg-primary/10 rounded-sm top-20 right-10"></div>
+<div class="absolute w-20 h-5 bg-primary/15 rounded-sm bottom-8 left-1/4"></div>
+</div>
+<!-- Tactical Radar Crosshair Centerpiece -->
+<div class="relative z-10 flex flex-col items-center">
+<div class="w-20 h-20 rounded-full bg-surface-container-high/40 flex items-center justify-center backdrop-blur-sm relative">
+<!-- Rotating Vector Sweep -->
+<div class="absolute inset-0 rounded-full bg-gradient-to-tr from-primary-container/20 via-transparent to-transparent animate-spin" style="animation-duration: 4s;"></div>
+<span class="material-symbols-outlined text-primary-container text-[32px] drop-shadow-[0_0_10px_rgba(0,240,255,0.8)]">flight</span>
+</div>
+<div class="mt-1 flex items-center gap-1.5 px-2 py-0.5 rounded bg-surface-container-high/90">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary-fixed-dim animate-ping"></span>
+<span class="font-label-sm text-label-sm text-tertiary-fixed-dim tracking-wider uppercase font-bold">ASCENT LOCKED</span>
+</div>
+</div>
+<!-- Altimeter Tape Overlay on Right Rail -->
+<div class="absolute right-0 top-0 bottom-0 w-20 bg-surface-container-high/80 backdrop-blur-md flex flex-col justify-between py-2 px-1 text-right">
+<div class="font-label-sm text-label-sm text-secondary font-bold">FL-320</div>
+<div class="flex flex-col items-end gap-1.5 opacity-75">
+<div class="flex items-center gap-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant">28K</span>
+<div class="w-3 h-[1px] bg-outline"></div>
+</div>
+<div class="flex items-center gap-1">
+<span class="font-label-sm text-label-sm text-primary font-bold">24,500</span>
+<div class="w-5 h-[2px] bg-primary-container shadow-[0_0_6px_#00f0ff]"></div>
+</div>
+<div class="flex items-center gap-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant">21K</span>
+<div class="w-3 h-[1px] bg-outline"></div>
+</div>
+<div class="flex items-center gap-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant">18K</span>
+<div class="w-2 h-[1px] bg-outline"></div>
+</div>
+</div>
+<div class="font-label-sm text-label-sm text-tertiary font-bold tracking-tighter">CLIMB +850 FPM</div>
+</div>
+</div>
+<!-- Telemetry Sub-Bar: Sortie & Countdown Timer -->
+<div class="w-full bg-surface-container-high px-4 py-2 flex items-center justify-between shadow-md">
+<div class="flex items-center gap-2">
+<div class="w-2.5 h-2.5 bg-primary-container rotate-45 shadow-[0_0_6px_#00f0ff]"></div>
+<span class="font-label-md text-label-md text-on-surface uppercase tracking-widest font-bold">SORTIE 03 / 07</span>
+</div>
+<!-- Retro Pulsing Timer Module -->
+<div class="flex items-center gap-2 bg-surface-container-lowest px-2.5 py-1 rounded">
+<span class="material-symbols-outlined text-secondary-container text-[16px] animate-pulse">timer</span>
+<span class="font-label-lg text-label-lg text-secondary-container tracking-wider font-bold" id="countdown-readout">18.4s</span>
+</div>
+</div>
+<!-- Countdown Depletion Progress Bar -->
+<div class="w-full bg-surface-container-lowest h-1.5 overflow-hidden">
+<div class="h-full bg-secondary-container shadow-[0_0_8px_#fdaf00] transition-all duration-300" id="chrono-bar" style="width: 74%;"></div>
+</div>
+<!-- Tactical Mission Content Area -->
+<div class="px-3 pt-3 flex flex-col gap-3">
+<!-- Mission Prompt Terminal Card -->
+<div class="w-full bg-surface-container rounded-lg p-3.5 shadow-lg relative overflow-hidden">
+<!-- Terminal Header Callout -->
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-sm text-label-sm text-primary tracking-widest uppercase bg-surface-container-highest px-2 py-0.5 rounded font-bold">
+          [ FLIGHT_QUERY // 03 ]
+        </span>
+<span class="font-label-sm text-label-sm text-secondary-fixed-dim uppercase tracking-wider font-bold">
+          ALTITUDE MULTIPLIER: 2.4X
+        </span>
+</div>
+<!-- Main Tactical Question -->
+<h2 class="font-headline-md text-headline-md text-primary font-bold leading-tight tracking-wide uppercase drop-shadow-[0_0_10px_rgba(219,252,255,0.4)]">
+        Name a twin-engine commercial jetliner
+      </h2>
+<!-- Mechanic Helper Footnote -->
+<div class="mt-2.5 flex items-center gap-2 bg-surface-container-low p-2 rounded">
+<span class="material-symbols-outlined text-tertiary-fixed-dim text-[18px] flex-shrink-0">rocket_launch</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-tight">
+          Rare answers achieve <span class="text-tertiary-fixed-dim font-bold">supersonic climb</span> (+8,000ft+). Obvious answers stall in high drag.
+        </p>
+</div>
+</div>
+<!-- Interactive Terminal Input Bay -->
+<div class="w-full bg-surface-container-high rounded-lg p-3 shadow-md flex flex-col gap-2.5">
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>FMC FMC-ENTRY // FLIGHT_MGMT</span>
+<span class="text-primary font-bold" id="char-counter">0 / 24</span>
+</div>
+<!-- Terminal Input Line with Glowing Caret -->
+<div class="relative w-full flex items-center bg-surface-container-lowest rounded px-3 py-2.5">
+<span class="material-symbols-outlined text-primary-container text-[20px] mr-2 flex-shrink-0">chevron_right</span>
+<input autocomplete="off" class="w-full bg-transparent text-primary font-body-lg text-body-lg uppercase tracking-wider placeholder:text-on-surface-variant/40 focus:outline-none" id="tactical-input" maxlength="24" placeholder="ENTER AIRCRAFT MODEL..." spellcheck="false" type="text"/>
+<div class="w-2.5 h-5 bg-primary-container shadow-[0_0_8px_#00f0ff] animate-pulse ml-1 flex-shrink-0" id="retro-cursor"></div>
+</div>
+<!-- Action Button Deck -->
+<div class="flex items-center gap-2 mt-1">
+<!-- V1 Submit Button -->
+<button class="flex-1 bg-primary-container text-on-primary-container font-headline-sm text-headline-sm uppercase font-bold py-3 px-4 rounded shadow-[0_0_12px_rgba(0,240,255,0.5)] active:scale-[0.98] transition-transform flex items-center justify-center gap-2" id="submit-v1-btn">
+<span class="material-symbols-outlined text-[20px]">send</span>
+<span>SUBMIT V1 CLIMB</span>
+</button>
+<!-- Emergency Eject / Skip Button -->
+<button class="bg-surface-container text-error font-label-md text-label-md font-bold px-3 py-3 rounded active:scale-95 transition-transform flex flex-col items-center justify-center flex-shrink-0 shadow" id="eject-btn" title="Forfeit round with altitude penalty">
+<span class="material-symbols-outlined text-[18px]">eject</span>
+<span class="text-[9px] tracking-tight leading-none mt-0.5">-1,000 FT</span>
+</button>
+</div>
+</div>
+<!-- Flight Log: Telemetry Answer History Stack -->
+<div class="w-full bg-surface-container-lowest rounded-lg p-3 flex flex-col gap-2 shadow-inner">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase font-bold tracking-widest">
+          SQUADRON LOG // VERIFIED HITS
+        </span>
+<span class="font-label-sm text-label-sm text-tertiary-fixed-dim font-bold">
+          RADAR ACTIVE
+        </span>
+</div>
+<!-- Verified Pills Flow -->
+<div class="flex flex-wrap gap-1.5 pt-1">
+<!-- Pill 1: Ultra Rare Hit -->
+<div class="bg-surface-container-high px-2.5 py-1.5 rounded flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary-fixed-dim shadow-[0_0_4px_#2ae500]"></span>
+<span class="font-body-sm text-body-sm text-primary font-bold uppercase">AIRBUS A350</span>
+<span class="font-label-sm text-label-sm bg-tertiary-container/20 text-tertiary px-1 py-0.2 rounded font-bold">+8,900 FT</span>
+<span class="font-label-sm text-label-sm text-secondary-fixed-dim font-bold">[RARE 8%]</span>
+</div>
+<!-- Pill 2: Standard Hit -->
+<div class="bg-surface-container-high px-2.5 py-1.5 rounded flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span>
+<span class="font-body-sm text-body-sm text-on-surface font-bold uppercase">BOEING 777</span>
+<span class="font-label-sm text-label-sm bg-primary-container/20 text-primary-fixed px-1 py-0.2 rounded font-bold">+4,200 FT</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-bold">[31%]</span>
+</div>
+<!-- Pill 3: Common Hit -->
+<div class="bg-surface-container-high px-2.5 py-1.5 rounded flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-container"></span>
+<span class="font-body-sm text-body-sm text-on-surface-variant font-bold uppercase">BOEING 737</span>
+<span class="font-label-sm text-label-sm bg-surface-container text-secondary px-1 py-0.2 rounded font-bold">+1,100 FT</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">[COMMON 64%]</span>
+</div>
+</div>
+</div>
+<!-- Tactical Instrument Flight Status Readouts -->
+<div class="grid grid-cols-3 gap-2 w-full">
+<div class="bg-surface-container rounded p-2 flex flex-col items-center justify-center text-center">
+<span class="font-label-sm text-label-sm text-on-surface-variant tracking-wider uppercase font-bold">MACH CRUISE</span>
+<span class="font-headline-sm text-headline-sm text-primary font-bold mt-0.5">M 0.84</span>
+</div>
+<div class="bg-surface-container rounded p-2 flex flex-col items-center justify-center text-center">
+<span class="font-label-sm text-label-sm text-on-surface-variant tracking-wider uppercase font-bold">STALL MARGIN</span>
+<span class="font-headline-sm text-headline-sm text-tertiary-fixed-dim font-bold mt-0.5">+42 KTS</span>
+</div>
+<div class="bg-surface-container rounded p-2 flex flex-col items-center justify-center text-center">
+<span class="font-label-sm text-label-sm text-on-surface-variant tracking-wider uppercase font-bold">STREAK</span>
+<span class="font-headline-sm text-headline-sm text-secondary-fixed-dim font-bold mt-0.5">3 WINS</span>
+</div>
+</div>
+</div>
+<!-- Interactive Feed Micro-Interactions Client Script -->
+<script>
+    (() => {
+      const input = document.getElementById('tactical-input');
+      const counter = document.getElementById('char-counter');
+      const submitBtn = document.getElementById('submit-v1-btn');
+      const ejectBtn = document.getElementById('eject-btn');
+      const timerReadout = document.getElementById('countdown-readout');
+      const chronoBar = document.getElementById('chrono-bar');
+
+      // Sync character counter
+      if (input && counter) {
+        input.addEventListener('input', (e) => {
+          const len = e.target.value.length;
+          counter.textContent = `${len} / 24`;
+        });
+      }
+
+      // Smooth Simulated Clock Countdown
+      let timeLeft = 18.4;
+      const initialTime = 25.0;
+      const timerInterval = setInterval(() => {
+        timeLeft -= 0.1;
+        if (timeLeft <= 0) {
+          timeLeft = 0;
+          clearInterval(timerInterval);
+        }
+        if (timerReadout) {
+          timerReadout.textContent = `${timeLeft.toFixed(1)}s`;
+        }
+        if (chronoBar) {
+          const pct = Math.max(0, (timeLeft / initialTime) * 100);
+          chronoBar.style.width = `${pct}%`;
+          if (pct < 25) {
+            chronoBar.className = 'h-full bg-error shadow-[0_0_8px_#93000a] transition-all duration-300';
+          }
+        }
+      }, 100);
+
+      // Submit feedback effect
+      if (submitBtn && input) {
+        submitBtn.addEventListener('click', () => {
+          const val = input.value.trim();
+          if (!val) {
+            input.focus();
+            return;
+          }
+          submitBtn.classList.add('bg-tertiary-container', 'text-on-tertiary-container');
+          setTimeout(() => {
+            submitBtn.classList.remove('bg-tertiary-container', 'text-on-tertiary-container');
+            input.value = '';
+            if (counter) counter.textContent = '0 / 24';
+          }, 350);
+        });
+      }
+
+      // Eject button warning pulse
+      if (ejectBtn) {
+        ejectBtn.addEventListener('click', () => {
+          ejectBtn.classList.add('bg-error-container', 'text-on-error-container');
+          setTimeout(() => {
+            ejectBtn.classList.remove('bg-error-container', 'text-on-error-container');
+          }, 400);
+        });
+      }
+    })();
+  </script>
+</div></main></body></html>
