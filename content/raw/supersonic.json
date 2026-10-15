@@ -1,0 +1,5951 @@
+{
+	"domain": "supersonic",
+	"prompts": [
+		{
+			"id": "supersonic-concorde-city",
+			"text": "Name a city Concorde served on a scheduled route",
+			"kind": "city",
+			"difficulty": 1,
+			"answers": [
+				{
+					"id": "london",
+					"name": "London (Heathrow)",
+					"aliases": [
+						"heathrow",
+						"london heathrow",
+						"lhr"
+					],
+					"p": 0.3
+				},
+				{
+					"id": "newyork",
+					"name": "New York (JFK)",
+					"aliases": [
+						"nyc",
+						"jfk",
+						"new york city",
+						"new york jfk",
+						"john f kennedy",
+						"kennedy"
+					],
+					"p": 0.3
+				},
+				{
+					"id": "paris",
+					"name": "Paris (Charles de Gaulle)",
+					"aliases": [
+						"cdg",
+						"charles de gaulle",
+						"roissy",
+						"paris cdg"
+					],
+					"p": 0.2
+				},
+				{
+					"id": "washington",
+					"name": "Washington (Dulles)",
+					"aliases": [
+						"washington dc",
+						"dulles",
+						"iad",
+						"dc",
+						"washington dulles"
+					],
+					"p": 0.06
+				},
+				{
+					"id": "barbados",
+					"name": "Bridgetown, Barbados",
+					"aliases": [
+						"barbados",
+						"bridgetown",
+						"grantley adams",
+						"bgi"
+					],
+					"p": 0.03
+				},
+				{
+					"id": "bahrain",
+					"name": "Bahrain",
+					"aliases": [
+						"manama",
+						"muharraq"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "rio",
+					"name": "Rio de Janeiro",
+					"aliases": [
+						"rio",
+						"galeao",
+						"gig"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "singapore",
+					"name": "Singapore",
+					"aliases": [
+						"paya lebar"
+					],
+					"p": 0.015
+				},
+				{
+					"id": "miami",
+					"name": "Miami",
+					"aliases": [
+						"mia"
+					],
+					"p": 0.01
+				},
+				{
+					"id": "dallas",
+					"name": "Dallas/Fort Worth",
+					"aliases": [
+						"dallas",
+						"dfw",
+						"fort worth",
+						"dallas fort worth"
+					],
+					"p": 0.01
+				},
+				{
+					"id": "mexico",
+					"name": "Mexico City",
+					"aliases": [
+						"mexico",
+						"ciudad de mexico",
+						"mex"
+					],
+					"p": 0.008
+				},
+				{
+					"id": "caracas",
+					"name": "Caracas",
+					"aliases": [
+						"maiquetia",
+						"ccs"
+					],
+					"p": 0.006
+				},
+				{
+					"id": "dakar",
+					"name": "Dakar",
+					"aliases": [
+						"dkr"
+					],
+					"p": 0.004
+				},
+				{
+					"id": "azores",
+					"name": "Santa Maria (Azores)",
+					"aliases": [
+						"azores",
+						"santa maria"
+					],
+					"p": 0.002
+				}
+			],
+			"review": "Scheduled BA/Air France services incl. Braniff (Washington-Dallas) and Singapore Airlines (via Bahrain) interchanges, 1976-2003. Dakar (Rio route) and Santa Maria, Azores (Caracas route) were scheduled en-route stops and are accepted. Charter-only destinations (e.g. Toronto, many European/airshow charters) excluded."
+		},
+		{
+			"id": "supersonic-concorde-airline",
+			"text": "Name an airline that flew or held options on Concorde",
+			"kind": "airline",
+			"difficulty": 1,
+			"answers": [
+				{
+					"id": "ba",
+					"name": "British Airways",
+					"aliases": [
+						"ba",
+						"boac",
+						"british overseas airways corporation",
+						"speedbird"
+					],
+					"p": 0.45
+				},
+				{
+					"id": "af",
+					"name": "Air France",
+					"aliases": [
+						"af"
+					],
+					"p": 0.35
+				},
+				{
+					"id": "panam",
+					"name": "Pan Am",
+					"aliases": [
+						"pan american",
+						"pan american world airways"
+					],
+					"p": 0.04
+				},
+				{
+					"id": "braniff",
+					"name": "Braniff International",
+					"aliases": [
+						"braniff",
+						"braniff international airways",
+						"braniff airways"
+					],
+					"p": 0.03
+				},
+				{
+					"id": "sia",
+					"name": "Singapore Airlines",
+					"aliases": [
+						"sia",
+						"singapore"
+					],
+					"p": 0.03
+				},
+				{
+					"id": "united",
+					"name": "United Airlines",
+					"aliases": [
+						"united"
+					],
+					"p": 0.01
+				},
+				{
+					"id": "american",
+					"name": "American Airlines",
+					"aliases": [
+						"american",
+						"aa"
+					],
+					"p": 0.01
+				},
+				{
+					"id": "twa",
+					"name": "TWA",
+					"aliases": [
+						"trans world airlines",
+						"trans world"
+					],
+					"p": 0.01
+				},
+				{
+					"id": "qantas",
+					"name": "Qantas",
+					"aliases": [],
+					"p": 0.01
+				},
+				{
+					"id": "jal",
+					"name": "Japan Airlines",
+					"aliases": [
+						"jal",
+						"japan air lines"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "lufthansa",
+					"name": "Lufthansa",
+					"aliases": [],
+					"p": 0.005
+				},
+				{
+					"id": "aircanada",
+					"name": "Air Canada",
+					"aliases": [],
+					"p": 0.005
+				},
+				{
+					"id": "airindia",
+					"name": "Air India",
+					"aliases": [],
+					"p": 0.004
+				},
+				{
+					"id": "continental",
+					"name": "Continental Airlines",
+					"aliases": [
+						"continental"
+					],
+					"p": 0.003
+				},
+				{
+					"id": "eastern",
+					"name": "Eastern Air Lines",
+					"aliases": [
+						"eastern",
+						"eastern airlines"
+					],
+					"p": 0.003
+				},
+				{
+					"id": "iranair",
+					"name": "Iran Air",
+					"aliases": [
+						"homa"
+					],
+					"p": 0.003
+				},
+				{
+					"id": "mea",
+					"name": "Middle East Airlines",
+					"aliases": [
+						"mea"
+					],
+					"p": 0.002
+				},
+				{
+					"id": "sabena",
+					"name": "Sabena",
+					"aliases": [],
+					"p": 0.002
+				},
+				{
+					"id": "caac",
+					"name": "CAAC",
+					"aliases": [
+						"civil aviation administration of china"
+					],
+					"p": 0.002
+				},
+				{
+					"id": "olympic",
+					"name": "Olympic Airways",
+					"aliases": [
+						"olympic",
+						"olympic airlines"
+					],
+					"p": 0.002
+				},
+				{
+					"id": "panair",
+					"name": "Panair do Brasil",
+					"aliases": [
+						"panair"
+					],
+					"p": 0.001
+				}
+			],
+			"review": "Operators: BA (BOAC alias), Air France, Braniff (1979-80 interchange) and Singapore Airlines (joint London-Bahrain-Singapore service). Option/order holders from the 1960s list (Pan Am, Continental, American, TWA, MEA, Qantas, Air India, JAL, Sabena, Eastern, United, Braniff, Lufthansa, Air Canada) plus Iran Air and CAAC (1972). FLAG: Olympic Airways and Panair do Brasil appear in Wikipedia's order-book list but I could not confirm dates. Air China not accepted for CAAC."
+		},
+		{
+			"id": "supersonic-concorde-preserved",
+			"text": "Name a place where a Concorde airframe is preserved",
+			"kind": "place",
+			"difficulty": 3,
+			"answers": [
+				{
+					"id": "intrepid",
+					"name": "Intrepid Museum, New York (G-BOAD)",
+					"aliases": [
+						"intrepid",
+						"intrepid sea air and space museum",
+						"new york",
+						"nyc",
+						"new york city"
+					],
+					"p": 0.12
+				},
+				{
+					"id": "duxford",
+					"name": "IWM Duxford (G-AXDN)",
+					"aliases": [
+						"duxford",
+						"imperial war museum duxford",
+						"iwm duxford",
+						"imperial war museum"
+					],
+					"p": 0.1
+				},
+				{
+					"id": "lebourget",
+					"name": "Musée de l'Air et de l'Espace, Le Bourget (001, F-BTSD)",
+					"aliases": [
+						"le bourget",
+						"musee de l air et de l espace",
+						"musee de l air",
+						"paris le bourget",
+						"paris air and space museum"
+					],
+					"p": 0.1
+				},
+				{
+					"id": "filton",
+					"name": "Aerospace Bristol, Filton (G-BOAF)",
+					"aliases": [
+						"aerospace bristol",
+						"filton",
+						"bristol"
+					],
+					"p": 0.1
+				},
+				{
+					"id": "manchester",
+					"name": "Manchester Airport (G-BOAC)",
+					"aliases": [
+						"manchester",
+						"manchester airport",
+						"runway visitor park",
+						"concorde conference centre"
+					],
+					"p": 0.08
+				},
+				{
+					"id": "udvarhazy",
+					"name": "Smithsonian Udvar-Hazy Center (F-BVFA)",
+					"aliases": [
+						"udvar hazy",
+						"smithsonian",
+						"national air and space museum",
+						"nasm",
+						"chantilly",
+						"washington",
+						"dulles"
+					],
+					"p": 0.08
+				},
+				{
+					"id": "brooklands",
+					"name": "Brooklands Museum (G-BBDG)",
+					"aliases": [
+						"brooklands",
+						"weybridge"
+					],
+					"p": 0.07
+				},
+				{
+					"id": "seattle",
+					"name": "Museum of Flight, Seattle (G-BOAG)",
+					"aliases": [
+						"museum of flight",
+						"seattle",
+						"boeing field"
+					],
+					"p": 0.06
+				},
+				{
+					"id": "eastfortune",
+					"name": "National Museum of Flight, East Fortune (G-BOAA)",
+					"aliases": [
+						"east fortune",
+						"national museum of flight",
+						"national museum of flight scotland",
+						"scotland"
+					],
+					"p": 0.05
+				},
+				{
+					"id": "yeovilton",
+					"name": "Fleet Air Arm Museum, Yeovilton (002)",
+					"aliases": [
+						"yeovilton",
+						"fleet air arm museum",
+						"fleet air arm"
+					],
+					"p": 0.05
+				},
+				{
+					"id": "heathrow",
+					"name": "London Heathrow (G-BOAB, stored)",
+					"aliases": [
+						"heathrow",
+						"london heathrow",
+						"lhr",
+						"london"
+					],
+					"p": 0.05
+				},
+				{
+					"id": "barbados",
+					"name": "Barbados, Grantley Adams Airport (G-BOAE)",
+					"aliases": [
+						"barbados",
+						"grantley adams",
+						"barbados concorde experience",
+						"bridgetown"
+					],
+					"p": 0.04
+				},
+				{
+					"id": "sinsheim",
+					"name": "Auto & Technik Museum Sinsheim (F-BVFB)",
+					"aliases": [
+						"sinsheim",
+						"technik museum sinsheim",
+						"auto und technik museum"
+					],
+					"p": 0.04
+				},
+				{
+					"id": "toulouse",
+					"name": "Aeroscopia, Toulouse (F-WTSB, F-BVFC)",
+					"aliases": [
+						"aeroscopia",
+						"toulouse",
+						"blagnac",
+						"toulouse blagnac"
+					],
+					"p": 0.04
+				},
+				{
+					"id": "cdg",
+					"name": "Paris-Charles de Gaulle Airport (F-BVFF)",
+					"aliases": [
+						"charles de gaulle",
+						"cdg",
+						"roissy",
+						"paris cdg"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "orly",
+					"name": "Musée Delta, Athis-Mons / Orly (F-WTSA)",
+					"aliases": [
+						"musee delta",
+						"athis mons",
+						"orly",
+						"paris orly"
+					],
+					"p": 0.01
+				}
+			],
+			"review": "All 18 surviving airframes (F-BTSC crashed 2000, F-BVFD scrapped). Bare \"Paris\" not accepted (three Paris sites); \"London\" maps to Heathrow. G-BOAB is stored at Heathrow, not publicly displayed (still there per mid-2026 reports). FLAG: Barbados Concorde Experience opening status has varied; airframe G-BOAE remains there."
+		},
+		{
+			"id": "supersonic-concorde-registration",
+			"text": "Name a Concorde airframe's registration",
+			"kind": "code",
+			"difficulty": 3,
+			"answers": [
+				{
+					"id": "gboac",
+					"name": "G-BOAC",
+					"aliases": [
+						"boac"
+					],
+					"p": 0.18
+				},
+				{
+					"id": "fbtsc",
+					"name": "F-BTSC",
+					"aliases": [
+						"btsc"
+					],
+					"p": 0.1
+				},
+				{
+					"id": "gboaf",
+					"name": "G-BOAF",
+					"aliases": [
+						"boaf"
+					],
+					"p": 0.08
+				},
+				{
+					"id": "gboad",
+					"name": "G-BOAD",
+					"aliases": [
+						"boad"
+					],
+					"p": 0.07
+				},
+				{
+					"id": "gboaa",
+					"name": "G-BOAA",
+					"aliases": [
+						"boaa"
+					],
+					"p": 0.06
+				},
+				{
+					"id": "gboag",
+					"name": "G-BOAG",
+					"aliases": [
+						"boag"
+					],
+					"p": 0.06
+				},
+				{
+					"id": "gboab",
+					"name": "G-BOAB",
+					"aliases": [
+						"boab"
+					],
+					"p": 0.05
+				},
+				{
+					"id": "gboae",
+					"name": "G-BOAE",
+					"aliases": [
+						"boae"
+					],
+					"p": 0.05
+				},
+				{
+					"id": "fbvfa",
+					"name": "F-BVFA",
+					"aliases": [
+						"bvfa"
+					],
+					"p": 0.05
+				},
+				{
+					"id": "fwtss",
+					"name": "F-WTSS",
+					"aliases": [
+						"wtss"
+					],
+					"p": 0.04
+				},
+				{
+					"id": "gbsst",
+					"name": "G-BSST",
+					"aliases": [
+						"bsst"
+					],
+					"p": 0.04
+				},
+				{
+					"id": "fbtsd",
+					"name": "F-BTSD",
+					"aliases": [
+						"btsd"
+					],
+					"p": 0.04
+				},
+				{
+					"id": "gaxdn",
+					"name": "G-AXDN",
+					"aliases": [
+						"axdn"
+					],
+					"p": 0.03
+				},
+				{
+					"id": "fbvfb",
+					"name": "F-BVFB",
+					"aliases": [
+						"bvfb"
+					],
+					"p": 0.03
+				},
+				{
+					"id": "fbvfc",
+					"name": "F-BVFC",
+					"aliases": [
+						"bvfc"
+					],
+					"p": 0.03
+				},
+				{
+					"id": "fbvfd",
+					"name": "F-BVFD",
+					"aliases": [
+						"bvfd"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "fbvff",
+					"name": "F-BVFF",
+					"aliases": [
+						"bvff"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "gbbdg",
+					"name": "G-BBDG",
+					"aliases": [
+						"bbdg"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "fwtsa",
+					"name": "F-WTSA",
+					"aliases": [
+						"wtsa"
+					],
+					"p": 0.01
+				},
+				{
+					"id": "fwtsb",
+					"name": "F-WTSB",
+					"aliases": [
+						"wtsb"
+					],
+					"p": 0.01
+				}
+			],
+			"review": "One registration per airframe for all 20 built: prototypes F-WTSS (001) and G-BSST (002), pre-production G-AXDN (01) and F-WTSA (02), production 201-216. Excluded: temporary/earlier registrations (e.g. Braniff-interchange G-N94A_ / N94F_ and pre-delivery regs of 214/216) as I am not sure of every one."
+		},
+		{
+			"id": "supersonic-sst-engine",
+			"text": "Name an engine for a supersonic passenger jet design",
+			"kind": "engine",
+			"difficulty": 3,
+			"answers": [
+				{
+					"id": "olympus593",
+					"name": "Rolls-Royce/Snecma Olympus 593",
+					"aliases": [
+						"olympus 593",
+						"olympus",
+						"rolls royce olympus",
+						"bristol siddeley olympus",
+						"olympus 593 mk 610",
+						"rolls royce snecma olympus"
+					],
+					"p": 0.55
+				},
+				{
+					"id": "symphony",
+					"name": "Boom Symphony",
+					"aliases": [
+						"symphony",
+						"boom symphony"
+					],
+					"p": 0.12
+				},
+				{
+					"id": "nk144",
+					"name": "Kuznetsov NK-144",
+					"aliases": [
+						"nk144",
+						"kuznetsov nk144",
+						"nk144a"
+					],
+					"p": 0.1
+				},
+				{
+					"id": "ge4",
+					"name": "General Electric GE4",
+					"aliases": [
+						"ge4",
+						"ge4 j5p",
+						"ge4j5"
+					],
+					"p": 0.07
+				},
+				{
+					"id": "affinity",
+					"name": "GE Affinity",
+					"aliases": [
+						"affinity",
+						"ge affinity"
+					],
+					"p": 0.05
+				},
+				{
+					"id": "rd3651",
+					"name": "Kolesov RD-36-51",
+					"aliases": [
+						"rd3651",
+						"kolesov rd3651",
+						"rd36",
+						"rd3651a"
+					],
+					"p": 0.04
+				},
+				{
+					"id": "nk321",
+					"name": "Kuznetsov NK-321",
+					"aliases": [
+						"nk321",
+						"nk32"
+					],
+					"p": 0.03
+				},
+				{
+					"id": "jtf17",
+					"name": "Pratt & Whitney JTF17",
+					"aliases": [
+						"jtf17",
+						"pratt whitney jtf17",
+						"pw jtf17"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "jt8d219",
+					"name": "Pratt & Whitney JT8D-219",
+					"aliases": [
+						"jt8d219",
+						"jt8d"
+					],
+					"p": 0.01
+				},
+				{
+					"id": "chimera",
+					"name": "Hermeus Chimera",
+					"aliases": [
+						"chimera",
+						"hermeus chimera"
+					],
+					"p": 0.01
+				}
+			],
+			"review": "Concorde (Olympus 593), Tu-144S (NK-144), Tu-144D (RD-36-51), Tu-144LL (NK-321, the NK-32 derivative), Boeing 2707 (GE4), JTF17 (P&W's US SST competitor engine), Boom Overture (Symphony), Aerion AS2 (GE Affinity; JT8D-219 was its earlier planned engine). FLAG: Hermeus Chimera is the Quarterhorse TBCC engine, only loosely tied to the Halcyon airliner concept; NK-32 alias accepted for NK-321."
+		},
+		{
+			"id": "supersonic-tupolev",
+			"text": "Name a Tupolev aircraft that has flown supersonic",
+			"kind": "aircraft",
+			"difficulty": 2,
+			"answers": [
+				{
+					"id": "tu144",
+					"name": "Tupolev Tu-144",
+					"aliases": [
+						"tu144",
+						"concordski",
+						"charger",
+						"tu144d",
+						"tu144s",
+						"tu144ll"
+					],
+					"p": 0.35
+				},
+				{
+					"id": "tu160",
+					"name": "Tupolev Tu-160",
+					"aliases": [
+						"tu160",
+						"blackjack",
+						"white swan",
+						"tu160m"
+					],
+					"p": 0.25
+				},
+				{
+					"id": "tu22m",
+					"name": "Tupolev Tu-22M",
+					"aliases": [
+						"tu22m",
+						"tu22m3",
+						"backfire",
+						"tu22m3m"
+					],
+					"p": 0.15
+				},
+				{
+					"id": "tu22",
+					"name": "Tupolev Tu-22",
+					"aliases": [
+						"tu22",
+						"blinder"
+					],
+					"p": 0.1
+				},
+				{
+					"id": "tu128",
+					"name": "Tupolev Tu-128",
+					"aliases": [
+						"tu128",
+						"tu28",
+						"fiddler"
+					],
+					"p": 0.08
+				},
+				{
+					"id": "tu98",
+					"name": "Tupolev Tu-98",
+					"aliases": [
+						"tu98",
+						"backfin"
+					],
+					"p": 0.03
+				},
+				{
+					"id": "tu123",
+					"name": "Tupolev Tu-123 Yastreb (drone)",
+					"aliases": [
+						"tu123",
+						"yastreb",
+						"dbr1",
+						"tu139"
+					],
+					"p": 0.03
+				}
+			],
+			"review": "Includes the uncrewed Tu-123 recon drone (and its Tu-139 derivative as alias). FLAG: Tu-98 prototype believed to have reached ~1,238 km/h (Mach ~1.1) but I could not confirm. Excluded: Tu-121 (cruise-missile prototype), Tu-144 \"Tu-244/444\" projects (not flown)."
+		},
+		{
+			"id": "supersonic-us-mach2-fighter",
+			"text": "Name a US fighter capable of Mach 2 or more",
+			"kind": "aircraft",
+			"difficulty": 1,
+			"answers": [
+				{
+					"id": "f15",
+					"name": "McDonnell Douglas F-15 Eagle",
+					"aliases": [
+						"f15",
+						"eagle",
+						"f15e",
+						"strike eagle",
+						"f15ex",
+						"eagle ii",
+						"f15c",
+						"f15a"
+					],
+					"p": 0.25
+				},
+				{
+					"id": "f22",
+					"name": "Lockheed Martin F-22 Raptor",
+					"aliases": [
+						"f22",
+						"raptor",
+						"yf22",
+						"f22a"
+					],
+					"p": 0.15
+				},
+				{
+					"id": "f14",
+					"name": "Grumman F-14 Tomcat",
+					"aliases": [
+						"f14",
+						"tomcat"
+					],
+					"p": 0.15
+				},
+				{
+					"id": "f16",
+					"name": "General Dynamics F-16 Fighting Falcon",
+					"aliases": [
+						"f16",
+						"fighting falcon",
+						"viper",
+						"f16xl",
+						"f16c"
+					],
+					"p": 0.12
+				},
+				{
+					"id": "f4",
+					"name": "McDonnell F-4 Phantom II",
+					"aliases": [
+						"f4",
+						"phantom",
+						"phantom ii",
+						"f4e",
+						"f4j",
+						"f4h"
+					],
+					"p": 0.1
+				},
+				{
+					"id": "f104",
+					"name": "Lockheed F-104 Starfighter",
+					"aliases": [
+						"f104",
+						"starfighter"
+					],
+					"p": 0.07
+				},
+				{
+					"id": "f111",
+					"name": "General Dynamics F-111",
+					"aliases": [
+						"f111",
+						"aardvark",
+						"fb111",
+						"f111b"
+					],
+					"p": 0.04
+				},
+				{
+					"id": "f106",
+					"name": "Convair F-106 Delta Dart",
+					"aliases": [
+						"f106",
+						"delta dart"
+					],
+					"p": 0.03
+				},
+				{
+					"id": "f105",
+					"name": "Republic F-105 Thunderchief",
+					"aliases": [
+						"f105",
+						"thunderchief",
+						"thud"
+					],
+					"p": 0.03
+				},
+				{
+					"id": "yf12",
+					"name": "Lockheed YF-12",
+					"aliases": [
+						"yf12",
+						"yf12a"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "yf23",
+					"name": "Northrop YF-23",
+					"aliases": [
+						"yf23",
+						"black widow ii"
+					],
+					"p": 0.015
+				},
+				{
+					"id": "f20",
+					"name": "Northrop F-20 Tigershark",
+					"aliases": [
+						"f20",
+						"tigershark",
+						"f5g"
+					],
+					"p": 0.01
+				},
+				{
+					"id": "f107",
+					"name": "North American F-107",
+					"aliases": [
+						"f107",
+						"f107a",
+						"yf107"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "xf8u3",
+					"name": "Vought XF8U-3 Crusader III",
+					"aliases": [
+						"xf8u3",
+						"crusader iii",
+						"f8u3"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "f11f1f",
+					"name": "Grumman F11F-1F Super Tiger",
+					"aliases": [
+						"f11f1f",
+						"super tiger"
+					],
+					"p": 0.005
+				}
+			],
+			"review": "Threshold: published top speed Mach 2.0 or more. Excluded: F-35 (1.6), F/A-18 family (1.6-1.8), F-101 (1.7), F-100/F-102/F-8/F-5, YF-17, A-5 Vigilante (attack). FLAG: F-107, YF-23 and F-20 included on reported \"Mach 2-class\" figures."
+		},
+		{
+			"id": "supersonic-russian-mach2-fighter",
+			"text": "Name a Soviet or Russian fighter capable of Mach 2",
+			"kind": "aircraft",
+			"difficulty": 1,
+			"answers": [
+				{
+					"id": "mig21",
+					"name": "MiG-21",
+					"aliases": [
+						"mig21",
+						"fishbed"
+					],
+					"p": 0.2
+				},
+				{
+					"id": "mig29",
+					"name": "MiG-29",
+					"aliases": [
+						"mig29",
+						"fulcrum",
+						"mig29k",
+						"mig29m",
+						"mig33"
+					],
+					"p": 0.15
+				},
+				{
+					"id": "su27",
+					"name": "Sukhoi Su-27",
+					"aliases": [
+						"su27",
+						"flanker",
+						"t10",
+						"su27sm"
+					],
+					"p": 0.15
+				},
+				{
+					"id": "mig25",
+					"name": "MiG-25",
+					"aliases": [
+						"mig25",
+						"foxbat",
+						"ye155"
+					],
+					"p": 0.1
+				},
+				{
+					"id": "mig31",
+					"name": "MiG-31",
+					"aliases": [
+						"mig31",
+						"foxhound",
+						"mig31bm"
+					],
+					"p": 0.08
+				},
+				{
+					"id": "su35",
+					"name": "Sukhoi Su-35",
+					"aliases": [
+						"su35",
+						"su35s",
+						"su27m",
+						"su37"
+					],
+					"p": 0.07
+				},
+				{
+					"id": "su57",
+					"name": "Sukhoi Su-57",
+					"aliases": [
+						"su57",
+						"felon",
+						"t50",
+						"pak fa"
+					],
+					"p": 0.07
+				},
+				{
+					"id": "su30",
+					"name": "Sukhoi Su-30",
+					"aliases": [
+						"su30",
+						"su30mki",
+						"su30sm",
+						"su30mkk"
+					],
+					"p": 0.06
+				},
+				{
+					"id": "mig23",
+					"name": "MiG-23",
+					"aliases": [
+						"mig23",
+						"flogger"
+					],
+					"p": 0.04
+				},
+				{
+					"id": "su33",
+					"name": "Sukhoi Su-33",
+					"aliases": [
+						"su33",
+						"su27k"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "mig35",
+					"name": "MiG-35",
+					"aliases": [
+						"mig35"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "su15",
+					"name": "Sukhoi Su-15",
+					"aliases": [
+						"su15",
+						"flagon"
+					],
+					"p": 0.015
+				},
+				{
+					"id": "su9",
+					"name": "Sukhoi Su-9",
+					"aliases": [
+						"su9",
+						"fishpot"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "su11",
+					"name": "Sukhoi Su-11",
+					"aliases": [
+						"su11"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "ye152",
+					"name": "Mikoyan Ye-152 / Ye-166",
+					"aliases": [
+						"ye152",
+						"ye166",
+						"e152",
+						"e166",
+						"ye150"
+					],
+					"p": 0.003
+				}
+			],
+			"review": "Published top speed ~Mach 2.0+. Excluded: MiG-19, MiG-27 (1.7), Su-7, Su-17/22, Su-24, Su-34 (1.8), Yak-28P, Tu-128, Yak-141, Su-47 and MiG-1.44 (demonstrators; unclear/never demonstrated). FLAG: Su-9 (~2,100+ km/h) borderline Mach 2."
+		},
+		{
+			"id": "supersonic-european-mach2-jet",
+			"text": "Name a European-designed jet capable of Mach 2",
+			"kind": "aircraft",
+			"difficulty": 1,
+			"answers": [
+				{
+					"id": "typhoon",
+					"name": "Eurofighter Typhoon",
+					"aliases": [
+						"typhoon",
+						"eurofighter",
+						"eurofighter typhoon",
+						"ef2000"
+					],
+					"p": 0.2
+				},
+				{
+					"id": "mirage2000",
+					"name": "Dassault Mirage 2000",
+					"aliases": [
+						"mirage 2000",
+						"m2000",
+						"mirage 2000 5",
+						"mirage 2000n",
+						"mirage 2000d"
+					],
+					"p": 0.12
+				},
+				{
+					"id": "mirage3",
+					"name": "Dassault Mirage III",
+					"aliases": [
+						"mirage iii",
+						"mirage 3",
+						"mirage iiic",
+						"mirage iiie"
+					],
+					"p": 0.1
+				},
+				{
+					"id": "concorde",
+					"name": "Concorde",
+					"aliases": [
+						"bac concorde",
+						"aerospatiale concorde",
+						"concord"
+					],
+					"p": 0.1
+				},
+				{
+					"id": "gripen",
+					"name": "Saab JAS 39 Gripen",
+					"aliases": [
+						"gripen",
+						"jas 39",
+						"saab gripen",
+						"saab 39"
+					],
+					"p": 0.1
+				},
+				{
+					"id": "tornado",
+					"name": "Panavia Tornado",
+					"aliases": [
+						"tornado",
+						"tornado adv",
+						"tornado ids",
+						"tornado f3",
+						"tornado gr4"
+					],
+					"p": 0.08
+				},
+				{
+					"id": "lightning",
+					"name": "English Electric Lightning",
+					"aliases": [
+						"lightning",
+						"bac lightning",
+						"ee lightning"
+					],
+					"p": 0.07
+				},
+				{
+					"id": "draken",
+					"name": "Saab 35 Draken",
+					"aliases": [
+						"draken",
+						"saab 35",
+						"saab draken"
+					],
+					"p": 0.04
+				},
+				{
+					"id": "viggen",
+					"name": "Saab 37 Viggen",
+					"aliases": [
+						"viggen",
+						"saab 37",
+						"ja37",
+						"aj37",
+						"saab viggen"
+					],
+					"p": 0.04
+				},
+				{
+					"id": "miragef1",
+					"name": "Dassault Mirage F1",
+					"aliases": [
+						"mirage f1",
+						"mirage f1c"
+					],
+					"p": 0.04
+				},
+				{
+					"id": "mirage4",
+					"name": "Dassault Mirage IV",
+					"aliases": [
+						"mirage iv",
+						"mirage 4",
+						"mirage iva"
+					],
+					"p": 0.03
+				},
+				{
+					"id": "mirage5",
+					"name": "Dassault Mirage 5",
+					"aliases": [
+						"mirage 5",
+						"mirage v"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "tsr2",
+					"name": "BAC TSR-2",
+					"aliases": [
+						"tsr2"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "mirage4000",
+					"name": "Dassault Mirage 4000",
+					"aliases": [
+						"mirage 4000",
+						"super mirage 4000"
+					],
+					"p": 0.01
+				},
+				{
+					"id": "mirage50",
+					"name": "Dassault Mirage 50",
+					"aliases": [
+						"mirage 50"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "mirageg",
+					"name": "Dassault Mirage G",
+					"aliases": [
+						"mirage g",
+						"mirage g8",
+						"mirage g4"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "mirage3v",
+					"name": "Dassault Mirage IIIV",
+					"aliases": [
+						"mirage iiiv",
+						"mirage 3v"
+					],
+					"p": 0.003
+				},
+				{
+					"id": "griffon",
+					"name": "Nord 1500 Griffon",
+					"aliases": [
+						"griffon",
+						"nord griffon",
+						"griffon ii"
+					],
+					"p": 0.003
+				}
+			],
+			"review": "Published top speed Mach 2.0+. FLAG: Rafale excluded (Dassault quotes Mach 1.8) - players may expect it. Also excluded: Jaguar (1.6), Fairey Delta 2 (1.73), Bristol 188 (1.88), BAC 221, SO.9050 Trident, Super Mystere; Israeli Kfir (not European)."
+		},
+		{
+			"id": "supersonic-mach2-country",
+			"text": "Name a country that has designed a Mach 2 combat jet",
+			"kind": "country",
+			"difficulty": 1,
+			"answers": [
+				{
+					"id": "usa",
+					"name": "United States",
+					"aliases": [
+						"usa",
+						"us",
+						"united states",
+						"america",
+						"united states of america",
+						"u s a"
+					],
+					"p": 0.3
+				},
+				{
+					"id": "russia",
+					"name": "Soviet Union / Russia",
+					"aliases": [
+						"russia",
+						"soviet union",
+						"ussr",
+						"russian federation"
+					],
+					"p": 0.25
+				},
+				{
+					"id": "france",
+					"name": "France",
+					"aliases": [],
+					"p": 0.12
+				},
+				{
+					"id": "uk",
+					"name": "United Kingdom",
+					"aliases": [
+						"uk",
+						"britain",
+						"great britain",
+						"england"
+					],
+					"p": 0.1
+				},
+				{
+					"id": "china",
+					"name": "China",
+					"aliases": [
+						"prc",
+						"peoples republic of china"
+					],
+					"p": 0.07
+				},
+				{
+					"id": "sweden",
+					"name": "Sweden",
+					"aliases": [],
+					"p": 0.05
+				},
+				{
+					"id": "israel",
+					"name": "Israel",
+					"aliases": [],
+					"p": 0.02
+				},
+				{
+					"id": "japan",
+					"name": "Japan",
+					"aliases": [],
+					"p": 0.02
+				},
+				{
+					"id": "germany",
+					"name": "Germany",
+					"aliases": [
+						"west germany"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "italy",
+					"name": "Italy",
+					"aliases": [],
+					"p": 0.015
+				},
+				{
+					"id": "spain",
+					"name": "Spain",
+					"aliases": [],
+					"p": 0.01
+				},
+				{
+					"id": "canada",
+					"name": "Canada",
+					"aliases": [],
+					"p": 0.005
+				}
+			],
+			"review": "Designed alone or as a partner: Germany/Italy (Tornado, Typhoon), Spain (Typhoon), Japan (Mitsubishi F-2, Mach 2.0, co-developed with Lockheed), Israel (Kfir, Mach 2.3). FLAG: Canada via Avro Arrow (designed Mach 2+, reached Mach 1.98). Excluded: India (Tejas), South Korea (KF-21), Taiwan (F-CK-1), Pakistan (JF-17), all under Mach 2; South Africa (Cheetah is a Mirage III rebuild)."
+		},
+		{
+			"id": "supersonic-mach2-maker",
+			"text": "Name a company that designed a Mach 2 fighter",
+			"kind": "manufacturer",
+			"difficulty": 1,
+			"answers": [
+				{
+					"id": "lockheed",
+					"name": "Lockheed / Lockheed Martin",
+					"aliases": [
+						"lockheed",
+						"lockheed martin",
+						"skunk works"
+					],
+					"p": 0.25
+				},
+				{
+					"id": "sukhoi",
+					"name": "Sukhoi",
+					"aliases": [],
+					"p": 0.12
+				},
+				{
+					"id": "mikoyan",
+					"name": "Mikoyan (MiG)",
+					"aliases": [
+						"mikoyan",
+						"mig",
+						"mikoyan gurevich",
+						"rsk mig"
+					],
+					"p": 0.12
+				},
+				{
+					"id": "boeing",
+					"name": "Boeing",
+					"aliases": [],
+					"p": 0.1
+				},
+				{
+					"id": "dassault",
+					"name": "Dassault",
+					"aliases": [
+						"dassault aviation"
+					],
+					"p": 0.08
+				},
+				{
+					"id": "mcdonnell",
+					"name": "McDonnell / McDonnell Douglas",
+					"aliases": [
+						"mcdonnell douglas",
+						"mcdonnell",
+						"mdd",
+						"mcdonnell aircraft"
+					],
+					"p": 0.06
+				},
+				{
+					"id": "gd",
+					"name": "General Dynamics",
+					"aliases": [
+						"general dynamics",
+						"gd"
+					],
+					"p": 0.04
+				},
+				{
+					"id": "grumman",
+					"name": "Grumman",
+					"aliases": [],
+					"p": 0.04
+				},
+				{
+					"id": "saab",
+					"name": "Saab",
+					"aliases": [],
+					"p": 0.03
+				},
+				{
+					"id": "northrop",
+					"name": "Northrop",
+					"aliases": [
+						"northrop grumman"
+					],
+					"p": 0.03
+				},
+				{
+					"id": "eurofighter",
+					"name": "Eurofighter",
+					"aliases": [
+						"eurofighter gmbh"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "bae",
+					"name": "BAE Systems",
+					"aliases": [
+						"bae systems",
+						"bae",
+						"british aerospace",
+						"bac",
+						"british aircraft corporation"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "chengdu",
+					"name": "Chengdu",
+					"aliases": [
+						"chengdu aircraft",
+						"avic chengdu",
+						"cac"
+					],
+					"p": 0.015
+				},
+				{
+					"id": "shenyang",
+					"name": "Shenyang",
+					"aliases": [
+						"shenyang aircraft",
+						"avic shenyang",
+						"sac"
+					],
+					"p": 0.01
+				},
+				{
+					"id": "republic",
+					"name": "Republic Aviation",
+					"aliases": [
+						"republic"
+					],
+					"p": 0.01
+				},
+				{
+					"id": "convair",
+					"name": "Convair",
+					"aliases": [],
+					"p": 0.01
+				},
+				{
+					"id": "englishelectric",
+					"name": "English Electric",
+					"aliases": [],
+					"p": 0.01
+				},
+				{
+					"id": "panavia",
+					"name": "Panavia",
+					"aliases": [],
+					"p": 0.005
+				},
+				{
+					"id": "mitsubishi",
+					"name": "Mitsubishi",
+					"aliases": [
+						"mitsubishi heavy industries",
+						"mhi"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "iai",
+					"name": "Israel Aerospace Industries",
+					"aliases": [
+						"iai",
+						"israel aircraft industries"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "avrocanada",
+					"name": "Avro Canada",
+					"aliases": [
+						"avro canada",
+						"avro"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "northamerican",
+					"name": "North American Aviation",
+					"aliases": [
+						"north american",
+						"naa"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "vought",
+					"name": "Vought",
+					"aliases": [
+						"chance vought",
+						"ltv"
+					],
+					"p": 0.003
+				},
+				{
+					"id": "airbus",
+					"name": "Airbus (Eurofighter/Tornado partner)",
+					"aliases": [
+						"airbus",
+						"airbus defence and space",
+						"dasa",
+						"mbb",
+						"messerschmitt bolkow blohm",
+						"casa",
+						"eads"
+					],
+					"p": 0.003
+				},
+				{
+					"id": "leonardo",
+					"name": "Leonardo (Alenia/Aeritalia)",
+					"aliases": [
+						"leonardo",
+						"alenia",
+						"aeritalia",
+						"alenia aermacchi"
+					],
+					"p": 0.002
+				}
+			],
+			"review": "Designers of fighters with published top speed Mach 2+: Lockheed (F-104, YF-12, F-22), McDonnell/MDD (F-4, F-15), Boeing (F-15EX, F-22 partner), GD (F-16, F-111), Convair (F-106), Republic (F-105), Grumman (F-14, F11F-1F), Northrop (F-20, YF-23), Vought (XF8U-3), North American (F-107), Dassault, Saab, English Electric, Panavia and partners, Eurofighter and partners, Mikoyan, Sukhoi, Chengdu (J-20), Shenyang (J-8, J-11/15/16), Mitsubishi (F-2), IAI (Kfir). FLAG: Avro Canada (Arrow reached Mach 1.98). Excluded: KAI, AIDC, HAL/ADA, PAC (fighters under Mach 2), Atlas (Cheetah rebuilds), licence builders (Canadair, Fiat)."
+		},
+		{
+			"id": "supersonic-jkt-supersonic",
+			"text": "Name a supersonic jet designed in Japan, Korea or Taiwan",
+			"kind": "aircraft",
+			"difficulty": 2,
+			"answers": [
+				{
+					"id": "t50",
+					"name": "KAI T-50 Golden Eagle / FA-50",
+					"aliases": [
+						"t50",
+						"golden eagle",
+						"fa50",
+						"ta50",
+						"kai t50",
+						"tf50"
+					],
+					"p": 0.3
+				},
+				{
+					"id": "kf21",
+					"name": "KAI KF-21 Boramae",
+					"aliases": [
+						"kf21",
+						"boramae",
+						"kfx"
+					],
+					"p": 0.25
+				},
+				{
+					"id": "f2",
+					"name": "Mitsubishi F-2",
+					"aliases": [
+						"f2",
+						"mitsubishi f2",
+						"viper zero"
+					],
+					"p": 0.15
+				},
+				{
+					"id": "fck1",
+					"name": "AIDC F-CK-1 Ching-kuo",
+					"aliases": [
+						"fck1",
+						"ching kuo",
+						"idf",
+						"indigenous defense fighter"
+					],
+					"p": 0.12
+				},
+				{
+					"id": "f1",
+					"name": "Mitsubishi F-1",
+					"aliases": [
+						"f1",
+						"mitsubishi f1"
+					],
+					"p": 0.1
+				},
+				{
+					"id": "t2",
+					"name": "Mitsubishi T-2",
+					"aliases": [
+						"t2",
+						"mitsubishi t2"
+					],
+					"p": 0.08
+				}
+			],
+			"review": "Excluded: Mitsubishi X-2 Shinshin (stealth demonstrator, not known to have flown supersonic), AIDC T-5 (subsonic), licence-built types (F-104J, F-4EJ, F-15J, KF-16)."
+		},
+		{
+			"id": "supersonic-f15-country",
+			"text": "Name a country that has operated the F-15 Eagle",
+			"kind": "country",
+			"difficulty": 1,
+			"answers": [
+				{
+					"id": "usa",
+					"name": "United States",
+					"aliases": [
+						"usa",
+						"us",
+						"united states",
+						"america",
+						"united states of america",
+						"u s a"
+					],
+					"p": 0.4
+				},
+				{
+					"id": "israel",
+					"name": "Israel",
+					"aliases": [],
+					"p": 0.2
+				},
+				{
+					"id": "japan",
+					"name": "Japan",
+					"aliases": [],
+					"p": 0.12
+				},
+				{
+					"id": "saudi",
+					"name": "Saudi Arabia",
+					"aliases": [
+						"saudi",
+						"ksa"
+					],
+					"p": 0.12
+				},
+				{
+					"id": "korea",
+					"name": "South Korea",
+					"aliases": [
+						"korea",
+						"republic of korea",
+						"rok"
+					],
+					"p": 0.07
+				},
+				{
+					"id": "singapore",
+					"name": "Singapore",
+					"aliases": [],
+					"p": 0.05
+				},
+				{
+					"id": "qatar",
+					"name": "Qatar",
+					"aliases": [],
+					"p": 0.04
+				}
+			],
+			"review": "All variants incl. F-15E derivatives (F-15I/K/SG/SA/QA) and F-15EX. Excluded: Indonesia (2023 F-15EX MoU never became a contract; Boeing ended the campaign Feb 2026)."
+		},
+		{
+			"id": "supersonic-mig21-country",
+			"text": "Name a country that has operated the MiG-21",
+			"kind": "country",
+			"difficulty": 1,
+			"answers": [
+				{
+					"id": "russia",
+					"name": "Soviet Union / Russia",
+					"aliases": [
+						"russia",
+						"soviet union",
+						"ussr"
+					],
+					"p": 0.25
+				},
+				{
+					"id": "india",
+					"name": "India",
+					"aliases": [],
+					"p": 0.2
+				},
+				{
+					"id": "vietnam",
+					"name": "Vietnam",
+					"aliases": [
+						"north vietnam",
+						"viet nam"
+					],
+					"p": 0.07
+				},
+				{
+					"id": "egypt",
+					"name": "Egypt",
+					"aliases": [
+						"united arab republic"
+					],
+					"p": 0.05
+				},
+				{
+					"id": "northkorea",
+					"name": "North Korea",
+					"aliases": [
+						"dprk"
+					],
+					"p": 0.04
+				},
+				{
+					"id": "cuba",
+					"name": "Cuba",
+					"aliases": [],
+					"p": 0.03
+				},
+				{
+					"id": "syria",
+					"name": "Syria",
+					"aliases": [],
+					"p": 0.03
+				},
+				{
+					"id": "china",
+					"name": "China",
+					"aliases": [
+						"prc"
+					],
+					"p": 0.03
+				},
+				{
+					"id": "poland",
+					"name": "Poland",
+					"aliases": [],
+					"p": 0.03
+				},
+				{
+					"id": "romania",
+					"name": "Romania",
+					"aliases": [],
+					"p": 0.03
+				},
+				{
+					"id": "iraq",
+					"name": "Iraq",
+					"aliases": [],
+					"p": 0.02
+				},
+				{
+					"id": "germany",
+					"name": "East Germany / Germany",
+					"aliases": [
+						"east germany",
+						"germany",
+						"gdr",
+						"ddr"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "czechoslovakia",
+					"name": "Czechoslovakia",
+					"aliases": [],
+					"p": 0.02
+				},
+				{
+					"id": "croatia",
+					"name": "Croatia",
+					"aliases": [],
+					"p": 0.02
+				},
+				{
+					"id": "yugoslavia",
+					"name": "Yugoslavia / Serbia",
+					"aliases": [
+						"yugoslavia",
+						"serbia",
+						"serbia and montenegro"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "finland",
+					"name": "Finland",
+					"aliases": [],
+					"p": 0.02
+				},
+				{
+					"id": "bulgaria",
+					"name": "Bulgaria",
+					"aliases": [],
+					"p": 0.02
+				},
+				{
+					"id": "hungary",
+					"name": "Hungary",
+					"aliases": [],
+					"p": 0.015
+				},
+				{
+					"id": "usa",
+					"name": "United States",
+					"aliases": [
+						"usa",
+						"us",
+						"united states",
+						"america",
+						"united states of america",
+						"u s a"
+					],
+					"p": 0.01
+				},
+				{
+					"id": "czech",
+					"name": "Czech Republic",
+					"aliases": [
+						"czechia"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "slovakia",
+					"name": "Slovakia",
+					"aliases": [],
+					"p": 0.005
+				},
+				{
+					"id": "ukraine",
+					"name": "Ukraine",
+					"aliases": [],
+					"p": 0.005
+				},
+				{
+					"id": "libya",
+					"name": "Libya",
+					"aliases": [],
+					"p": 0.005
+				},
+				{
+					"id": "algeria",
+					"name": "Algeria",
+					"aliases": [],
+					"p": 0.005
+				},
+				{
+					"id": "indonesia",
+					"name": "Indonesia",
+					"aliases": [],
+					"p": 0.005
+				},
+				{
+					"id": "afghanistan",
+					"name": "Afghanistan",
+					"aliases": [],
+					"p": 0.005
+				},
+				{
+					"id": "bangladesh",
+					"name": "Bangladesh",
+					"aliases": [],
+					"p": 0.005
+				},
+				{
+					"id": "yemen",
+					"name": "Yemen",
+					"aliases": [
+						"south yemen",
+						"north yemen"
+					],
+					"p": 0.004
+				},
+				{
+					"id": "ethiopia",
+					"name": "Ethiopia",
+					"aliases": [],
+					"p": 0.004
+				},
+				{
+					"id": "angola",
+					"name": "Angola",
+					"aliases": [],
+					"p": 0.004
+				},
+				{
+					"id": "mongolia",
+					"name": "Mongolia",
+					"aliases": [],
+					"p": 0.003
+				},
+				{
+					"id": "laos",
+					"name": "Laos",
+					"aliases": [],
+					"p": 0.003
+				},
+				{
+					"id": "cambodia",
+					"name": "Cambodia",
+					"aliases": [
+						"kampuchea"
+					],
+					"p": 0.003
+				},
+				{
+					"id": "sudan",
+					"name": "Sudan",
+					"aliases": [],
+					"p": 0.003
+				},
+				{
+					"id": "belarus",
+					"name": "Belarus",
+					"aliases": [],
+					"p": 0.003
+				},
+				{
+					"id": "georgia",
+					"name": "Georgia",
+					"aliases": [],
+					"p": 0.002
+				},
+				{
+					"id": "azerbaijan",
+					"name": "Azerbaijan",
+					"aliases": [],
+					"p": 0.002
+				},
+				{
+					"id": "turkmenistan",
+					"name": "Turkmenistan",
+					"aliases": [],
+					"p": 0.002
+				},
+				{
+					"id": "kyrgyzstan",
+					"name": "Kyrgyzstan",
+					"aliases": [],
+					"p": 0.002
+				},
+				{
+					"id": "somalia",
+					"name": "Somalia",
+					"aliases": [],
+					"p": 0.002
+				},
+				{
+					"id": "uganda",
+					"name": "Uganda",
+					"aliases": [],
+					"p": 0.002
+				},
+				{
+					"id": "tanzania",
+					"name": "Tanzania",
+					"aliases": [],
+					"p": 0.002
+				},
+				{
+					"id": "mozambique",
+					"name": "Mozambique",
+					"aliases": [],
+					"p": 0.002
+				},
+				{
+					"id": "zambia",
+					"name": "Zambia",
+					"aliases": [],
+					"p": 0.002
+				},
+				{
+					"id": "nigeria",
+					"name": "Nigeria",
+					"aliases": [],
+					"p": 0.002
+				},
+				{
+					"id": "guinea",
+					"name": "Guinea",
+					"aliases": [],
+					"p": 0.002
+				},
+				{
+					"id": "guineabissau",
+					"name": "Guinea-Bissau",
+					"aliases": [],
+					"p": 0.002
+				},
+				{
+					"id": "mali",
+					"name": "Mali",
+					"aliases": [],
+					"p": 0.002
+				},
+				{
+					"id": "madagascar",
+					"name": "Madagascar",
+					"aliases": [],
+					"p": 0.002
+				},
+				{
+					"id": "burkinafaso",
+					"name": "Burkina Faso",
+					"aliases": [],
+					"p": 0.002
+				}
+			],
+			"review": "MiG-21 proper, not Chinese J-7/F-7-only operators (e.g. Pakistan, Sri Lanka, Zimbabwe, Namibia, Iran, Myanmar). US included for evaluation/aggressor use (Have Doughnut, Constant Peg). India retired its last MiG-21s in Sept 2025. FLAG/excluded for uncertainty: Chad, Republic of the Congo, Kazakhstan, Uzbekistan, Eritrea, Israel (evaluated a defected Iraqi jet)."
+		},
+		{
+			"id": "supersonic-f104-country",
+			"text": "Name a country that has operated the F-104 Starfighter",
+			"kind": "country",
+			"difficulty": 2,
+			"answers": [
+				{
+					"id": "germany",
+					"name": "West Germany",
+					"aliases": [
+						"germany"
+					],
+					"p": 0.2
+				},
+				{
+					"id": "usa",
+					"name": "United States",
+					"aliases": [
+						"usa",
+						"us",
+						"united states",
+						"america",
+						"united states of america",
+						"u s a"
+					],
+					"p": 0.15
+				},
+				{
+					"id": "italy",
+					"name": "Italy",
+					"aliases": [],
+					"p": 0.12
+				},
+				{
+					"id": "canada",
+					"name": "Canada",
+					"aliases": [],
+					"p": 0.08
+				},
+				{
+					"id": "japan",
+					"name": "Japan",
+					"aliases": [],
+					"p": 0.07
+				},
+				{
+					"id": "netherlands",
+					"name": "Netherlands",
+					"aliases": [
+						"holland"
+					],
+					"p": 0.06
+				},
+				{
+					"id": "belgium",
+					"name": "Belgium",
+					"aliases": [],
+					"p": 0.05
+				},
+				{
+					"id": "turkey",
+					"name": "Turkey",
+					"aliases": [
+						"turkiye"
+					],
+					"p": 0.05
+				},
+				{
+					"id": "norway",
+					"name": "Norway",
+					"aliases": [],
+					"p": 0.04
+				},
+				{
+					"id": "denmark",
+					"name": "Denmark",
+					"aliases": [],
+					"p": 0.04
+				},
+				{
+					"id": "greece",
+					"name": "Greece",
+					"aliases": [],
+					"p": 0.04
+				},
+				{
+					"id": "taiwan",
+					"name": "Taiwan",
+					"aliases": [
+						"republic of china",
+						"roc"
+					],
+					"p": 0.04
+				},
+				{
+					"id": "pakistan",
+					"name": "Pakistan",
+					"aliases": [],
+					"p": 0.03
+				},
+				{
+					"id": "jordan",
+					"name": "Jordan",
+					"aliases": [],
+					"p": 0.02
+				},
+				{
+					"id": "spain",
+					"name": "Spain",
+					"aliases": [],
+					"p": 0.02
+				}
+			],
+			"review": "All 15 military operators (incl. NASA under US). Civilian operator Starfighters Inc. not separately relevant."
+		},
+		{
+			"id": "supersonic-mirage2000-country",
+			"text": "Name a country that has operated the Mirage 2000",
+			"kind": "country",
+			"difficulty": 2,
+			"answers": [
+				{
+					"id": "france",
+					"name": "France",
+					"aliases": [],
+					"p": 0.3
+				},
+				{
+					"id": "india",
+					"name": "India",
+					"aliases": [],
+					"p": 0.2
+				},
+				{
+					"id": "greece",
+					"name": "Greece",
+					"aliases": [],
+					"p": 0.1
+				},
+				{
+					"id": "ukraine",
+					"name": "Ukraine",
+					"aliases": [],
+					"p": 0.08
+				},
+				{
+					"id": "uae",
+					"name": "United Arab Emirates",
+					"aliases": [
+						"uae",
+						"abu dhabi",
+						"emirates"
+					],
+					"p": 0.07
+				},
+				{
+					"id": "taiwan",
+					"name": "Taiwan",
+					"aliases": [
+						"republic of china",
+						"roc"
+					],
+					"p": 0.06
+				},
+				{
+					"id": "egypt",
+					"name": "Egypt",
+					"aliases": [],
+					"p": 0.05
+				},
+				{
+					"id": "peru",
+					"name": "Peru",
+					"aliases": [],
+					"p": 0.04
+				},
+				{
+					"id": "qatar",
+					"name": "Qatar",
+					"aliases": [],
+					"p": 0.04
+				},
+				{
+					"id": "brazil",
+					"name": "Brazil",
+					"aliases": [],
+					"p": 0.04
+				}
+			],
+			"review": "Ukraine receiving ex-French Mirage 2000-5F since Feb 2025. Excluded: Indonesia (ex-Qatari purchase shelved), Iraq (1980s order cancelled)."
+		},
+		{
+			"id": "supersonic-miragef1-country",
+			"text": "Name a country that has operated the Mirage F1",
+			"kind": "country",
+			"difficulty": 3,
+			"answers": [
+				{
+					"id": "france",
+					"name": "France",
+					"aliases": [],
+					"p": 0.3
+				},
+				{
+					"id": "spain",
+					"name": "Spain",
+					"aliases": [],
+					"p": 0.1
+				},
+				{
+					"id": "iraq",
+					"name": "Iraq",
+					"aliases": [],
+					"p": 0.1
+				},
+				{
+					"id": "morocco",
+					"name": "Morocco",
+					"aliases": [],
+					"p": 0.06
+				},
+				{
+					"id": "iran",
+					"name": "Iran",
+					"aliases": [],
+					"p": 0.06
+				},
+				{
+					"id": "southafrica",
+					"name": "South Africa",
+					"aliases": [
+						"rsa"
+					],
+					"p": 0.06
+				},
+				{
+					"id": "greece",
+					"name": "Greece",
+					"aliases": [],
+					"p": 0.05
+				},
+				{
+					"id": "libya",
+					"name": "Libya",
+					"aliases": [],
+					"p": 0.05
+				},
+				{
+					"id": "jordan",
+					"name": "Jordan",
+					"aliases": [],
+					"p": 0.05
+				},
+				{
+					"id": "ecuador",
+					"name": "Ecuador",
+					"aliases": [],
+					"p": 0.05
+				},
+				{
+					"id": "kuwait",
+					"name": "Kuwait",
+					"aliases": [],
+					"p": 0.04
+				},
+				{
+					"id": "qatar",
+					"name": "Qatar",
+					"aliases": [],
+					"p": 0.03
+				},
+				{
+					"id": "gabon",
+					"name": "Gabon",
+					"aliases": [],
+					"p": 0.02
+				}
+			],
+			"review": "Thirteen air forces; Iran flies ex-Iraqi jets. Excluded: Argentina (ex-Spanish buy cancelled) and US civilian contract-adversary firms."
+		},
+		{
+			"id": "supersonic-raf-supersonic",
+			"text": "Name a supersonic type flown by the RAF",
+			"kind": "aircraft",
+			"difficulty": 1,
+			"answers": [
+				{
+					"id": "typhoon",
+					"name": "Eurofighter Typhoon",
+					"aliases": [
+						"typhoon",
+						"eurofighter",
+						"typhoon fgr4"
+					],
+					"p": 0.35
+				},
+				{
+					"id": "tornado",
+					"name": "Panavia Tornado",
+					"aliases": [
+						"tornado",
+						"tornado gr4",
+						"tornado f3",
+						"tornado gr1"
+					],
+					"p": 0.25
+				},
+				{
+					"id": "lightning",
+					"name": "English Electric Lightning",
+					"aliases": [
+						"lightning",
+						"lightning f6"
+					],
+					"p": 0.15
+				},
+				{
+					"id": "phantom",
+					"name": "McDonnell Douglas Phantom",
+					"aliases": [
+						"phantom",
+						"f4",
+						"phantom fgr2",
+						"phantom fg1",
+						"f4m",
+						"f4k",
+						"f4j uk"
+					],
+					"p": 0.1
+				},
+				{
+					"id": "f35",
+					"name": "Lockheed Martin F-35B Lightning",
+					"aliases": [
+						"f35",
+						"f35b",
+						"lightning ii",
+						"f35a"
+					],
+					"p": 0.1
+				},
+				{
+					"id": "jaguar",
+					"name": "SEPECAT Jaguar",
+					"aliases": [
+						"jaguar",
+						"jaguar gr3",
+						"jaguar gr1"
+					],
+					"p": 0.05
+				}
+			],
+			"review": "Level-flight supersonic types in RAF service. Excluded: Hunter, Swift, Javelin, Hawk (supersonic only in a dive), Harrier, TSR-2 (never in service). RAF has ordered F-35A too (2025), accepted as alias."
+		},
+		{
+			"id": "supersonic-us-today",
+			"text": "Name a supersonic type in today's US military",
+			"kind": "aircraft",
+			"difficulty": 1,
+			"answers": [
+				{
+					"id": "f35",
+					"name": "F-35 Lightning II",
+					"aliases": [
+						"f35",
+						"f35a",
+						"f35b",
+						"f35c",
+						"lightning ii"
+					],
+					"p": 0.2
+				},
+				{
+					"id": "f22",
+					"name": "F-22 Raptor",
+					"aliases": [
+						"f22",
+						"raptor"
+					],
+					"p": 0.18
+				},
+				{
+					"id": "f15",
+					"name": "F-15 Eagle / Strike Eagle / Eagle II",
+					"aliases": [
+						"f15",
+						"eagle",
+						"f15e",
+						"strike eagle",
+						"f15ex",
+						"eagle ii",
+						"f15c"
+					],
+					"p": 0.15
+				},
+				{
+					"id": "f16",
+					"name": "F-16 Fighting Falcon",
+					"aliases": [
+						"f16",
+						"fighting falcon",
+						"viper",
+						"qf16"
+					],
+					"p": 0.15
+				},
+				{
+					"id": "superhornet",
+					"name": "F/A-18E/F Super Hornet",
+					"aliases": [
+						"super hornet",
+						"f18e",
+						"f18f",
+						"fa18e",
+						"fa18f",
+						"f18 super hornet"
+					],
+					"p": 0.1
+				},
+				{
+					"id": "b1",
+					"name": "B-1B Lancer",
+					"aliases": [
+						"b1",
+						"b1b",
+						"lancer",
+						"bone"
+					],
+					"p": 0.07
+				},
+				{
+					"id": "hornet",
+					"name": "F/A-18C/D Hornet",
+					"aliases": [
+						"hornet",
+						"f18",
+						"fa18",
+						"f18c",
+						"fa18c",
+						"fa18d"
+					],
+					"p": 0.07
+				},
+				{
+					"id": "growler",
+					"name": "EA-18G Growler",
+					"aliases": [
+						"growler",
+						"ea18g",
+						"ea18"
+					],
+					"p": 0.03
+				},
+				{
+					"id": "t38",
+					"name": "T-38 Talon",
+					"aliases": [
+						"t38",
+						"talon",
+						"t38c"
+					],
+					"p": 0.03
+				},
+				{
+					"id": "f5",
+					"name": "F-5 Tiger II (adversary)",
+					"aliases": [
+						"f5",
+						"f5n",
+						"f5e",
+						"f5f",
+						"tiger ii"
+					],
+					"p": 0.02
+				}
+			],
+			"review": "As of 2026, all services. Legacy F/A-18C/D still with USMC (retirement ~2030); F-5N/F used as Navy/USMC adversaries. Excluded: T-7A Red Hawk (USAF lists Mach 0.95), B-2, B-21, B-52, A-10, F-117 (subsonic)."
+		},
+		{
+			"id": "supersonic-usn-supersonic",
+			"text": "Name a supersonic type flown by the US Navy or Marines",
+			"kind": "aircraft",
+			"difficulty": 1,
+			"answers": [
+				{
+					"id": "f14",
+					"name": "Grumman F-14 Tomcat",
+					"aliases": [
+						"f14",
+						"tomcat"
+					],
+					"p": 0.3
+				},
+				{
+					"id": "hornet",
+					"name": "F/A-18 Hornet",
+					"aliases": [
+						"hornet",
+						"f18",
+						"fa18",
+						"f18c",
+						"fa18a",
+						"fa18c"
+					],
+					"p": 0.15
+				},
+				{
+					"id": "superhornet",
+					"name": "F/A-18E/F Super Hornet",
+					"aliases": [
+						"super hornet",
+						"f18e",
+						"f18f",
+						"fa18e",
+						"fa18f"
+					],
+					"p": 0.12
+				},
+				{
+					"id": "f4",
+					"name": "McDonnell F-4 Phantom II",
+					"aliases": [
+						"f4",
+						"phantom",
+						"phantom ii",
+						"f4b",
+						"f4j",
+						"f4n",
+						"f4s",
+						"f4h"
+					],
+					"p": 0.12
+				},
+				{
+					"id": "f35",
+					"name": "F-35B/C Lightning II",
+					"aliases": [
+						"f35",
+						"f35b",
+						"f35c",
+						"lightning ii"
+					],
+					"p": 0.1
+				},
+				{
+					"id": "f8",
+					"name": "Vought F-8 Crusader",
+					"aliases": [
+						"f8",
+						"crusader",
+						"f8u"
+					],
+					"p": 0.05
+				},
+				{
+					"id": "f5",
+					"name": "Northrop F-5 (adversary)",
+					"aliases": [
+						"f5",
+						"f5e",
+						"f5n",
+						"f5f",
+						"tiger ii"
+					],
+					"p": 0.03
+				},
+				{
+					"id": "f16",
+					"name": "F-16N / F-16 (adversary)",
+					"aliases": [
+						"f16",
+						"f16n",
+						"fighting falcon",
+						"viper"
+					],
+					"p": 0.03
+				},
+				{
+					"id": "growler",
+					"name": "EA-18G Growler",
+					"aliases": [
+						"growler",
+						"ea18g"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "f11",
+					"name": "Grumman F11F Tiger",
+					"aliases": [
+						"f11",
+						"f11f",
+						"tiger",
+						"grumman tiger",
+						"f11 tiger"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "a5",
+					"name": "North American A-5 Vigilante",
+					"aliases": [
+						"a5",
+						"vigilante",
+						"ra5c",
+						"a3j"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "f4d",
+					"name": "Douglas F4D Skyray",
+					"aliases": [
+						"f4d",
+						"skyray",
+						"f6a"
+					],
+					"p": 0.01
+				},
+				{
+					"id": "f21",
+					"name": "IAI F-21 Kfir (adversary)",
+					"aliases": [
+						"f21",
+						"kfir",
+						"f21a"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "t38",
+					"name": "Northrop T-38 Talon",
+					"aliases": [
+						"t38",
+						"talon"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "f111b",
+					"name": "General Dynamics F-111B",
+					"aliases": [
+						"f111b",
+						"f111"
+					],
+					"p": 0.005
+				}
+			],
+			"review": "Any era, incl. adversary types (F-5, F-16N, F-21A Kfir leased 1985-89) and T-38 at the Naval Test Pilot School. FLAG: F4D Skyray credited with ~Mach 1.05 in level flight; F-111B only flown in Navy evaluation (cancelled). Excluded: F9F Cougar, FJ Fury, F3H Demon, F7U, A-4, AV-8 (not level-flight supersonic)."
+		},
+		{
+			"id": "supersonic-india-supersonic",
+			"text": "Name a supersonic type flown by India's armed forces",
+			"kind": "aircraft",
+			"difficulty": 2,
+			"answers": [
+				{
+					"id": "mig21",
+					"name": "MiG-21",
+					"aliases": [
+						"mig21",
+						"bison",
+						"mig21 bison",
+						"trishul"
+					],
+					"p": 0.3
+				},
+				{
+					"id": "su30",
+					"name": "Sukhoi Su-30MKI",
+					"aliases": [
+						"su30",
+						"su30mki",
+						"flanker"
+					],
+					"p": 0.2
+				},
+				{
+					"id": "rafale",
+					"name": "Dassault Rafale",
+					"aliases": [
+						"rafale",
+						"rafale m"
+					],
+					"p": 0.15
+				},
+				{
+					"id": "tejas",
+					"name": "HAL Tejas",
+					"aliases": [
+						"tejas",
+						"lca",
+						"hal tejas",
+						"tejas mk1a"
+					],
+					"p": 0.1
+				},
+				{
+					"id": "mirage2000",
+					"name": "Dassault Mirage 2000",
+					"aliases": [
+						"mirage 2000",
+						"vajra",
+						"mirage 2000h",
+						"mirage"
+					],
+					"p": 0.08
+				},
+				{
+					"id": "mig29",
+					"name": "MiG-29",
+					"aliases": [
+						"mig29",
+						"mig29k",
+						"mig29upg",
+						"baaz"
+					],
+					"p": 0.07
+				},
+				{
+					"id": "jaguar",
+					"name": "SEPECAT Jaguar",
+					"aliases": [
+						"jaguar",
+						"shamsher"
+					],
+					"p": 0.04
+				},
+				{
+					"id": "mig27",
+					"name": "MiG-27",
+					"aliases": [
+						"mig27",
+						"bahadur"
+					],
+					"p": 0.03
+				},
+				{
+					"id": "mig23",
+					"name": "MiG-23",
+					"aliases": [
+						"mig23",
+						"vijay",
+						"rakshak"
+					],
+					"p": 0.015
+				},
+				{
+					"id": "mig25",
+					"name": "MiG-25",
+					"aliases": [
+						"mig25",
+						"garuda"
+					],
+					"p": 0.01
+				},
+				{
+					"id": "su7",
+					"name": "Sukhoi Su-7",
+					"aliases": [
+						"su7",
+						"su7bmk"
+					],
+					"p": 0.01
+				}
+			],
+			"review": "IAF plus Indian Navy (MiG-29K; Rafale M ordered 2025). Excluded: Hunter, Gnat/Ajeet, Marut, Sea Harrier (not level-flight supersonic). \"Mirage\" alone maps to the 2000 (only Mirage India flew)."
+		},
+		{
+			"id": "supersonic-france-supersonic",
+			"text": "Name a supersonic type flown by French forces",
+			"kind": "aircraft",
+			"difficulty": 2,
+			"answers": [
+				{
+					"id": "rafale",
+					"name": "Dassault Rafale",
+					"aliases": [
+						"rafale",
+						"rafale m",
+						"rafale b",
+						"rafale c"
+					],
+					"p": 0.35
+				},
+				{
+					"id": "mirage2000",
+					"name": "Dassault Mirage 2000",
+					"aliases": [
+						"mirage 2000",
+						"mirage 2000n",
+						"mirage 2000d",
+						"mirage 2000 5",
+						"mirage 2000c"
+					],
+					"p": 0.2
+				},
+				{
+					"id": "mirage3",
+					"name": "Dassault Mirage III",
+					"aliases": [
+						"mirage iii",
+						"mirage 3",
+						"mirage iiie",
+						"mirage iiic"
+					],
+					"p": 0.12
+				},
+				{
+					"id": "miragef1",
+					"name": "Dassault Mirage F1",
+					"aliases": [
+						"mirage f1",
+						"mirage f1c",
+						"mirage f1cr",
+						"f1"
+					],
+					"p": 0.1
+				},
+				{
+					"id": "mirage4",
+					"name": "Dassault Mirage IV",
+					"aliases": [
+						"mirage iv",
+						"mirage 4",
+						"mirage ivp"
+					],
+					"p": 0.06
+				},
+				{
+					"id": "jaguar",
+					"name": "SEPECAT Jaguar",
+					"aliases": [
+						"jaguar",
+						"jaguar a"
+					],
+					"p": 0.06
+				},
+				{
+					"id": "f8",
+					"name": "Vought F-8 Crusader (Aeronavale)",
+					"aliases": [
+						"f8",
+						"crusader",
+						"f8e fn",
+						"f8p"
+					],
+					"p": 0.03
+				},
+				{
+					"id": "mirage5",
+					"name": "Dassault Mirage 5F",
+					"aliases": [
+						"mirage 5",
+						"mirage 5f",
+						"mirage v"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "f100",
+					"name": "North American F-100 Super Sabre",
+					"aliases": [
+						"f100",
+						"super sabre"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "supermystere",
+					"name": "Dassault Super Mystere B2",
+					"aliases": [
+						"super mystere",
+						"super mystere b2",
+						"smb2"
+					],
+					"p": 0.02
+				}
+			],
+			"review": "Armee de l'Air and Aeronavale. Excluded: Super Etendard and Etendard IV, Mystere IV, Vautour (not level-flight supersonic), Mirage prototypes never in service (IIIV, G, 4000)."
+		},
+		{
+			"id": "supersonic-germany-supersonic",
+			"text": "Name a supersonic type flown by any German air arm",
+			"kind": "aircraft",
+			"difficulty": 2,
+			"answers": [
+				{
+					"id": "typhoon",
+					"name": "Eurofighter Typhoon",
+					"aliases": [
+						"typhoon",
+						"eurofighter"
+					],
+					"p": 0.25
+				},
+				{
+					"id": "tornado",
+					"name": "Panavia Tornado",
+					"aliases": [
+						"tornado",
+						"tornado ids",
+						"tornado ecr"
+					],
+					"p": 0.2
+				},
+				{
+					"id": "f104",
+					"name": "Lockheed F-104G Starfighter",
+					"aliases": [
+						"f104",
+						"starfighter",
+						"f104g",
+						"tf104g",
+						"witwenmacher"
+					],
+					"p": 0.2
+				},
+				{
+					"id": "f4",
+					"name": "McDonnell Douglas F-4F Phantom II",
+					"aliases": [
+						"f4",
+						"phantom",
+						"f4f",
+						"rf4e",
+						"f4e"
+					],
+					"p": 0.1
+				},
+				{
+					"id": "mig29",
+					"name": "MiG-29",
+					"aliases": [
+						"mig29",
+						"fulcrum"
+					],
+					"p": 0.08
+				},
+				{
+					"id": "mig21",
+					"name": "MiG-21",
+					"aliases": [
+						"mig21",
+						"fishbed"
+					],
+					"p": 0.07
+				},
+				{
+					"id": "f35",
+					"name": "F-35A Lightning II",
+					"aliases": [
+						"f35",
+						"f35a",
+						"lightning ii"
+					],
+					"p": 0.05
+				},
+				{
+					"id": "mig23",
+					"name": "MiG-23",
+					"aliases": [
+						"mig23",
+						"flogger"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "su22",
+					"name": "Sukhoi Su-22",
+					"aliases": [
+						"su22",
+						"su22m4",
+						"fitter"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "mig19",
+					"name": "MiG-19",
+					"aliases": [
+						"mig19",
+						"farmer"
+					],
+					"p": 0.01
+				}
+			],
+			"review": "West German Luftwaffe/Marineflieger, East German LSK/NVA and unified Luftwaffe. Germany took delivery of its first F-35A in Sept 2026 (US-based training). Excluded: F-86, F-84F, Fiat G.91, Alpha Jet (not level-flight supersonic)."
+		},
+		{
+			"id": "supersonic-raaf-supersonic",
+			"text": "Name a supersonic type flown by the RAAF",
+			"kind": "aircraft",
+			"difficulty": 2,
+			"answers": [
+				{
+					"id": "hornet",
+					"name": "F/A-18A/B Hornet",
+					"aliases": [
+						"hornet",
+						"f18",
+						"fa18",
+						"fa18a",
+						"classic hornet"
+					],
+					"p": 0.25
+				},
+				{
+					"id": "f35",
+					"name": "F-35A Lightning II",
+					"aliases": [
+						"f35",
+						"f35a",
+						"lightning ii"
+					],
+					"p": 0.2
+				},
+				{
+					"id": "f111",
+					"name": "General Dynamics F-111C/G",
+					"aliases": [
+						"f111",
+						"f111c",
+						"f111g",
+						"rf111c",
+						"pig",
+						"aardvark"
+					],
+					"p": 0.2
+				},
+				{
+					"id": "mirage3",
+					"name": "Dassault Mirage IIIO",
+					"aliases": [
+						"mirage iii",
+						"mirage 3",
+						"mirage iiio",
+						"mirage"
+					],
+					"p": 0.12
+				},
+				{
+					"id": "superhornet",
+					"name": "F/A-18F Super Hornet",
+					"aliases": [
+						"super hornet",
+						"fa18f",
+						"f18f"
+					],
+					"p": 0.12
+				},
+				{
+					"id": "growler",
+					"name": "EA-18G Growler",
+					"aliases": [
+						"growler",
+						"ea18g"
+					],
+					"p": 0.05
+				},
+				{
+					"id": "f4",
+					"name": "McDonnell Douglas F-4E Phantom II",
+					"aliases": [
+						"f4",
+						"phantom",
+						"f4e"
+					],
+					"p": 0.05
+				}
+			],
+			"review": "F-4Es were leased 1970-73 pending F-111C delivery. Excluded: CAC Avon Sabre (supersonic only in a dive), Hawk 127, Macchi MB-326."
+		},
+		{
+			"id": "supersonic-mach25-jet",
+			"text": "Name a jet-powered aircraft rated at Mach 2.5 or faster",
+			"kind": "aircraft",
+			"difficulty": 2,
+			"answers": [
+				{
+					"id": "sr71",
+					"name": "Lockheed SR-71 Blackbird",
+					"aliases": [
+						"sr71",
+						"blackbird",
+						"habu"
+					],
+					"p": 0.4
+				},
+				{
+					"id": "mig25",
+					"name": "MiG-25 Foxbat",
+					"aliases": [
+						"mig25",
+						"foxbat",
+						"ye155",
+						"ye266"
+					],
+					"p": 0.15
+				},
+				{
+					"id": "mig31",
+					"name": "MiG-31 Foxhound",
+					"aliases": [
+						"mig31",
+						"foxhound"
+					],
+					"p": 0.08
+				},
+				{
+					"id": "xb70",
+					"name": "North American XB-70 Valkyrie",
+					"aliases": [
+						"xb70",
+						"valkyrie",
+						"b70"
+					],
+					"p": 0.07
+				},
+				{
+					"id": "f15",
+					"name": "F-15 Eagle",
+					"aliases": [
+						"f15",
+						"eagle",
+						"streak eagle"
+					],
+					"p": 0.07
+				},
+				{
+					"id": "a12",
+					"name": "Lockheed A-12 / M-21",
+					"aliases": [
+						"a12",
+						"oxcart",
+						"m21"
+					],
+					"p": 0.05
+				},
+				{
+					"id": "yf12",
+					"name": "Lockheed YF-12",
+					"aliases": [
+						"yf12",
+						"yf12a"
+					],
+					"p": 0.04
+				},
+				{
+					"id": "f111",
+					"name": "General Dynamics F-111",
+					"aliases": [
+						"f111",
+						"fb111",
+						"aardvark"
+					],
+					"p": 0.03
+				},
+				{
+					"id": "x43",
+					"name": "NASA X-43A",
+					"aliases": [
+						"x43",
+						"x43a",
+						"hyper x"
+					],
+					"p": 0.03
+				},
+				{
+					"id": "d21",
+					"name": "Lockheed D-21",
+					"aliases": [
+						"d21",
+						"d21b",
+						"tagboard"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "x51",
+					"name": "Boeing X-51A Waverider",
+					"aliases": [
+						"x51",
+						"x51a",
+						"waverider"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "x7",
+					"name": "Lockheed X-7",
+					"aliases": [
+						"x7"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "ye152",
+					"name": "Mikoyan Ye-152 / Ye-166",
+					"aliases": [
+						"ye152",
+						"ye166",
+						"e152",
+						"e166",
+						"ye150"
+					],
+					"p": 0.005
+				}
+			],
+			"review": "Air-breathing (turbojet, ramjet, scramjet), crewed or uncrewed. F-15 (Mach 2.5+) and F-111/FB-111 (Mach 2.5) by published maximums. Rocket aircraft (X-15, X-2, Shuttle, SpaceShipOne/Two) excluded by wording. Excluded: F-14 (2.34), Tu-144, Su-27, MiG-23, missiles. FLAG: Ye-166 record 2,681 km/h (~Mach 2.5); Tu-123 drone left out (speed unclear)."
+		},
+		{
+			"id": "supersonic-supercruise",
+			"text": "Name an aircraft that can supercruise",
+			"kind": "aircraft",
+			"difficulty": 2,
+			"answers": [
+				{
+					"id": "f22",
+					"name": "Lockheed Martin F-22 Raptor",
+					"aliases": [
+						"f22",
+						"raptor",
+						"yf22"
+					],
+					"p": 0.4
+				},
+				{
+					"id": "typhoon",
+					"name": "Eurofighter Typhoon",
+					"aliases": [
+						"typhoon",
+						"eurofighter"
+					],
+					"p": 0.15
+				},
+				{
+					"id": "concorde",
+					"name": "Concorde",
+					"aliases": [
+						"concord"
+					],
+					"p": 0.12
+				},
+				{
+					"id": "rafale",
+					"name": "Dassault Rafale",
+					"aliases": [],
+					"p": 0.06
+				},
+				{
+					"id": "gripen",
+					"name": "Saab Gripen",
+					"aliases": [
+						"jas 39",
+						"saab 39"
+					],
+					"p": 0.06
+				},
+				{
+					"id": "f35",
+					"name": "F-35 Lightning II",
+					"aliases": [
+						"f35",
+						"lightning ii"
+					],
+					"p": 0.05
+				},
+				{
+					"id": "su57",
+					"name": "Sukhoi Su-57",
+					"aliases": [
+						"su57",
+						"t50",
+						"felon"
+					],
+					"p": 0.04
+				},
+				{
+					"id": "lightning",
+					"name": "English Electric Lightning",
+					"aliases": [
+						"english electric lightning",
+						"ee lightning"
+					],
+					"p": 0.03
+				},
+				{
+					"id": "yf23",
+					"name": "Northrop YF-23",
+					"aliases": [
+						"yf23",
+						"black widow ii"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "tu144",
+					"name": "Tupolev Tu-144D",
+					"aliases": [
+						"tu144",
+						"tu144d"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "su35",
+					"name": "Sukhoi Su-35S",
+					"aliases": [
+						"su35",
+						"su35s"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "xb1",
+					"name": "Boom XB-1",
+					"aliases": [
+						"xb1",
+						"baby boom",
+						"boom xb1"
+					],
+					"p": 0.02
+				}
+			],
+			"review": "Sustained supersonic flight without afterburner. FLAG: F-35 (\"limited\", ~Mach 1.2 for 150 mi), Su-57 and Su-35S on manufacturer claims, Tu-144D only (RD-36-51 engines). XB-1 went supersonic (Jan 2025) on non-afterburning J85s. Excluded: SR-71, MiG-31 (afterburner), XB-70 and J-20 (unclear), F-16XL, Boom Overture (not flown)."
+		},
+		{
+			"id": "supersonic-thrust-vectoring",
+			"text": "Name a supersonic jet that has flown with thrust vectoring",
+			"kind": "aircraft",
+			"difficulty": 2,
+			"answers": [
+				{
+					"id": "f22",
+					"name": "Lockheed Martin F-22 Raptor",
+					"aliases": [
+						"f22",
+						"raptor",
+						"yf22"
+					],
+					"p": 0.3
+				},
+				{
+					"id": "su35",
+					"name": "Sukhoi Su-35S",
+					"aliases": [
+						"su35",
+						"su35s"
+					],
+					"p": 0.12
+				},
+				{
+					"id": "su57",
+					"name": "Sukhoi Su-57",
+					"aliases": [
+						"su57",
+						"t50",
+						"felon"
+					],
+					"p": 0.1
+				},
+				{
+					"id": "su30",
+					"name": "Sukhoi Su-30MKI / SM",
+					"aliases": [
+						"su30",
+						"su30mki",
+						"su30sm",
+						"su30mkm",
+						"su30mka"
+					],
+					"p": 0.1
+				},
+				{
+					"id": "f35",
+					"name": "F-35B Lightning II",
+					"aliases": [
+						"f35",
+						"f35b",
+						"lightning ii"
+					],
+					"p": 0.1
+				},
+				{
+					"id": "mig29ovt",
+					"name": "MiG-29OVT / MiG-35",
+					"aliases": [
+						"mig29ovt",
+						"mig35",
+						"mig29m ovt"
+					],
+					"p": 0.04
+				},
+				{
+					"id": "su37",
+					"name": "Sukhoi Su-37",
+					"aliases": [
+						"su37",
+						"terminator"
+					],
+					"p": 0.03
+				},
+				{
+					"id": "x31",
+					"name": "Rockwell-MBB X-31",
+					"aliases": [
+						"x31"
+					],
+					"p": 0.03
+				},
+				{
+					"id": "f15smtd",
+					"name": "F-15 S/MTD / ACTIVE",
+					"aliases": [
+						"f15 smtd",
+						"f15 stol mtd",
+						"f15 active",
+						"f15 s mtd"
+					],
+					"p": 0.03
+				},
+				{
+					"id": "harv",
+					"name": "NASA F/A-18 HARV",
+					"aliases": [
+						"f18 harv",
+						"fa18 harv",
+						"harv",
+						"hornet harv"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "f16matv",
+					"name": "F-16 MATV / VISTA (X-62)",
+					"aliases": [
+						"f16 matv",
+						"matv",
+						"f16 vista",
+						"x62",
+						"x62a",
+						"vista"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "j10",
+					"name": "Chengdu J-10B TVC",
+					"aliases": [
+						"j10",
+						"j10b",
+						"j10b tvc",
+						"j10 tvc"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "yak141",
+					"name": "Yakovlev Yak-141",
+					"aliases": [
+						"yak141",
+						"freestyle",
+						"yak41"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "x32",
+					"name": "Boeing X-32",
+					"aliases": [
+						"x32",
+						"x32b"
+					],
+					"p": 0.01
+				}
+			],
+			"review": "Any vectoring method (nozzles, paddles, STOVL swivel nozzles). Excluded: Harrier family (subsonic). FLAG: J-20 with TVC nozzles reported but unconfirmed - left out; MiG-35 accepted as alias of the OVT demonstrator."
+		},
+		{
+			"id": "supersonic-cancelled-warplane",
+			"text": "Name a supersonic warplane axed after its prototype flew",
+			"kind": "aircraft",
+			"difficulty": 2,
+			"answers": [
+				{
+					"id": "arrow",
+					"name": "Avro Canada CF-105 Arrow",
+					"aliases": [
+						"arrow",
+						"avro arrow",
+						"cf105"
+					],
+					"p": 0.25
+				},
+				{
+					"id": "tsr2",
+					"name": "BAC TSR-2",
+					"aliases": [
+						"tsr2"
+					],
+					"p": 0.15
+				},
+				{
+					"id": "xb70",
+					"name": "North American XB-70 Valkyrie",
+					"aliases": [
+						"xb70",
+						"valkyrie",
+						"b70"
+					],
+					"p": 0.12
+				},
+				{
+					"id": "yf23",
+					"name": "Northrop YF-23",
+					"aliases": [
+						"yf23",
+						"black widow ii"
+					],
+					"p": 0.1
+				},
+				{
+					"id": "yf12",
+					"name": "Lockheed YF-12",
+					"aliases": [
+						"yf12",
+						"yf12a"
+					],
+					"p": 0.05
+				},
+				{
+					"id": "x32",
+					"name": "Boeing X-32",
+					"aliases": [
+						"x32"
+					],
+					"p": 0.05
+				},
+				{
+					"id": "f20",
+					"name": "Northrop F-20 Tigershark",
+					"aliases": [
+						"f20",
+						"tigershark"
+					],
+					"p": 0.04
+				},
+				{
+					"id": "f16xl",
+					"name": "General Dynamics F-16XL",
+					"aliases": [
+						"f16xl"
+					],
+					"p": 0.03
+				},
+				{
+					"id": "f107",
+					"name": "North American F-107",
+					"aliases": [
+						"f107",
+						"f107a"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "xf8u3",
+					"name": "Vought XF8U-3 Crusader III",
+					"aliases": [
+						"xf8u3",
+						"crusader iii"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "mirage4000",
+					"name": "Dassault Mirage 4000",
+					"aliases": [
+						"mirage 4000"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "lavi",
+					"name": "IAI Lavi",
+					"aliases": [
+						"lavi"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "t4",
+					"name": "Sukhoi T-4",
+					"aliases": [
+						"t4",
+						"sotka",
+						"su100"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "yak141",
+					"name": "Yakovlev Yak-141",
+					"aliases": [
+						"yak141",
+						"freestyle"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "mig144",
+					"name": "MiG 1.44",
+					"aliases": [
+						"mig144",
+						"mfi"
+					],
+					"p": 0.01
+				},
+				{
+					"id": "f111b",
+					"name": "General Dynamics F-111B",
+					"aliases": [
+						"f111b"
+					],
+					"p": 0.01
+				},
+				{
+					"id": "b1a",
+					"name": "Rockwell B-1A",
+					"aliases": [
+						"b1a"
+					],
+					"p": 0.01
+				},
+				{
+					"id": "su47",
+					"name": "Sukhoi Su-47 Berkut",
+					"aliases": [
+						"su47",
+						"berkut",
+						"s37"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "f11f1f",
+					"name": "Grumman F11F-1F Super Tiger",
+					"aliases": [
+						"f11f1f",
+						"super tiger"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "f5d",
+					"name": "Douglas F5D Skylancer",
+					"aliases": [
+						"f5d",
+						"skylancer"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "xf91",
+					"name": "Republic XF-91 Thunderceptor",
+					"aliases": [
+						"xf91",
+						"thunderceptor"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "mirageg",
+					"name": "Dassault Mirage G",
+					"aliases": [
+						"mirage g",
+						"mirage g8"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "mirage3v",
+					"name": "Dassault Mirage IIIV",
+					"aliases": [
+						"mirage iiiv",
+						"mirage 3v"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "miragef2",
+					"name": "Dassault Mirage F2",
+					"aliases": [
+						"mirage f2"
+					],
+					"p": 0.003
+				},
+				{
+					"id": "trident",
+					"name": "SNCASO Trident",
+					"aliases": [
+						"trident",
+						"so9050",
+						"so9000",
+						"sud ouest trident"
+					],
+					"p": 0.003
+				},
+				{
+					"id": "sr53",
+					"name": "Saunders-Roe SR.53",
+					"aliases": [
+						"sr53",
+						"saro sr53"
+					],
+					"p": 0.003
+				},
+				{
+					"id": "ye152",
+					"name": "Mikoyan Ye-152 / Ye-166",
+					"aliases": [
+						"ye152",
+						"ye166"
+					],
+					"p": 0.003
+				},
+				{
+					"id": "vj101",
+					"name": "EWR VJ 101C",
+					"aliases": [
+						"vj101",
+						"vj 101c",
+						"ewr vj101"
+					],
+					"p": 0.002
+				},
+				{
+					"id": "ha300",
+					"name": "Helwan HA-300",
+					"aliases": [
+						"ha300",
+						"helwan ha300"
+					],
+					"p": 0.002
+				},
+				{
+					"id": "tu98",
+					"name": "Tupolev Tu-98",
+					"aliases": [
+						"tu98",
+						"backfin"
+					],
+					"p": 0.002
+				},
+				{
+					"id": "m50",
+					"name": "Myasishchev M-50",
+					"aliases": [
+						"m50",
+						"bounder",
+						"myasishchev m50"
+					],
+					"p": 0.002
+				},
+				{
+					"id": "durandal",
+					"name": "SNCASE Durandal",
+					"aliases": [
+						"durandal"
+					],
+					"p": 0.001
+				},
+				{
+					"id": "j12",
+					"name": "Nanchang J-12",
+					"aliases": [
+						"j12"
+					],
+					"p": 0.001
+				},
+				{
+					"id": "la250",
+					"name": "Lavochkin La-250",
+					"aliases": [
+						"la250",
+						"anakonda"
+					],
+					"p": 0.001
+				}
+			],
+			"review": "Combat types designed for supersonic flight, cancelled before service after flying (incl. lost competitions: YF-23, X-32, F-16XL, F-20, F-107, XF8U-3). B-1A counted (cancelled 1977, revived as different B-1B; \"B-1\" alone not accepted). FLAG: MiG 1.44 and Su-47 (demonstrators, Su-47 originally the S-37 fighter); M-50, Tu-98, SR.53, VJ 101C, HA-300, La-250 and J-12 - supersonic performance actually reached is uncertain. Excluded: YF-17 (became F/A-18), never-flown projects (XF-108, XF-103, Avro 730, CL-1200)."
+		},
+		{
+			"id": "supersonic-speed-regime",
+			"text": "Name a speed regime defined by Mach number",
+			"kind": "term",
+			"difficulty": 1,
+			"answers": [
+				{
+					"id": "supersonic",
+					"name": "Supersonic",
+					"aliases": [],
+					"p": 0.35
+				},
+				{
+					"id": "subsonic",
+					"name": "Subsonic",
+					"aliases": [
+						"low subsonic",
+						"high subsonic"
+					],
+					"p": 0.25
+				},
+				{
+					"id": "hypersonic",
+					"name": "Hypersonic",
+					"aliases": [],
+					"p": 0.2
+				},
+				{
+					"id": "transonic",
+					"name": "Transonic",
+					"aliases": [],
+					"p": 0.15
+				},
+				{
+					"id": "sonic",
+					"name": "Sonic (Mach 1)",
+					"aliases": [
+						"sonic",
+						"mach 1",
+						"sonic speed",
+						"speed of sound"
+					],
+					"p": 0.03
+				},
+				{
+					"id": "highhyper",
+					"name": "High hypersonic / re-entry",
+					"aliases": [
+						"high hypersonic",
+						"re entry",
+						"reentry",
+						"hypervelocity",
+						"re entry speed"
+					],
+					"p": 0.02
+				}
+			],
+			"review": "Standard NASA-style regimes: subsonic, transonic, sonic, supersonic, hypersonic, high-hypersonic (re-entry)."
+		},
+		{
+			"id": "supersonic-phenomenon",
+			"text": "Name a phenomenon of supersonic flight",
+			"kind": "term",
+			"difficulty": 1,
+			"answers": [
+				{
+					"id": "sonicboom",
+					"name": "Sonic boom",
+					"aliases": [
+						"sonic boom",
+						"boom",
+						"sonic bang",
+						"double boom",
+						"double sonic boom"
+					],
+					"p": 0.45
+				},
+				{
+					"id": "shockwave",
+					"name": "Shock wave",
+					"aliases": [
+						"shock wave",
+						"shock waves",
+						"bow shock",
+						"oblique shock",
+						"normal shock",
+						"shock"
+					],
+					"p": 0.15
+				},
+				{
+					"id": "vaporcone",
+					"name": "Vapour cone",
+					"aliases": [
+						"vapor cone",
+						"shock collar",
+						"shock egg",
+						"prandtl glauert singularity",
+						"condensation cloud",
+						"cloud cone"
+					],
+					"p": 0.1
+				},
+				{
+					"id": "soundbarrier",
+					"name": "Sound barrier",
+					"aliases": [
+						"sonic barrier",
+						"breaking the sound barrier"
+					],
+					"p": 0.06
+				},
+				{
+					"id": "heating",
+					"name": "Aerodynamic (kinetic) heating",
+					"aliases": [
+						"aerodynamic heating",
+						"kinetic heating",
+						"heat",
+						"friction heating",
+						"skin heating",
+						"thermal barrier",
+						"heat barrier"
+					],
+					"p": 0.05
+				},
+				{
+					"id": "machcone",
+					"name": "Mach cone",
+					"aliases": [
+						"mach cone",
+						"mach wave"
+					],
+					"p": 0.04
+				},
+				{
+					"id": "shockdiamonds",
+					"name": "Shock diamonds",
+					"aliases": [
+						"mach diamonds",
+						"mach disks",
+						"mach discs",
+						"thrust diamonds"
+					],
+					"p": 0.04
+				},
+				{
+					"id": "wavedrag",
+					"name": "Wave drag",
+					"aliases": [
+						"wave drag",
+						"supersonic drag",
+						"shock drag"
+					],
+					"p": 0.03
+				},
+				{
+					"id": "machtuck",
+					"name": "Mach tuck",
+					"aliases": [
+						"tuck under"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "buffet",
+					"name": "Buffeting",
+					"aliases": [
+						"buffet",
+						"mach buffet",
+						"transonic buffet"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "compressibility",
+					"name": "Compressibility",
+					"aliases": [
+						"compressibility effects"
+					],
+					"p": 0.01
+				},
+				{
+					"id": "unstart",
+					"name": "Inlet unstart",
+					"aliases": [
+						"unstart",
+						"inlet unstart"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "nwave",
+					"name": "N-wave",
+					"aliases": [
+						"n wave"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "overpressure",
+					"name": "Overpressure",
+					"aliases": [],
+					"p": 0.005
+				},
+				{
+					"id": "boomcarpet",
+					"name": "Boom carpet",
+					"aliases": [
+						"boom carpet",
+						"sonic boom carpet"
+					],
+					"p": 0.003
+				},
+				{
+					"id": "superboom",
+					"name": "Superboom (focused boom)",
+					"aliases": [
+						"superboom",
+						"focused boom",
+						"focused sonic boom"
+					],
+					"p": 0.003
+				},
+				{
+					"id": "shockstall",
+					"name": "Shock stall",
+					"aliases": [
+						"shock stall",
+						"shock induced separation"
+					],
+					"p": 0.003
+				},
+				{
+					"id": "expansionfan",
+					"name": "Expansion fan",
+					"aliases": [
+						"expansion fan",
+						"expansion wave",
+						"prandtl meyer expansion"
+					],
+					"p": 0.002
+				}
+			],
+			"review": "Effects/terms tied to flight at or above Mach 1, incl. transonic effects (Mach tuck, buffet, shock stall) and sonic-boom science terms (N-wave, overpressure, carpet, superboom). Open-ended category; add reasonable synonyms if players report rejections."
+		},
+		{
+			"id": "supersonic-mach-term",
+			"text": "Name an aviation term containing the word 'Mach'",
+			"kind": "term",
+			"difficulty": 2,
+			"answers": [
+				{
+					"id": "machnumber",
+					"name": "Mach number",
+					"aliases": [
+						"mach number",
+						"mach",
+						"mach no"
+					],
+					"p": 0.3
+				},
+				{
+					"id": "machcone",
+					"name": "Mach cone",
+					"aliases": [
+						"mach cone"
+					],
+					"p": 0.12
+				},
+				{
+					"id": "machmeter",
+					"name": "Machmeter",
+					"aliases": [
+						"machmeter",
+						"mach meter",
+						"mach indicator"
+					],
+					"p": 0.1
+				},
+				{
+					"id": "machtuck",
+					"name": "Mach tuck",
+					"aliases": [
+						"mach tuck"
+					],
+					"p": 0.08
+				},
+				{
+					"id": "machdiamonds",
+					"name": "Mach diamonds",
+					"aliases": [
+						"mach diamonds",
+						"mach disk",
+						"mach disc",
+						"mach disks"
+					],
+					"p": 0.08
+				},
+				{
+					"id": "critical",
+					"name": "Critical Mach number",
+					"aliases": [
+						"critical mach number",
+						"critical mach",
+						"mcrit",
+						"mach crit"
+					],
+					"p": 0.08
+				},
+				{
+					"id": "machone",
+					"name": "Mach 1 / Mach 2 etc.",
+					"aliases": [
+						"mach 1",
+						"mach one",
+						"mach 2",
+						"mach two",
+						"mach 3",
+						"mach three",
+						"mach 5"
+					],
+					"p": 0.05
+				},
+				{
+					"id": "machangle",
+					"name": "Mach angle",
+					"aliases": [
+						"mach angle"
+					],
+					"p": 0.03
+				},
+				{
+					"id": "machbuffet",
+					"name": "Mach buffet",
+					"aliases": [
+						"mach buffet"
+					],
+					"p": 0.03
+				},
+				{
+					"id": "machtrim",
+					"name": "Mach trim",
+					"aliases": [
+						"mach trim",
+						"mach trimmer"
+					],
+					"p": 0.03
+				},
+				{
+					"id": "mmo",
+					"name": "MMO (maximum operating Mach number)",
+					"aliases": [
+						"mmo",
+						"maximum operating mach",
+						"maximum operating mach number",
+						"vmo mmo"
+					],
+					"p": 0.03
+				},
+				{
+					"id": "machwave",
+					"name": "Mach wave",
+					"aliases": [
+						"mach wave",
+						"mach line",
+						"mach waves"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "machhold",
+					"name": "Mach hold",
+					"aliases": [
+						"mach hold"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "machstem",
+					"name": "Mach stem",
+					"aliases": [
+						"mach stem",
+						"mach reflection"
+					],
+					"p": 0.01
+				},
+				{
+					"id": "divergence",
+					"name": "Drag-divergence Mach number",
+					"aliases": [
+						"drag divergence mach number",
+						"drag divergence mach",
+						"mdd"
+					],
+					"p": 0.01
+				},
+				{
+					"id": "cutoff",
+					"name": "Mach cutoff",
+					"aliases": [
+						"mach cutoff",
+						"mach cut off"
+					],
+					"p": 0.01
+				}
+			],
+			"review": "Mach numbers themselves (Mach 1, 2...) grouped as one answer. Non-aviation uses (Mach's principle, Mach bands) excluded."
+		},
+		{
+			"id": "supersonic-twin-tail",
+			"text": "Name a supersonic jet with twin vertical tails",
+			"kind": "aircraft",
+			"difficulty": 1,
+			"answers": [
+				{
+					"id": "f15",
+					"name": "F-15 Eagle",
+					"aliases": [
+						"f15",
+						"eagle",
+						"f15e",
+						"strike eagle",
+						"f15ex",
+						"eagle ii"
+					],
+					"p": 0.2
+				},
+				{
+					"id": "f14",
+					"name": "F-14 Tomcat",
+					"aliases": [
+						"f14",
+						"tomcat"
+					],
+					"p": 0.12
+				},
+				{
+					"id": "f22",
+					"name": "F-22 Raptor",
+					"aliases": [
+						"f22",
+						"raptor",
+						"yf22"
+					],
+					"p": 0.12
+				},
+				{
+					"id": "hornet",
+					"name": "F/A-18 Hornet",
+					"aliases": [
+						"hornet",
+						"f18",
+						"fa18",
+						"cf18"
+					],
+					"p": 0.1
+				},
+				{
+					"id": "f35",
+					"name": "F-35 Lightning II",
+					"aliases": [
+						"f35",
+						"lightning ii",
+						"x35",
+						"f35a",
+						"f35b",
+						"f35c"
+					],
+					"p": 0.07
+				},
+				{
+					"id": "su27",
+					"name": "Sukhoi Su-27",
+					"aliases": [
+						"su27",
+						"flanker"
+					],
+					"p": 0.07
+				},
+				{
+					"id": "mig29",
+					"name": "MiG-29",
+					"aliases": [
+						"mig29",
+						"fulcrum"
+					],
+					"p": 0.06
+				},
+				{
+					"id": "superhornet",
+					"name": "F/A-18E/F Super Hornet / EA-18G",
+					"aliases": [
+						"super hornet",
+						"f18e",
+						"f18f",
+						"fa18e",
+						"fa18f",
+						"growler",
+						"ea18g"
+					],
+					"p": 0.05
+				},
+				{
+					"id": "mig25",
+					"name": "MiG-25",
+					"aliases": [
+						"mig25",
+						"foxbat"
+					],
+					"p": 0.03
+				},
+				{
+					"id": "su57",
+					"name": "Sukhoi Su-57",
+					"aliases": [
+						"su57",
+						"felon",
+						"pak fa"
+					],
+					"p": 0.03
+				},
+				{
+					"id": "sr71",
+					"name": "SR-71 / A-12 / YF-12",
+					"aliases": [
+						"sr71",
+						"blackbird",
+						"a12",
+						"yf12",
+						"m21",
+						"oxcart"
+					],
+					"p": 0.03
+				},
+				{
+					"id": "mig31",
+					"name": "MiG-31",
+					"aliases": [
+						"mig31",
+						"foxhound"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "su30",
+					"name": "Sukhoi Su-30",
+					"aliases": [
+						"su30",
+						"su30mki",
+						"su30sm"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "su35",
+					"name": "Sukhoi Su-35 / Su-37",
+					"aliases": [
+						"su35",
+						"su35s",
+						"su37",
+						"su27m"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "j20",
+					"name": "Chengdu J-20",
+					"aliases": [
+						"j20",
+						"mighty dragon",
+						"weilong"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "su34",
+					"name": "Sukhoi Su-34",
+					"aliases": [
+						"su34",
+						"fullback"
+					],
+					"p": 0.01
+				},
+				{
+					"id": "xb70",
+					"name": "North American XB-70 Valkyrie",
+					"aliases": [
+						"xb70",
+						"valkyrie"
+					],
+					"p": 0.01
+				},
+				{
+					"id": "yf23",
+					"name": "Northrop YF-23",
+					"aliases": [
+						"yf23",
+						"black widow ii"
+					],
+					"p": 0.01
+				},
+				{
+					"id": "su33",
+					"name": "Sukhoi Su-33",
+					"aliases": [
+						"su33"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "mig35",
+					"name": "MiG-35",
+					"aliases": [
+						"mig35"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "j35",
+					"name": "Shenyang J-35 / FC-31",
+					"aliases": [
+						"j35",
+						"fc31",
+						"j31",
+						"gyrfalcon"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "j11",
+					"name": "Shenyang J-11",
+					"aliases": [
+						"j11"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "j15",
+					"name": "Shenyang J-15",
+					"aliases": [
+						"j15",
+						"flying shark"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "kaan",
+					"name": "TAI KAAN",
+					"aliases": [
+						"kaan",
+						"tfx",
+						"tai kaan"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "kf21",
+					"name": "KAI KF-21 Boramae",
+					"aliases": [
+						"kf21",
+						"boramae"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "j16",
+					"name": "Shenyang J-16",
+					"aliases": [
+						"j16"
+					],
+					"p": 0.003
+				},
+				{
+					"id": "yf17",
+					"name": "Northrop YF-17 Cobra",
+					"aliases": [
+						"yf17",
+						"cobra"
+					],
+					"p": 0.003
+				},
+				{
+					"id": "x32",
+					"name": "Boeing X-32",
+					"aliases": [
+						"x32"
+					],
+					"p": 0.002
+				},
+				{
+					"id": "su47",
+					"name": "Sukhoi Su-47",
+					"aliases": [
+						"su47",
+						"berkut"
+					],
+					"p": 0.002
+				},
+				{
+					"id": "mig144",
+					"name": "MiG 1.44",
+					"aliases": [
+						"mig144",
+						"mfi"
+					],
+					"p": 0.002
+				}
+			],
+			"review": "Twin fins incl. canted fins and the YF-23's V-tail. Supersonic by design (KAAN, MiG 1.44 counted as supersonic designs). Excluded: Mitsubishi X-2 (not known supersonic), F-117/B-2 (subsonic), single-fin types."
+		},
+		{
+			"id": "supersonic-canard",
+			"text": "Name a supersonic aircraft with canard foreplanes",
+			"kind": "aircraft",
+			"difficulty": 2,
+			"answers": [
+				{
+					"id": "typhoon",
+					"name": "Eurofighter Typhoon",
+					"aliases": [
+						"typhoon",
+						"eurofighter"
+					],
+					"p": 0.2
+				},
+				{
+					"id": "rafale",
+					"name": "Dassault Rafale",
+					"aliases": [
+						"rafale",
+						"rafale a"
+					],
+					"p": 0.2
+				},
+				{
+					"id": "gripen",
+					"name": "Saab Gripen",
+					"aliases": [
+						"gripen",
+						"jas 39",
+						"saab 39"
+					],
+					"p": 0.15
+				},
+				{
+					"id": "j10",
+					"name": "Chengdu J-10",
+					"aliases": [
+						"j10",
+						"vigorous dragon"
+					],
+					"p": 0.06
+				},
+				{
+					"id": "j20",
+					"name": "Chengdu J-20",
+					"aliases": [
+						"j20",
+						"mighty dragon"
+					],
+					"p": 0.05
+				},
+				{
+					"id": "viggen",
+					"name": "Saab 37 Viggen",
+					"aliases": [
+						"viggen",
+						"saab 37"
+					],
+					"p": 0.05
+				},
+				{
+					"id": "kfir",
+					"name": "IAI Kfir",
+					"aliases": [
+						"kfir",
+						"f21"
+					],
+					"p": 0.04
+				},
+				{
+					"id": "su30",
+					"name": "Sukhoi Su-30MKI family",
+					"aliases": [
+						"su30",
+						"su30mki",
+						"su30sm",
+						"su30mkm",
+						"su30mka"
+					],
+					"p": 0.04
+				},
+				{
+					"id": "tu144",
+					"name": "Tupolev Tu-144",
+					"aliases": [
+						"tu144",
+						"concordski"
+					],
+					"p": 0.03
+				},
+				{
+					"id": "xb70",
+					"name": "North American XB-70",
+					"aliases": [
+						"xb70",
+						"valkyrie"
+					],
+					"p": 0.03
+				},
+				{
+					"id": "su34",
+					"name": "Sukhoi Su-34",
+					"aliases": [
+						"su34",
+						"fullback"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "su33",
+					"name": "Sukhoi Su-33",
+					"aliases": [
+						"su33"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "su37",
+					"name": "Sukhoi Su-37 / Su-27M",
+					"aliases": [
+						"su37",
+						"su27m",
+						"su35"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "j15",
+					"name": "Shenyang J-15",
+					"aliases": [
+						"j15",
+						"flying shark"
+					],
+					"p": 0.01
+				},
+				{
+					"id": "x29",
+					"name": "Grumman X-29",
+					"aliases": [
+						"x29"
+					],
+					"p": 0.01
+				},
+				{
+					"id": "x31",
+					"name": "Rockwell-MBB X-31",
+					"aliases": [
+						"x31"
+					],
+					"p": 0.01
+				},
+				{
+					"id": "eap",
+					"name": "BAe EAP",
+					"aliases": [
+						"eap",
+						"bae eap",
+						"experimental aircraft programme"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "lavi",
+					"name": "IAI Lavi",
+					"aliases": [
+						"lavi"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "cheetah",
+					"name": "Atlas Cheetah",
+					"aliases": [
+						"cheetah",
+						"atlas cheetah"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "mirage4000",
+					"name": "Dassault Mirage 4000",
+					"aliases": [
+						"mirage 4000"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "t4",
+					"name": "Sukhoi T-4",
+					"aliases": [
+						"t4",
+						"sotka"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "su47",
+					"name": "Sukhoi Su-47",
+					"aliases": [
+						"su47",
+						"berkut"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "f15smtd",
+					"name": "F-15 S/MTD / ACTIVE",
+					"aliases": [
+						"f15 smtd",
+						"f15 stol mtd",
+						"f15 active"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "mig144",
+					"name": "MiG 1.44",
+					"aliases": [
+						"mig144",
+						"mfi"
+					],
+					"p": 0.003
+				},
+				{
+					"id": "mirage3ng",
+					"name": "Dassault Mirage IIING",
+					"aliases": [
+						"mirage iiing",
+						"mirage 3ng",
+						"mirage iii ng"
+					],
+					"p": 0.002
+				},
+				{
+					"id": "pantera",
+					"name": "ENAER Pantera (Mirage 50)",
+					"aliases": [
+						"pantera",
+						"mirage 50 pantera",
+						"mirage 50m",
+						"mirage 50ev"
+					],
+					"p": 0.002
+				},
+				{
+					"id": "griffon",
+					"name": "Nord Griffon",
+					"aliases": [
+						"griffon",
+						"nord griffon"
+					],
+					"p": 0.002
+				}
+			],
+			"review": "Fixed, movable or retractable foreplanes (production Tu-144 had retractable canards). FLAG: \"Su-35\" accepted via the 1988 Su-27M/Su-35 (canards), though today's Su-35S has none; Su-30MKK/J-16 lack canards but \"Su-30\" accepted. Excluded: Mirage 2000 (strakes), LEVCONs (Su-57, Tejas)."
+		},
+		{
+			"id": "supersonic-trainer",
+			"text": "Name a jet trainer designed to fly supersonic",
+			"kind": "aircraft",
+			"difficulty": 2,
+			"answers": [
+				{
+					"id": "t38",
+					"name": "Northrop T-38 Talon",
+					"aliases": [
+						"t38",
+						"talon",
+						"t38c",
+						"at38"
+					],
+					"p": 0.45
+				},
+				{
+					"id": "t50",
+					"name": "KAI T-50 Golden Eagle",
+					"aliases": [
+						"t50",
+						"golden eagle",
+						"fa50",
+						"ta50",
+						"t50a",
+						"kai t50"
+					],
+					"p": 0.25
+				},
+				{
+					"id": "hurjet",
+					"name": "TAI Hurjet",
+					"aliases": [
+						"hurjet",
+						"tai hurjet"
+					],
+					"p": 0.09
+				},
+				{
+					"id": "l15",
+					"name": "Hongdu L-15",
+					"aliases": [
+						"l15",
+						"jl10",
+						"hongdu l15"
+					],
+					"p": 0.08
+				},
+				{
+					"id": "t2",
+					"name": "Mitsubishi T-2",
+					"aliases": [
+						"t2",
+						"mitsubishi t2"
+					],
+					"p": 0.08
+				},
+				{
+					"id": "jl9",
+					"name": "Guizhou JL-9",
+					"aliases": [
+						"jl9",
+						"ftc2000",
+						"mountain eagle",
+						"shanying"
+					],
+					"p": 0.05
+				}
+			],
+			"review": "Dedicated trainers (incl. light-combat derivatives like FA-50) designed for supersonic flight. Excluded: Boeing T-7 (USAF lists Mach 0.95), M-346 and Yak-130 (transonic), two-seat versions of fighters. Hurjet reported supersonic in testing."
+		},
+		{
+			"id": "supersonic-f15-variant",
+			"text": "Name a variant of the F-15 Eagle",
+			"kind": "aircraft",
+			"difficulty": 2,
+			"answers": [
+				{
+					"id": "f15e",
+					"name": "F-15E Strike Eagle",
+					"aliases": [
+						"f15e",
+						"strike eagle"
+					],
+					"p": 0.25
+				},
+				{
+					"id": "f15c",
+					"name": "F-15C",
+					"aliases": [
+						"f15c"
+					],
+					"p": 0.2
+				},
+				{
+					"id": "f15ex",
+					"name": "F-15EX Eagle II",
+					"aliases": [
+						"f15ex",
+						"eagle ii"
+					],
+					"p": 0.15
+				},
+				{
+					"id": "f15a",
+					"name": "F-15A",
+					"aliases": [
+						"f15a"
+					],
+					"p": 0.06
+				},
+				{
+					"id": "f15d",
+					"name": "F-15D",
+					"aliases": [
+						"f15d"
+					],
+					"p": 0.04
+				},
+				{
+					"id": "f15j",
+					"name": "F-15J / DJ",
+					"aliases": [
+						"f15j",
+						"f15dj",
+						"f15jsi",
+						"f15 super interceptor"
+					],
+					"p": 0.04
+				},
+				{
+					"id": "f15b",
+					"name": "F-15B",
+					"aliases": [
+						"f15b"
+					],
+					"p": 0.03
+				},
+				{
+					"id": "f15i",
+					"name": "F-15I Ra'am",
+					"aliases": [
+						"f15i",
+						"raam"
+					],
+					"p": 0.03
+				},
+				{
+					"id": "f15k",
+					"name": "F-15K Slam Eagle",
+					"aliases": [
+						"f15k",
+						"slam eagle"
+					],
+					"p": 0.03
+				},
+				{
+					"id": "f15sg",
+					"name": "F-15SG",
+					"aliases": [
+						"f15sg"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "f15sa",
+					"name": "F-15SA",
+					"aliases": [
+						"f15sa",
+						"advanced eagle"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "f15qa",
+					"name": "F-15QA Ababil",
+					"aliases": [
+						"f15qa",
+						"ababil"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "f15se",
+					"name": "F-15SE Silent Eagle",
+					"aliases": [
+						"f15se",
+						"silent eagle"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "f15s",
+					"name": "F-15S",
+					"aliases": [
+						"f15s"
+					],
+					"p": 0.01
+				},
+				{
+					"id": "f15ia",
+					"name": "F-15IA",
+					"aliases": [
+						"f15ia"
+					],
+					"p": 0.01
+				},
+				{
+					"id": "streak",
+					"name": "F-15 Streak Eagle",
+					"aliases": [
+						"streak eagle"
+					],
+					"p": 0.01
+				},
+				{
+					"id": "smtd",
+					"name": "F-15 S/MTD",
+					"aliases": [
+						"f15 smtd",
+						"f15 stol mtd",
+						"smtd"
+					],
+					"p": 0.01
+				},
+				{
+					"id": "active",
+					"name": "F-15 ACTIVE",
+					"aliases": [
+						"f15 active"
+					],
+					"p": 0.005
+				}
+			],
+			"review": "Production and named research variants. F-15IA (Israel) ordered 2024. Excluded: unbuilt F-15N Sea Eagle and 2040C/F-15IDN proposals; F-15J upgrade (JSI) folded into F-15J."
+		},
+		{
+			"id": "supersonic-j79-aircraft",
+			"text": "Name an aircraft powered by the GE J79 family",
+			"kind": "aircraft",
+			"difficulty": 3,
+			"answers": [
+				{
+					"id": "f104",
+					"name": "Lockheed F-104 Starfighter",
+					"aliases": [
+						"f104",
+						"starfighter",
+						"cf104"
+					],
+					"p": 0.3
+				},
+				{
+					"id": "f4",
+					"name": "McDonnell Douglas F-4 Phantom II",
+					"aliases": [
+						"f4",
+						"phantom",
+						"phantom ii",
+						"rf4"
+					],
+					"p": 0.3
+				},
+				{
+					"id": "b58",
+					"name": "Convair B-58 Hustler",
+					"aliases": [
+						"b58",
+						"hustler"
+					],
+					"p": 0.15
+				},
+				{
+					"id": "kfir",
+					"name": "IAI Kfir",
+					"aliases": [
+						"kfir",
+						"f21"
+					],
+					"p": 0.08
+				},
+				{
+					"id": "a5",
+					"name": "North American A-5 Vigilante",
+					"aliases": [
+						"a5",
+						"vigilante",
+						"ra5c",
+						"a3j"
+					],
+					"p": 0.06
+				},
+				{
+					"id": "cv880",
+					"name": "Convair 880",
+					"aliases": [
+						"convair 880",
+						"cv880",
+						"880"
+					],
+					"p": 0.04
+				},
+				{
+					"id": "cv990",
+					"name": "Convair 990 Coronado",
+					"aliases": [
+						"convair 990",
+						"cv990",
+						"990",
+						"coronado"
+					],
+					"p": 0.03
+				},
+				{
+					"id": "f11f1f",
+					"name": "Grumman F11F-1F Super Tiger",
+					"aliases": [
+						"f11f1f",
+						"super tiger"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "f1679",
+					"name": "General Dynamics F-16/79",
+					"aliases": [
+						"f1679",
+						"f16 79",
+						"f16j79"
+					],
+					"p": 0.01
+				},
+				{
+					"id": "caravelle",
+					"name": "Sud Caravelle (CJ805-23 demonstrator)",
+					"aliases": [
+						"caravelle",
+						"sud caravelle"
+					],
+					"p": 0.005
+				}
+			],
+			"review": "J79 plus civil CJ805 derivatives (Convair 880: CJ805; Convair 990: CJ805-23 aft-fan). FLAG: one Caravelle was a CJ805-23C demonstrator."
+		},
+		{
+			"id": "supersonic-f404-aircraft",
+			"text": "Name an aircraft powered by the GE F404 or F414",
+			"kind": "aircraft",
+			"difficulty": 3,
+			"answers": [
+				{
+					"id": "hornet",
+					"name": "F/A-18 Hornet",
+					"aliases": [
+						"hornet",
+						"f18",
+						"fa18",
+						"cf18",
+						"ef18"
+					],
+					"p": 0.3
+				},
+				{
+					"id": "superhornet",
+					"name": "F/A-18E/F Super Hornet",
+					"aliases": [
+						"super hornet",
+						"f18e",
+						"f18f",
+						"fa18e",
+						"fa18f"
+					],
+					"p": 0.15
+				},
+				{
+					"id": "gripen",
+					"name": "Saab Gripen",
+					"aliases": [
+						"gripen",
+						"jas 39",
+						"saab 39",
+						"gripen e"
+					],
+					"p": 0.12
+				},
+				{
+					"id": "tejas",
+					"name": "HAL Tejas",
+					"aliases": [
+						"tejas",
+						"lca",
+						"tejas mk1a",
+						"tejas mk2"
+					],
+					"p": 0.08
+				},
+				{
+					"id": "f117",
+					"name": "Lockheed F-117 Nighthawk",
+					"aliases": [
+						"f117",
+						"nighthawk"
+					],
+					"p": 0.06
+				},
+				{
+					"id": "t50",
+					"name": "KAI T-50 / FA-50",
+					"aliases": [
+						"t50",
+						"golden eagle",
+						"fa50",
+						"ta50"
+					],
+					"p": 0.05
+				},
+				{
+					"id": "kf21",
+					"name": "KAI KF-21 Boramae",
+					"aliases": [
+						"kf21",
+						"boramae"
+					],
+					"p": 0.05
+				},
+				{
+					"id": "t7",
+					"name": "Boeing-Saab T-7 Red Hawk",
+					"aliases": [
+						"t7",
+						"t7a",
+						"red hawk"
+					],
+					"p": 0.04
+				},
+				{
+					"id": "growler",
+					"name": "EA-18G Growler",
+					"aliases": [
+						"growler",
+						"ea18g"
+					],
+					"p": 0.03
+				},
+				{
+					"id": "x59",
+					"name": "Lockheed Martin X-59",
+					"aliases": [
+						"x59",
+						"quesst"
+					],
+					"p": 0.03
+				},
+				{
+					"id": "f20",
+					"name": "Northrop F-20 Tigershark",
+					"aliases": [
+						"f20",
+						"tigershark"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "x29",
+					"name": "Grumman X-29",
+					"aliases": [
+						"x29"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "x31",
+					"name": "Rockwell-MBB X-31",
+					"aliases": [
+						"x31"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "hurjet",
+					"name": "TAI Hurjet",
+					"aliases": [
+						"hurjet"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "a4su",
+					"name": "ST Aerospace A-4SU Super Skyhawk",
+					"aliases": [
+						"a4su",
+						"super skyhawk"
+					],
+					"p": 0.01
+				},
+				{
+					"id": "rafalea",
+					"name": "Dassault Rafale A (demonstrator)",
+					"aliases": [
+						"rafale a"
+					],
+					"p": 0.005
+				}
+			],
+			"review": "Incl. Volvo RM12 (Gripen C/D) and F414G (Gripen E). Rafale A demonstrator flew with F404s; production Rafale (M88) not accepted."
+		},
+		{
+			"id": "supersonic-x1-pilot",
+			"text": "Name a pilot who flew a Bell X-1 (any variant)",
+			"kind": "person",
+			"difficulty": 3,
+			"answers": [
+				{
+					"id": "yeager",
+					"name": "Chuck Yeager",
+					"aliases": [
+						"chuck yeager",
+						"yeager",
+						"charles yeager",
+						"charles e yeager"
+					],
+					"p": 0.5
+				},
+				{
+					"id": "crossfield",
+					"name": "Scott Crossfield",
+					"aliases": [
+						"scott crossfield",
+						"crossfield"
+					],
+					"p": 0.06
+				},
+				{
+					"id": "armstrong",
+					"name": "Neil Armstrong",
+					"aliases": [
+						"neil armstrong",
+						"armstrong"
+					],
+					"p": 0.06
+				},
+				{
+					"id": "walker",
+					"name": "Joe Walker",
+					"aliases": [
+						"joe walker",
+						"joseph walker",
+						"walker"
+					],
+					"p": 0.05
+				},
+				{
+					"id": "goodlin",
+					"name": "Chalmers \"Slick\" Goodlin",
+					"aliases": [
+						"chalmers goodlin",
+						"slick goodlin",
+						"goodlin"
+					],
+					"p": 0.04
+				},
+				{
+					"id": "everest",
+					"name": "Frank \"Pete\" Everest",
+					"aliases": [
+						"frank everest",
+						"pete everest",
+						"everest"
+					],
+					"p": 0.04
+				},
+				{
+					"id": "ridley",
+					"name": "Jack Ridley",
+					"aliases": [
+						"jack ridley",
+						"ridley"
+					],
+					"p": 0.04
+				},
+				{
+					"id": "murray",
+					"name": "Arthur \"Kit\" Murray",
+					"aliases": [
+						"arthur murray",
+						"kit murray",
+						"murray"
+					],
+					"p": 0.03
+				},
+				{
+					"id": "hoover",
+					"name": "Herbert Hoover (NACA)",
+					"aliases": [
+						"herbert hoover",
+						"herb hoover",
+						"hoover"
+					],
+					"p": 0.03
+				},
+				{
+					"id": "woolams",
+					"name": "Jack Woolams",
+					"aliases": [
+						"jack woolams",
+						"woolams"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "boyd",
+					"name": "Albert Boyd",
+					"aliases": [
+						"albert boyd",
+						"al boyd",
+						"boyd"
+					],
+					"p": 0.015
+				},
+				{
+					"id": "mckay",
+					"name": "John McKay",
+					"aliases": [
+						"john mckay",
+						"jack mckay",
+						"mckay"
+					],
+					"p": 0.015
+				},
+				{
+					"id": "ziegler",
+					"name": "Jean \"Skip\" Ziegler",
+					"aliases": [
+						"jean ziegler",
+						"skip ziegler",
+						"ziegler"
+					],
+					"p": 0.01
+				},
+				{
+					"id": "lilly",
+					"name": "Howard Lilly",
+					"aliases": [
+						"howard lilly",
+						"lilly"
+					],
+					"p": 0.01
+				},
+				{
+					"id": "champine",
+					"name": "Robert Champine",
+					"aliases": [
+						"robert champine",
+						"bob champine",
+						"champine"
+					],
+					"p": 0.01
+				},
+				{
+					"id": "griffith",
+					"name": "John Griffith",
+					"aliases": [
+						"john griffith",
+						"griffith"
+					],
+					"p": 0.01
+				},
+				{
+					"id": "johnston",
+					"name": "Alvin \"Tex\" Johnston",
+					"aliases": [
+						"tex johnston",
+						"alvin johnston",
+						"johnston"
+					],
+					"p": 0.01
+				},
+				{
+					"id": "fitzgerald",
+					"name": "James Fitzgerald",
+					"aliases": [
+						"james fitzgerald",
+						"jim fitzgerald",
+						"fitzgerald"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "lundquist",
+					"name": "Gus Lundquist",
+					"aliases": [
+						"gus lundquist",
+						"gustav lundquist",
+						"lundquist"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "ascani",
+					"name": "Fred Ascani",
+					"aliases": [
+						"fred ascani",
+						"ascani"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "johnson",
+					"name": "Richard Johnson",
+					"aliases": [
+						"richard johnson",
+						"dick johnson",
+						"johnson"
+					],
+					"p": 0.005
+				},
+				{
+					"id": "fleming",
+					"name": "Patrick Fleming",
+					"aliases": [
+						"patrick fleming",
+						"pat fleming",
+						"fleming"
+					],
+					"p": 0.003
+				},
+				{
+					"id": "cannon",
+					"name": "Joseph Cannon",
+					"aliases": [
+						"joseph cannon",
+						"joe cannon",
+						"cannon"
+					],
+					"p": 0.003
+				},
+				{
+					"id": "childs",
+					"name": "Stuart Childs",
+					"aliases": [
+						"stuart childs",
+						"childs"
+					],
+					"p": 0.002
+				}
+			],
+			"review": "The 19 pilots of the original three X-1s plus X-1A (Ziegler, Murray), X-1B (Armstrong, McKay, Childs, Murray), X-1D and X-1E (Walker, McKay). FLAG: Bob Hoover was Yeager's backup/chase and is not believed to have flown it; \"Hoover\" maps to NACA's Herbert Hoover. Flight lists come from Wikipedia tables that partly lack citations."
+		},
+		{
+			"id": "supersonic-hypersonic",
+			"text": "Name an aircraft or spaceplane that has flown Mach 5+",
+			"kind": "aircraft",
+			"difficulty": 3,
+			"answers": [
+				{
+					"id": "x15",
+					"name": "North American X-15",
+					"aliases": [
+						"x15",
+						"x15a2"
+					],
+					"p": 0.3
+				},
+				{
+					"id": "shuttle",
+					"name": "Space Shuttle orbiter",
+					"aliases": [
+						"space shuttle",
+						"shuttle",
+						"orbiter",
+						"columbia",
+						"challenger",
+						"discovery",
+						"atlantis",
+						"endeavour"
+					],
+					"p": 0.3
+				},
+				{
+					"id": "x37b",
+					"name": "Boeing X-37B",
+					"aliases": [
+						"x37b",
+						"x37"
+					],
+					"p": 0.08
+				},
+				{
+					"id": "x43",
+					"name": "NASA X-43A",
+					"aliases": [
+						"x43",
+						"x43a",
+						"hyper x"
+					],
+					"p": 0.07
+				},
+				{
+					"id": "buran",
+					"name": "Buran",
+					"aliases": [
+						"buran",
+						"buran shuttle"
+					],
+					"p": 0.06
+				},
+				{
+					"id": "x51",
+					"name": "Boeing X-51A Waverider",
+					"aliases": [
+						"x51",
+						"x51a",
+						"waverider"
+					],
+					"p": 0.05
+				},
+				{
+					"id": "talona",
+					"name": "Stratolaunch Talon-A",
+					"aliases": [
+						"talon a",
+						"talon a2",
+						"stratolaunch talon"
+					],
+					"p": 0.03
+				},
+				{
+					"id": "htv2",
+					"name": "DARPA Falcon HTV-2",
+					"aliases": [
+						"htv2",
+						"falcon htv2"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "shenlong",
+					"name": "Chinese reusable spaceplane (Shenlong)",
+					"aliases": [
+						"shenlong",
+						"chinese spaceplane",
+						"chinese reusable spacecraft"
+					],
+					"p": 0.02
+				},
+				{
+					"id": "x23",
+					"name": "Martin X-23A PRIME",
+					"aliases": [
+						"x23",
+						"x23a",
+						"prime",
+						"sv5d"
+					],
+					"p": 0.01
+				},
+				{
+					"id": "bor",
+					"name": "BOR-4 / BOR-5",
+					"aliases": [
+						"bor4",
+						"bor5"
+					],
+					"p": 0.01
+				},
+				{
+					"id": "ixv",
+					"name": "ESA IXV",
+					"aliases": [
+						"ixv",
+						"intermediate experimental vehicle"
+					],
+					"p": 0.01
+				},
+				{
+					"id": "rlvtd",
+					"name": "ISRO RLV-TD",
+					"aliases": [
+						"rlvtd",
+						"rlv",
+						"isro rlv"
+					],
+					"p": 0.01
+				},
+				{
+					"id": "asset",
+					"name": "ASSET (USAF re-entry glider)",
+					"aliases": [
+						"asset"
+					],
+					"p": 0.005
+				}
+			],
+			"review": "Winged or lifting re-entry and hypersonic test vehicles, crewed or not; weapons/glide warheads (Avangard, DF-ZF) excluded. Talon-A2 exceeded Mach 5 in Dec 2024 and Mar 2025. FLAG: Dream Chaser has not flown in space as of mid-2026 (free-flyer debut targeted late 2026) - add if it flies; Starship and HYFLEX left out (classification/speed unclear)."
+		},
+		{
+			"id": "supersonic-mothership",
+			"text": "Name a mothership that air-launched a supersonic craft",
+			"kind": "aircraft",
+			"difficulty": 3,
+			"answers": [
+				{
+					"id": "b52",
+					"name": "Boeing B-52 (NB-52A/B)",
+					"aliases": [
+						"b52",
+						"nb52",
+						"nb52a",
+						"nb52b",
+						"balls 8",
+						"stratofortress"
+					],
+					"p": 0.4
+				},
+				{
+					"id": "b29",
+					"name": "Boeing B-29 Superfortress (EB-29 / P2B-1S)",
+					"aliases": [
+						"b29",
+						"eb29",
+						"superfortress",
+						"p2b",
+						"p2b1s"
+					],
+					"p": 0.25
+				},
+				{
+					"id": "wk2",
+					"name": "Scaled Composites White Knight Two",
+					"aliases": [
+						"white knight two",
+						"wk2",
+						"vms eve",
+						"eve"
+					],
+					"p": 0.1
+				},
+				{
+					"id": "b50",
+					"name": "Boeing B-50 (EB-50A/D)",
+					"aliases": [
+						"b50",
+						"eb50",
+						"eb50a",
+						"eb50d",
+						"superfortress b50"
+					],
+					"p": 0.08
+				},
+				{
+					"id": "whiteknight",
+					"name": "Scaled Composites White Knight",
+					"aliases": [
+						"white knight",
+						"white knight one"
+					],
+					"p": 0.07
+				},
+				{
+					"id": "roc",
+					"name": "Stratolaunch Roc",
+					"aliases": [
+						"roc",
+						"stratolaunch",
+						"stratolaunch roc",
+						"model 351"
+					],
+					"p": 0.05
+				},
+				{
+					"id": "m21",
+					"name": "Lockheed M-21 (A-12)",
+					"aliases": [
+						"m21",
+						"a12"
+					],
+					"p": 0.04
+				},
+				{
+					"id": "dc130",
+					"name": "Lockheed DC-130 Hercules",
+					"aliases": [
+						"dc130",
+						"c130",
+						"hercules"
+					],
+					"p": 0.01
+				}
+			],
+			"review": "Carriers for X-1 (B-29), D-558-2 (P2B-1S), X-1A/B/D/E and X-2 (B-50), X-15, lifting bodies, D-21B, X-43, X-51 (B-52), D-21 (M-21), SpaceShipOne (White Knight), SpaceShipTwo (WhiteKnightTwo), Talon-A (Roc). FLAG: DC-130 for the supersonic BQM-34E/F Firebee II target drone. Excluded: 747 SCA (Enterprise glides were subsonic), Mosquito-dropped Vickers rocket models."
+		}
+	]
+}
