@@ -1,0 +1,1896 @@
+{
+  "domain": "pack-supersonic",
+  "prompts": [
+    {
+      "id": "pack-supersonic-passenger",
+      "text": "Name a supersonic passenger aircraft, flown or proposed",
+      "kind": "aircraft",
+      "difficulty": 1,
+      "answers": [
+        {
+          "id": "concorde",
+          "name": "Concorde",
+          "aliases": [
+            "concorde",
+            "concord",
+            "bac concorde",
+            "aerospatiale concorde"
+          ],
+          "p": 0.55
+        },
+        {
+          "id": "tu144",
+          "name": "Tupolev Tu-144",
+          "aliases": [
+            "tu144",
+            "concordski",
+            "charger",
+            "tupolev 144"
+          ],
+          "p": 0.15
+        },
+        {
+          "id": "overture",
+          "name": "Boom Overture",
+          "aliases": [
+            "overture",
+            "boom",
+            "boom supersonic"
+          ],
+          "p": 0.12
+        },
+        {
+          "id": "b2707",
+          "name": "Boeing 2707",
+          "aliases": [
+            "2707",
+            "boeing 2707",
+            "boeing sst",
+            "b2707"
+          ],
+          "p": 0.05
+        },
+        {
+          "id": "as2",
+          "name": "Aerion AS2",
+          "aliases": [
+            "aerion",
+            "as2",
+            "aerion as2",
+            "aerion as3"
+          ],
+          "p": 0.02
+        },
+        {
+          "id": "l2000",
+          "name": "Lockheed L-2000",
+          "aliases": [
+            "l2000",
+            "lockheed l2000"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "s512",
+          "name": "Spike S-512",
+          "aliases": [
+            "spike",
+            "s512",
+            "spike s512"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "tu244",
+          "name": "Tupolev Tu-244",
+          "aliases": [
+            "tu244"
+          ],
+          "p": 0.005
+        },
+        {
+          "id": "qsst",
+          "name": "SAI Quiet Supersonic Transport (QSST)",
+          "aliases": [
+            "qsst",
+            "quiet supersonic transport"
+          ],
+          "p": 0.003
+        },
+        {
+          "id": "halcyon",
+          "name": "Hermeus Halcyon",
+          "aliases": [
+            "halcyon",
+            "hermeus",
+            "hermeus halcyon"
+          ],
+          "p": 0.003
+        },
+        {
+          "id": "s21",
+          "name": "Sukhoi-Gulfstream S-21",
+          "aliases": [
+            "s21",
+            "sukhoi s21",
+            "sukhoi gulfstream"
+          ],
+          "p": 0.002
+        },
+        {
+          "id": "tu444",
+          "name": "Tupolev Tu-444",
+          "aliases": [
+            "tu444"
+          ],
+          "p": 0.002
+        },
+        {
+          "id": "supercaravelle",
+          "name": "Sud Aviation Super-Caravelle",
+          "aliases": [
+            "super caravelle",
+            "supercaravelle"
+          ],
+          "p": 0.002
+        },
+        {
+          "id": "bristol223",
+          "name": "Bristol Type 223",
+          "aliases": [
+            "bristol 223",
+            "bristol type 223",
+            "type 223"
+          ],
+          "p": 0.002
+        },
+        {
+          "id": "nac60",
+          "name": "North American NAC-60",
+          "aliases": [
+            "nac60",
+            "north american nac60"
+          ],
+          "p": 0.001
+        },
+        {
+          "id": "douglas2229",
+          "name": "Douglas Model 2229",
+          "aliases": [
+            "douglas 2229",
+            "douglas model 2229"
+          ],
+          "p": 0.001
+        }
+      ],
+      "review": "Airliners and business jets, built or seriously proposed. Excluded: Boom XB-1 and NASA X-59 (demonstrators, no passengers), Boeing Sonic Cruiser (transonic), Exosonic and 1990s European 'Alliance'/ESCT studies (unsure of names). Startup list may be incomplete."
+    },
+    {
+      "id": "pack-supersonic-mach-3-crewed",
+      "text": "Name a crewed aircraft that has flown faster than Mach 3",
+      "kind": "aircraft",
+      "difficulty": 2,
+      "answers": [
+        {
+          "id": "sr71",
+          "name": "Lockheed SR-71 Blackbird",
+          "aliases": [
+            "sr71",
+            "blackbird",
+            "habu",
+            "sr71a"
+          ],
+          "p": 0.45
+        },
+        {
+          "id": "mig25",
+          "name": "Mikoyan MiG-25 Foxbat",
+          "aliases": [
+            "mig25",
+            "foxbat",
+            "ye155",
+            "ye266"
+          ],
+          "p": 0.15
+        },
+        {
+          "id": "x15",
+          "name": "North American X-15",
+          "aliases": [
+            "x15"
+          ],
+          "p": 0.15
+        },
+        {
+          "id": "xb70",
+          "name": "North American XB-70 Valkyrie",
+          "aliases": [
+            "xb70",
+            "valkyrie",
+            "b70"
+          ],
+          "p": 0.08
+        },
+        {
+          "id": "shuttle",
+          "name": "Space Shuttle orbiter",
+          "aliases": [
+            "space shuttle",
+            "shuttle",
+            "orbiter",
+            "columbia",
+            "challenger",
+            "discovery",
+            "atlantis",
+            "endeavour"
+          ],
+          "p": 0.05
+        },
+        {
+          "id": "a12",
+          "name": "Lockheed A-12 Oxcart",
+          "aliases": [
+            "a12",
+            "oxcart",
+            "m21"
+          ],
+          "p": 0.03
+        },
+        {
+          "id": "yf12",
+          "name": "Lockheed YF-12",
+          "aliases": [
+            "yf12",
+            "yf12a"
+          ],
+          "p": 0.03
+        },
+        {
+          "id": "x2",
+          "name": "Bell X-2 Starbuster",
+          "aliases": [
+            "x2",
+            "starbuster"
+          ],
+          "p": 0.03
+        },
+        {
+          "id": "ss1",
+          "name": "SpaceShipOne",
+          "aliases": [
+            "spaceshipone",
+            "ss1"
+          ],
+          "p": 0.02
+        },
+        {
+          "id": "ss2",
+          "name": "SpaceShipTwo (VSS Unity)",
+          "aliases": [
+            "spaceshiptwo",
+            "ss2",
+            "vss unity",
+            "unity"
+          ],
+          "p": 0.02
+        }
+      ],
+      "review": "Space Shuttle orbiter (re-entry) and SpaceShipOne/Two (Mach 3.09 / ~3.0+) included. MiG-25 counted for its recorded Mach 3.2 dashes. Excluded: MiG-31 (Mach 2.83), X-1A (2.44), uncrewed types (D-21, X-43, X-51), Buran (uncrewed flight)."
+    },
+    {
+      "id": "pack-supersonic-skunk-works",
+      "text": "Name a Lockheed Skunk Works aircraft that has flown",
+      "kind": "aircraft",
+      "difficulty": 2,
+      "answers": [
+        {
+          "id": "sr71",
+          "name": "SR-71 Blackbird",
+          "aliases": [
+            "sr71",
+            "blackbird"
+          ],
+          "p": 0.4
+        },
+        {
+          "id": "u2",
+          "name": "U-2 Dragon Lady",
+          "aliases": [
+            "u2",
+            "dragon lady",
+            "tr1",
+            "er2",
+            "u2s",
+            "cl282"
+          ],
+          "p": 0.2
+        },
+        {
+          "id": "f117",
+          "name": "F-117 Nighthawk",
+          "aliases": [
+            "f117",
+            "f117a",
+            "nighthawk",
+            "stealth fighter"
+          ],
+          "p": 0.15
+        },
+        {
+          "id": "f22",
+          "name": "YF-22 / F-22 Raptor",
+          "aliases": [
+            "f22",
+            "yf22",
+            "raptor"
+          ],
+          "p": 0.06
+        },
+        {
+          "id": "x35",
+          "name": "X-35 / F-35",
+          "aliases": [
+            "x35",
+            "f35",
+            "lightning ii"
+          ],
+          "p": 0.05
+        },
+        {
+          "id": "x59",
+          "name": "X-59 QueSST",
+          "aliases": [
+            "x59",
+            "quesst"
+          ],
+          "p": 0.03
+        },
+        {
+          "id": "a12",
+          "name": "A-12 Oxcart",
+          "aliases": [
+            "a12",
+            "oxcart",
+            "m21"
+          ],
+          "p": 0.02
+        },
+        {
+          "id": "f104",
+          "name": "F-104 Starfighter",
+          "aliases": [
+            "f104",
+            "starfighter",
+            "xf104"
+          ],
+          "p": 0.02
+        },
+        {
+          "id": "p80",
+          "name": "XP-80 / P-80 Shooting Star",
+          "aliases": [
+            "p80",
+            "xp80",
+            "f80",
+            "shooting star",
+            "lulu belle"
+          ],
+          "p": 0.02
+        },
+        {
+          "id": "yf12",
+          "name": "YF-12",
+          "aliases": [
+            "yf12",
+            "yf12a"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "haveblue",
+          "name": "Have Blue",
+          "aliases": [
+            "have blue",
+            "xst"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "rq170",
+          "name": "RQ-170 Sentinel",
+          "aliases": [
+            "rq170",
+            "sentinel",
+            "beast of kandahar"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "d21",
+          "name": "D-21 drone",
+          "aliases": [
+            "d21",
+            "tagboard"
+          ],
+          "p": 0.005
+        },
+        {
+          "id": "darkstar",
+          "name": "RQ-3 DarkStar",
+          "aliases": [
+            "rq3",
+            "darkstar"
+          ],
+          "p": 0.005
+        },
+        {
+          "id": "jetstar",
+          "name": "JetStar",
+          "aliases": [
+            "jetstar",
+            "cl329",
+            "c140"
+          ],
+          "p": 0.003
+        },
+        {
+          "id": "polecat",
+          "name": "P-175 Polecat",
+          "aliases": [
+            "p175",
+            "polecat"
+          ],
+          "p": 0.003
+        },
+        {
+          "id": "p791",
+          "name": "P-791 hybrid airship",
+          "aliases": [
+            "p791"
+          ],
+          "p": 0.002
+        },
+        {
+          "id": "x55",
+          "name": "X-55 ACCA",
+          "aliases": [
+            "x55",
+            "acca"
+          ],
+          "p": 0.001
+        }
+      ],
+      "review": "Includes unmanned types (D-21, DarkStar, Polecat, RQ-170) and the P-791 airship. F-22 and F-35 accepted as aliases of their Skunk Works prototypes (YF-22, X-35). FLAG: X-55 ACCA and JetStar attribution to Skunk Works believed correct but worth a check. Excluded: unflown projects (X-33, CL-400 Suntan, SR-72), Northrop's Tacit Blue."
+    },
+    {
+      "id": "pack-supersonic-supersonic-bomber",
+      "text": "Name a supersonic bomber (incl. prototypes)",
+      "kind": "aircraft",
+      "difficulty": 2,
+      "answers": [
+        {
+          "id": "b1",
+          "name": "Rockwell B-1 Lancer",
+          "aliases": [
+            "b1",
+            "b1b",
+            "b1a",
+            "lancer",
+            "bone"
+          ],
+          "p": 0.35
+        },
+        {
+          "id": "tu160",
+          "name": "Tupolev Tu-160",
+          "aliases": [
+            "tu160",
+            "blackjack",
+            "white swan"
+          ],
+          "p": 0.14
+        },
+        {
+          "id": "xb70",
+          "name": "North American XB-70 Valkyrie",
+          "aliases": [
+            "xb70",
+            "valkyrie",
+            "b70"
+          ],
+          "p": 0.12
+        },
+        {
+          "id": "b58",
+          "name": "Convair B-58 Hustler",
+          "aliases": [
+            "b58",
+            "hustler"
+          ],
+          "p": 0.08
+        },
+        {
+          "id": "tu22m",
+          "name": "Tupolev Tu-22M",
+          "aliases": [
+            "tu22m",
+            "tu22m3",
+            "backfire"
+          ],
+          "p": 0.06
+        },
+        {
+          "id": "f111",
+          "name": "General Dynamics FB-111 / F-111",
+          "aliases": [
+            "fb111",
+            "f111",
+            "fb111a",
+            "aardvark"
+          ],
+          "p": 0.06
+        },
+        {
+          "id": "mirage4",
+          "name": "Dassault Mirage IV",
+          "aliases": [
+            "mirage iv",
+            "mirage 4",
+            "mirage iva"
+          ],
+          "p": 0.04
+        },
+        {
+          "id": "tu22",
+          "name": "Tupolev Tu-22",
+          "aliases": [
+            "tu22",
+            "blinder"
+          ],
+          "p": 0.03
+        },
+        {
+          "id": "tsr2",
+          "name": "BAC TSR-2",
+          "aliases": [
+            "tsr2"
+          ],
+          "p": 0.03
+        },
+        {
+          "id": "su24",
+          "name": "Sukhoi Su-24",
+          "aliases": [
+            "su24",
+            "fencer"
+          ],
+          "p": 0.02
+        },
+        {
+          "id": "su34",
+          "name": "Sukhoi Su-34",
+          "aliases": [
+            "su34",
+            "fullback"
+          ],
+          "p": 0.02
+        },
+        {
+          "id": "t4",
+          "name": "Sukhoi T-4",
+          "aliases": [
+            "t4",
+            "sotka",
+            "su100"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "a5",
+          "name": "North American A-5 Vigilante",
+          "aliases": [
+            "a5",
+            "vigilante",
+            "a3j"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "tu98",
+          "name": "Tupolev Tu-98",
+          "aliases": [
+            "tu98",
+            "backfin"
+          ],
+          "p": 0.002
+        }
+      ],
+      "review": "Types designated or built as bombers, incl. Soviet 'frontline bombers' Su-24/Su-34 and the FB-111/F-111. Tu-98 prototype believed to have exceeded Mach 1. Excluded: Myasishchev M-50 (unsure it went supersonic), multirole strike types like Tornado and F-15E, unbuilt Avro 730."
+    },
+    {
+      "id": "pack-supersonic-mig",
+      "text": "Name a supersonic MiG fighter",
+      "kind": "aircraft",
+      "difficulty": 2,
+      "answers": [
+        {
+          "id": "mig21",
+          "name": "MiG-21",
+          "aliases": [
+            "mig21",
+            "fishbed",
+            "j7",
+            "f7"
+          ],
+          "p": 0.35
+        },
+        {
+          "id": "mig29",
+          "name": "MiG-29",
+          "aliases": [
+            "mig29",
+            "fulcrum",
+            "mig29k",
+            "mig29m",
+            "mig33"
+          ],
+          "p": 0.2
+        },
+        {
+          "id": "mig25",
+          "name": "MiG-25",
+          "aliases": [
+            "mig25",
+            "foxbat"
+          ],
+          "p": 0.15
+        },
+        {
+          "id": "mig31",
+          "name": "MiG-31",
+          "aliases": [
+            "mig31",
+            "foxhound",
+            "mig31bm",
+            "mig31k"
+          ],
+          "p": 0.1
+        },
+        {
+          "id": "mig23",
+          "name": "MiG-23",
+          "aliases": [
+            "mig23",
+            "flogger"
+          ],
+          "p": 0.06
+        },
+        {
+          "id": "mig19",
+          "name": "MiG-19",
+          "aliases": [
+            "mig19",
+            "farmer",
+            "j6"
+          ],
+          "p": 0.04
+        },
+        {
+          "id": "mig35",
+          "name": "MiG-35",
+          "aliases": [
+            "mig35",
+            "fulcrum f"
+          ],
+          "p": 0.03
+        },
+        {
+          "id": "mig27",
+          "name": "MiG-27",
+          "aliases": [
+            "mig27",
+            "flogger d"
+          ],
+          "p": 0.02
+        },
+        {
+          "id": "mig144",
+          "name": "MiG-1.44",
+          "aliases": [
+            "mig144",
+            "mfi",
+            "flatpack"
+          ],
+          "p": 0.005
+        }
+      ],
+      "review": "MiG-numbered supersonic types (MiG-19 onward, incl. MiG-1.44 demonstrator). MiG-15/17 excluded (transonic). Chinese copies J-6/J-7 accepted as aliases. Ye- prototypes and unflown MiG-41 excluded."
+    },
+    {
+      "id": "pack-supersonic-mirage",
+      "text": "Name a Dassault Mirage model",
+      "kind": "aircraft",
+      "difficulty": 2,
+      "answers": [
+        {
+          "id": "mirage2000",
+          "name": "Mirage 2000",
+          "aliases": [
+            "mirage 2000",
+            "m2000",
+            "mirage 2000n",
+            "mirage 2000d",
+            "mirage 2000c",
+            "mirage 2000 5",
+            "mirage 2000 9"
+          ],
+          "p": 0.35
+        },
+        {
+          "id": "mirage3",
+          "name": "Mirage III",
+          "aliases": [
+            "mirage iii",
+            "mirage 3",
+            "mirage iiic",
+            "mirage iiie",
+            "mirage iiio",
+            "mirage iiir",
+            "mirage iiib",
+            "mirage 3ng"
+          ],
+          "p": 0.3
+        },
+        {
+          "id": "miragef1",
+          "name": "Mirage F1",
+          "aliases": [
+            "mirage f1",
+            "mirage f1c",
+            "mirage f1cr",
+            "mirage f1eq"
+          ],
+          "p": 0.1
+        },
+        {
+          "id": "mirage5",
+          "name": "Mirage 5",
+          "aliases": [
+            "mirage 5",
+            "mirage v",
+            "milan"
+          ],
+          "p": 0.08
+        },
+        {
+          "id": "mirage4",
+          "name": "Mirage IV",
+          "aliases": [
+            "mirage iv",
+            "mirage 4",
+            "mirage iva",
+            "mirage ivp"
+          ],
+          "p": 0.06
+        },
+        {
+          "id": "mirage50",
+          "name": "Mirage 50",
+          "aliases": [
+            "mirage 50",
+            "pantera"
+          ],
+          "p": 0.02
+        },
+        {
+          "id": "mirage4000",
+          "name": "Mirage 4000",
+          "aliases": [
+            "mirage 4000",
+            "super mirage 4000"
+          ],
+          "p": 0.02
+        },
+        {
+          "id": "mirageg",
+          "name": "Mirage G",
+          "aliases": [
+            "mirage g",
+            "mirage g4",
+            "mirage g8"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "mirage1",
+          "name": "Mirage I",
+          "aliases": [
+            "mirage i",
+            "mirage 1"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "mirage3v",
+          "name": "Mirage IIIV",
+          "aliases": [
+            "mirage iiiv",
+            "mirage 3v",
+            "balzac",
+            "balzac v"
+          ],
+          "p": 0.005
+        },
+        {
+          "id": "miragef2",
+          "name": "Mirage F2",
+          "aliases": [
+            "mirage f2"
+          ],
+          "p": 0.003
+        }
+      ],
+      "review": "Flown Mirage designs. Sub-variants (IIIC/E, 2000N/-5/-9, F1C/CR) are aliases. 'Mirage 1' maps to Mirage I. IAI Nesher/Kfir and Atlas Cheetah not counted (not Dassault). Balzac V counted as alias of Mirage IIIV."
+    },
+    {
+      "id": "pack-supersonic-swing-wing",
+      "text": "Name a variable-sweep (swing-wing) aircraft that flew",
+      "kind": "aircraft",
+      "difficulty": 2,
+      "answers": [
+        {
+          "id": "f14",
+          "name": "Grumman F-14 Tomcat",
+          "aliases": [
+            "f14",
+            "tomcat"
+          ],
+          "p": 0.3
+        },
+        {
+          "id": "f111",
+          "name": "General Dynamics F-111",
+          "aliases": [
+            "f111",
+            "aardvark",
+            "fb111",
+            "ef111",
+            "f111b",
+            "raven"
+          ],
+          "p": 0.12
+        },
+        {
+          "id": "b1",
+          "name": "Rockwell B-1 Lancer",
+          "aliases": [
+            "b1",
+            "b1b",
+            "b1a",
+            "lancer",
+            "bone"
+          ],
+          "p": 0.12
+        },
+        {
+          "id": "tornado",
+          "name": "Panavia Tornado",
+          "aliases": [
+            "tornado",
+            "tornado ids",
+            "tornado adv",
+            "tornado gr4",
+            "tornado f3"
+          ],
+          "p": 0.12
+        },
+        {
+          "id": "tu160",
+          "name": "Tupolev Tu-160",
+          "aliases": [
+            "tu160",
+            "blackjack",
+            "white swan"
+          ],
+          "p": 0.06
+        },
+        {
+          "id": "mig23",
+          "name": "MiG-23",
+          "aliases": [
+            "mig23",
+            "flogger"
+          ],
+          "p": 0.06
+        },
+        {
+          "id": "tu22m",
+          "name": "Tupolev Tu-22M",
+          "aliases": [
+            "tu22m",
+            "tu22m3",
+            "backfire"
+          ],
+          "p": 0.04
+        },
+        {
+          "id": "su17",
+          "name": "Sukhoi Su-17/20/22",
+          "aliases": [
+            "su17",
+            "su20",
+            "su22",
+            "fitter",
+            "su7ig",
+            "s22i"
+          ],
+          "p": 0.03
+        },
+        {
+          "id": "su24",
+          "name": "Sukhoi Su-24",
+          "aliases": [
+            "su24",
+            "fencer"
+          ],
+          "p": 0.03
+        },
+        {
+          "id": "x5",
+          "name": "Bell X-5",
+          "aliases": [
+            "x5"
+          ],
+          "p": 0.03
+        },
+        {
+          "id": "mig27",
+          "name": "MiG-27",
+          "aliases": [
+            "mig27"
+          ],
+          "p": 0.02
+        },
+        {
+          "id": "xf10f",
+          "name": "Grumman XF10F Jaguar",
+          "aliases": [
+            "xf10f",
+            "grumman jaguar"
+          ],
+          "p": 0.005
+        },
+        {
+          "id": "mirageg",
+          "name": "Dassault Mirage G",
+          "aliases": [
+            "mirage g",
+            "mirage g4",
+            "mirage g8"
+          ],
+          "p": 0.005
+        },
+        {
+          "id": "ad1",
+          "name": "NASA AD-1 (oblique wing)",
+          "aliases": [
+            "ad1",
+            "ames dryden 1"
+          ],
+          "p": 0.005
+        }
+      ],
+      "review": "Includes the NASA AD-1 oblique (pivoting) wing. Excluded: Messerschmitt P.1101 (never flew, ground-adjustable sweep), Boeing 2707 (not built). Tu-22 (fixed wing) is not an alias of Tu-22M."
+    },
+    {
+      "id": "pack-supersonic-x-plane",
+      "text": "Name a piloted US X-plane that has flown",
+      "kind": "aircraft",
+      "difficulty": 2,
+      "answers": [
+        {
+          "id": "x1",
+          "name": "Bell X-1",
+          "aliases": [
+            "x1",
+            "bell x1",
+            "xs1",
+            "glamorous glennis",
+            "x1a",
+            "x1b",
+            "x1d",
+            "x1e"
+          ],
+          "p": 0.35
+        },
+        {
+          "id": "x15",
+          "name": "North American X-15",
+          "aliases": [
+            "x15"
+          ],
+          "p": 0.35
+        },
+        {
+          "id": "x35",
+          "name": "Lockheed Martin X-35",
+          "aliases": [
+            "x35"
+          ],
+          "p": 0.06
+        },
+        {
+          "id": "x59",
+          "name": "Lockheed Martin X-59 QueSST",
+          "aliases": [
+            "x59",
+            "quesst"
+          ],
+          "p": 0.05
+        },
+        {
+          "id": "x2",
+          "name": "Bell X-2",
+          "aliases": [
+            "x2",
+            "starbuster"
+          ],
+          "p": 0.03
+        },
+        {
+          "id": "x29",
+          "name": "Grumman X-29",
+          "aliases": [
+            "x29"
+          ],
+          "p": 0.03
+        },
+        {
+          "id": "x32",
+          "name": "Boeing X-32",
+          "aliases": [
+            "x32"
+          ],
+          "p": 0.03
+        },
+        {
+          "id": "x3",
+          "name": "Douglas X-3 Stiletto",
+          "aliases": [
+            "x3",
+            "stiletto"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "x5",
+          "name": "Bell X-5",
+          "aliases": [
+            "x5"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "x24",
+          "name": "Martin X-24",
+          "aliases": [
+            "x24",
+            "x24a",
+            "x24b"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "x31",
+          "name": "Rockwell-MBB X-31",
+          "aliases": [
+            "x31"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "x4",
+          "name": "Northrop X-4 Bantam",
+          "aliases": [
+            "x4",
+            "bantam"
+          ],
+          "p": 0.005
+        },
+        {
+          "id": "x13",
+          "name": "Ryan X-13 Vertijet",
+          "aliases": [
+            "x13",
+            "vertijet"
+          ],
+          "p": 0.003
+        },
+        {
+          "id": "x62",
+          "name": "X-62 VISTA",
+          "aliases": [
+            "x62",
+            "x62a",
+            "vista"
+          ],
+          "p": 0.003
+        },
+        {
+          "id": "x14",
+          "name": "Bell X-14",
+          "aliases": [
+            "x14"
+          ],
+          "p": 0.002
+        },
+        {
+          "id": "x18",
+          "name": "Hiller X-18",
+          "aliases": [
+            "x18"
+          ],
+          "p": 0.002
+        },
+        {
+          "id": "x19",
+          "name": "Curtiss-Wright X-19",
+          "aliases": [
+            "x19"
+          ],
+          "p": 0.002
+        },
+        {
+          "id": "x22",
+          "name": "Bell X-22",
+          "aliases": [
+            "x22"
+          ],
+          "p": 0.002
+        },
+        {
+          "id": "x53",
+          "name": "X-53 Active Aeroelastic Wing",
+          "aliases": [
+            "x53"
+          ],
+          "p": 0.002
+        },
+        {
+          "id": "x21",
+          "name": "Northrop X-21",
+          "aliases": [
+            "x21"
+          ],
+          "p": 0.001
+        },
+        {
+          "id": "x25",
+          "name": "Bensen X-25",
+          "aliases": [
+            "x25"
+          ],
+          "p": 0.001
+        },
+        {
+          "id": "x26",
+          "name": "Schweizer X-26 Frigate",
+          "aliases": [
+            "x26",
+            "frigate"
+          ],
+          "p": 0.001
+        },
+        {
+          "id": "x28",
+          "name": "Osprey X-28 Air Skimmer",
+          "aliases": [
+            "x28",
+            "air skimmer"
+          ],
+          "p": 0.001
+        },
+        {
+          "id": "x55",
+          "name": "Lockheed Martin X-55 ACCA",
+          "aliases": [
+            "x55",
+            "acca"
+          ],
+          "p": 0.001
+        }
+      ],
+      "review": "X-number designations only (not XB-/XF-/XV-). Crewed and flown: X-1 through X-5, X-13, -14, -18, -19, -21, -22, -24, -25, -26, -28, -29, -31, -32, -35, -53, -55, -59 (first flight Oct 2025), -62 (VISTA). Excluded: X-57 (never flew), X-20/X-30/X-66 (not flown), uncrewed X-planes. Check for any newly flown crewed X-plane in 2026."
+    },
+    {
+      "id": "pack-supersonic-rocket-crewed",
+      "text": "Name a crewed rocket-powered aircraft (incl. mixed power)",
+      "kind": "aircraft",
+      "difficulty": 3,
+      "answers": [
+        {
+          "id": "x1",
+          "name": "Bell X-1",
+          "aliases": [
+            "x1",
+            "bell x1",
+            "xs1",
+            "glamorous glennis",
+            "x1a",
+            "x1b",
+            "x1d",
+            "x1e"
+          ],
+          "p": 0.25
+        },
+        {
+          "id": "x15",
+          "name": "North American X-15",
+          "aliases": [
+            "x15"
+          ],
+          "p": 0.2
+        },
+        {
+          "id": "me163",
+          "name": "Messerschmitt Me 163 Komet",
+          "aliases": [
+            "me163",
+            "komet",
+            "163"
+          ],
+          "p": 0.15
+        },
+        {
+          "id": "ss1",
+          "name": "SpaceShipOne",
+          "aliases": [
+            "spaceshipone",
+            "ss1"
+          ],
+          "p": 0.05
+        },
+        {
+          "id": "ss2",
+          "name": "SpaceShipTwo (VSS Unity)",
+          "aliases": [
+            "spaceshiptwo",
+            "ss2",
+            "vss unity",
+            "unity",
+            "vss enterprise"
+          ],
+          "p": 0.05
+        },
+        {
+          "id": "shuttle",
+          "name": "Space Shuttle orbiter",
+          "aliases": [
+            "space shuttle",
+            "shuttle",
+            "orbiter",
+            "columbia",
+            "challenger",
+            "discovery",
+            "atlantis",
+            "endeavour"
+          ],
+          "p": 0.05
+        },
+        {
+          "id": "x2",
+          "name": "Bell X-2",
+          "aliases": [
+            "x2",
+            "starbuster"
+          ],
+          "p": 0.03
+        },
+        {
+          "id": "d5582",
+          "name": "Douglas D-558-2 Skyrocket",
+          "aliases": [
+            "d5582",
+            "skyrocket",
+            "d558ii"
+          ],
+          "p": 0.02
+        },
+        {
+          "id": "natter",
+          "name": "Bachem Ba 349 Natter",
+          "aliases": [
+            "ba349",
+            "natter"
+          ],
+          "p": 0.02
+        },
+        {
+          "id": "ohka",
+          "name": "Yokosuka MXY-7 Ohka",
+          "aliases": [
+            "ohka",
+            "mxy7",
+            "baka"
+          ],
+          "p": 0.02
+        },
+        {
+          "id": "shusui",
+          "name": "Mitsubishi J8M Shusui",
+          "aliases": [
+            "j8m",
+            "shusui",
+            "ki200"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "he176",
+          "name": "Heinkel He 176",
+          "aliases": [
+            "he176"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "bi1",
+          "name": "Bereznyak-Isayev BI-1",
+          "aliases": [
+            "bi1"
+          ],
+          "p": 0.005
+        },
+        {
+          "id": "rak1",
+          "name": "Opel RAK.1",
+          "aliases": [
+            "rak1",
+            "opel rak1",
+            "opel rak",
+            "opel sander rak1"
+          ],
+          "p": 0.005
+        },
+        {
+          "id": "sr53",
+          "name": "Saunders-Roe SR.53",
+          "aliases": [
+            "sr53"
+          ],
+          "p": 0.003
+        },
+        {
+          "id": "x24",
+          "name": "Martin X-24",
+          "aliases": [
+            "x24",
+            "x24a",
+            "x24b"
+          ],
+          "p": 0.003
+        },
+        {
+          "id": "ente",
+          "name": "Lippisch Ente",
+          "aliases": [
+            "ente",
+            "lippisch ente"
+          ],
+          "p": 0.002
+        },
+        {
+          "id": "xf91",
+          "name": "Republic XF-91 Thunderceptor",
+          "aliases": [
+            "xf91",
+            "thunderceptor"
+          ],
+          "p": 0.002
+        },
+        {
+          "id": "nf104",
+          "name": "Lockheed NF-104A",
+          "aliases": [
+            "nf104",
+            "nf104a"
+          ],
+          "p": 0.002
+        },
+        {
+          "id": "m2f2",
+          "name": "Northrop M2-F2 / M2-F3",
+          "aliases": [
+            "m2f2",
+            "m2f3"
+          ],
+          "p": 0.002
+        },
+        {
+          "id": "hl10",
+          "name": "Northrop HL-10",
+          "aliases": [
+            "hl10"
+          ],
+          "p": 0.002
+        },
+        {
+          "id": "mx324",
+          "name": "Northrop MX-324",
+          "aliases": [
+            "mx324",
+            "rocket wing"
+          ],
+          "p": 0.001
+        },
+        {
+          "id": "trident",
+          "name": "Sud-Ouest SO.9000 Trident",
+          "aliases": [
+            "so9000",
+            "so9050",
+            "sud ouest trident",
+            "trident ii"
+          ],
+          "p": 0.001
+        },
+        {
+          "id": "ezrocket",
+          "name": "XCOR EZ-Rocket",
+          "aliases": [
+            "ez rocket",
+            "xcor ez rocket"
+          ],
+          "p": 0.001
+        },
+        {
+          "id": "xracer",
+          "name": "Rocket Racer (Mark-I X-Racer)",
+          "aliases": [
+            "rocket racer",
+            "x racer",
+            "mark i x racer"
+          ],
+          "p": 0.001
+        },
+        {
+          "id": "rp318",
+          "name": "Korolev RP-318",
+          "aliases": [
+            "rp318"
+          ],
+          "p": 0.001
+        }
+      ],
+      "review": "Pure rocket and rocket+jet types that flew with a pilot aboard. Space Shuttle orbiter included as a winged crewed rocket vehicle. Excluded: Me 263/Ju 248 (glide only), Mirage III with SEPR booster (sub-variant), Saro SR.177 and Dyna-Soar (not built)."
+    },
+    {
+      "id": "pack-supersonic-speed-record",
+      "text": "Name a jet that set an official absolute airspeed record",
+      "kind": "aircraft",
+      "difficulty": 3,
+      "answers": [
+        {
+          "id": "sr71",
+          "name": "Lockheed SR-71 Blackbird",
+          "aliases": [
+            "sr71",
+            "blackbird"
+          ],
+          "p": 0.4
+        },
+        {
+          "id": "f104",
+          "name": "Lockheed F-104 Starfighter",
+          "aliases": [
+            "f104",
+            "starfighter",
+            "f104a",
+            "yf104"
+          ],
+          "p": 0.08
+        },
+        {
+          "id": "f4",
+          "name": "McDonnell F-4 Phantom II",
+          "aliases": [
+            "f4",
+            "phantom",
+            "phantom ii",
+            "f4h",
+            "f4h1"
+          ],
+          "p": 0.06
+        },
+        {
+          "id": "f86",
+          "name": "North American F-86 Sabre",
+          "aliases": [
+            "f86",
+            "sabre",
+            "f86a",
+            "f86d",
+            "sabre dog"
+          ],
+          "p": 0.05
+        },
+        {
+          "id": "meteor",
+          "name": "Gloster Meteor",
+          "aliases": [
+            "meteor",
+            "meteor f4",
+            "gloster meteor"
+          ],
+          "p": 0.05
+        },
+        {
+          "id": "yf12",
+          "name": "Lockheed YF-12A",
+          "aliases": [
+            "yf12",
+            "yf12a"
+          ],
+          "p": 0.05
+        },
+        {
+          "id": "hunter",
+          "name": "Hawker Hunter",
+          "aliases": [
+            "hunter"
+          ],
+          "p": 0.04
+        },
+        {
+          "id": "f100",
+          "name": "North American F-100 Super Sabre",
+          "aliases": [
+            "f100",
+            "yf100",
+            "yf100a",
+            "f100c",
+            "super sabre"
+          ],
+          "p": 0.03
+        },
+        {
+          "id": "f106",
+          "name": "Convair F-106 Delta Dart",
+          "aliases": [
+            "f106",
+            "f106a",
+            "delta dart"
+          ],
+          "p": 0.03
+        },
+        {
+          "id": "fd2",
+          "name": "Fairey Delta 2",
+          "aliases": [
+            "fd2",
+            "fairey delta 2",
+            "fairey delta"
+          ],
+          "p": 0.03
+        },
+        {
+          "id": "p80r",
+          "name": "Lockheed P-80R Shooting Star",
+          "aliases": [
+            "p80",
+            "p80r",
+            "xp80r",
+            "shooting star"
+          ],
+          "p": 0.02
+        },
+        {
+          "id": "swift",
+          "name": "Supermarine Swift",
+          "aliases": [
+            "swift"
+          ],
+          "p": 0.02
+        },
+        {
+          "id": "f101",
+          "name": "McDonnell F-101 Voodoo",
+          "aliases": [
+            "f101",
+            "f101a",
+            "voodoo"
+          ],
+          "p": 0.02
+        },
+        {
+          "id": "f4d",
+          "name": "Douglas F4D Skyray",
+          "aliases": [
+            "f4d",
+            "skyray",
+            "f6a"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "d5581",
+          "name": "Douglas D-558-1 Skystreak",
+          "aliases": [
+            "d5581",
+            "skystreak",
+            "d558i"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "ye66",
+          "name": "Mikoyan Ye-66 (MiG-21 prototype)",
+          "aliases": [
+            "ye66",
+            "e66",
+            "mig21"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "ye166",
+          "name": "Mikoyan Ye-166 (Ye-152)",
+          "aliases": [
+            "ye166",
+            "e166",
+            "ye152",
+            "e152"
+          ],
+          "p": 0.01
+        }
+      ],
+      "review": "FAI absolute speed records 1945-1976: Meteor (1945, 1946), P-80R (1947), D-558-1 (1947), F-86A/D (1948-53), Hunter, Swift, F4D, YF-100A/F-100C (1953-55), Fairey Delta 2 (1956), F-101A (1957), F-104A (1958), Ye-66 (1959), F-106A (1959), F-4 (1961), Ye-166 (1962), YF-12A (1965), SR-71 (1976). Air-launched X-planes never held the FAI record."
+    },
+    {
+      "id": "pack-supersonic-lifting-body",
+      "text": "Name a lifting-body research vehicle that has flown",
+      "kind": "aircraft",
+      "difficulty": 3,
+      "answers": [
+        {
+          "id": "m2f1",
+          "name": "NASA M2-F1",
+          "aliases": [
+            "m2f1",
+            "flying bathtub"
+          ],
+          "p": 0.15
+        },
+        {
+          "id": "hl10",
+          "name": "Northrop HL-10",
+          "aliases": [
+            "hl10"
+          ],
+          "p": 0.15
+        },
+        {
+          "id": "m2f2",
+          "name": "Northrop M2-F2",
+          "aliases": [
+            "m2f2"
+          ],
+          "p": 0.12
+        },
+        {
+          "id": "x24a",
+          "name": "Martin X-24A",
+          "aliases": [
+            "x24a",
+            "x24",
+            "sv5p"
+          ],
+          "p": 0.12
+        },
+        {
+          "id": "x24b",
+          "name": "Martin X-24B",
+          "aliases": [
+            "x24b"
+          ],
+          "p": 0.1
+        },
+        {
+          "id": "dreamchaser",
+          "name": "Sierra Space Dream Chaser",
+          "aliases": [
+            "dream chaser",
+            "tenacity"
+          ],
+          "p": 0.08
+        },
+        {
+          "id": "m2f3",
+          "name": "Northrop M2-F3",
+          "aliases": [
+            "m2f3"
+          ],
+          "p": 0.06
+        },
+        {
+          "id": "x38",
+          "name": "NASA X-38",
+          "aliases": [
+            "x38"
+          ],
+          "p": 0.05
+        },
+        {
+          "id": "x23",
+          "name": "Martin X-23A PRIME",
+          "aliases": [
+            "x23",
+            "x23a",
+            "prime",
+            "sv5d"
+          ],
+          "p": 0.03
+        },
+        {
+          "id": "hyper3",
+          "name": "NASA Hyper III",
+          "aliases": [
+            "hyper iii",
+            "hyper 3"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "ixv",
+          "name": "ESA IXV",
+          "aliases": [
+            "ixv",
+            "intermediate experimental vehicle"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "mig105",
+          "name": "Mikoyan MiG-105 Spiral",
+          "aliases": [
+            "mig105",
+            "spiral",
+            "epos"
+          ],
+          "p": 0.01
+        }
+      ],
+      "review": "Crewed and uncrewed lifting bodies that flew: M2-F1/F2/F3, HL-10, X-24A/B, X-23A PRIME, Hyper III, X-38, Dream Chaser (2013/2017 glide tests), ESA IXV (2015), MiG-105 Spiral analogue. Excluded: HL-20 (mock-up), BOR-4 and HYFLEX (unsure of classification), Space Rider (not yet flown as far as known)."
+    },
+    {
+      "id": "pack-supersonic-x15-pilot",
+      "text": "Name a pilot who flew the North American X-15",
+      "kind": "person",
+      "difficulty": 3,
+      "answers": [
+        {
+          "id": "armstrong",
+          "name": "Neil Armstrong",
+          "aliases": [
+            "neil armstrong",
+            "armstrong"
+          ],
+          "p": 0.3
+        },
+        {
+          "id": "crossfield",
+          "name": "Scott Crossfield",
+          "aliases": [
+            "scott crossfield",
+            "crossfield",
+            "albert scott crossfield"
+          ],
+          "p": 0.15
+        },
+        {
+          "id": "walker",
+          "name": "Joe Walker",
+          "aliases": [
+            "joe walker",
+            "joseph walker",
+            "walker"
+          ],
+          "p": 0.1
+        },
+        {
+          "id": "white",
+          "name": "Robert White",
+          "aliases": [
+            "robert white",
+            "bob white",
+            "white"
+          ],
+          "p": 0.08
+        },
+        {
+          "id": "engle",
+          "name": "Joe Engle",
+          "aliases": [
+            "joe engle",
+            "joe h engle",
+            "engle"
+          ],
+          "p": 0.08
+        },
+        {
+          "id": "knight",
+          "name": "William 'Pete' Knight",
+          "aliases": [
+            "pete knight",
+            "william knight",
+            "william j knight",
+            "knight"
+          ],
+          "p": 0.06
+        },
+        {
+          "id": "adams",
+          "name": "Michael Adams",
+          "aliases": [
+            "michael adams",
+            "mike adams",
+            "adams"
+          ],
+          "p": 0.04
+        },
+        {
+          "id": "thompson",
+          "name": "Milt Thompson",
+          "aliases": [
+            "milt thompson",
+            "milton thompson",
+            "thompson"
+          ],
+          "p": 0.04
+        },
+        {
+          "id": "dana",
+          "name": "Bill Dana",
+          "aliases": [
+            "bill dana",
+            "william dana",
+            "dana"
+          ],
+          "p": 0.03
+        },
+        {
+          "id": "rushworth",
+          "name": "Robert Rushworth",
+          "aliases": [
+            "robert rushworth",
+            "bob rushworth",
+            "rushworth"
+          ],
+          "p": 0.03
+        },
+        {
+          "id": "mckay",
+          "name": "John McKay",
+          "aliases": [
+            "john mckay",
+            "jack mckay",
+            "mckay"
+          ],
+          "p": 0.03
+        },
+        {
+          "id": "petersen",
+          "name": "Forrest Petersen",
+          "aliases": [
+            "forrest petersen",
+            "forrest peterson",
+            "petersen",
+            "peterson"
+          ],
+          "p": 0.02
+        }
+      ],
+      "review": "All 12 X-15 pilots (1959-1968). Surname-only aliases included; none conflict within this prompt."
+    }
+  ]
+}

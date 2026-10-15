@@ -1,0 +1,1227 @@
+{
+  "domain": "pack-airlines-iata",
+  "prompts": [
+    {
+      "id": "pack-airlines-iata-london-airports",
+      "text": "Name a London airport or its IATA code",
+      "kind": "airport",
+      "difficulty": 1,
+      "answers": [
+        {
+          "id": "lhr",
+          "name": "London Heathrow (LHR)",
+          "aliases": [
+            "heathrow",
+            "lhr",
+            "london heathrow"
+          ],
+          "p": 0.45
+        },
+        {
+          "id": "lgw",
+          "name": "London Gatwick (LGW)",
+          "aliases": [
+            "gatwick",
+            "lgw",
+            "london gatwick"
+          ],
+          "p": 0.25
+        },
+        {
+          "id": "stn",
+          "name": "London Stansted (STN)",
+          "aliases": [
+            "stansted",
+            "stn",
+            "london stansted"
+          ],
+          "p": 0.1
+        },
+        {
+          "id": "ltn",
+          "name": "London Luton (LTN)",
+          "aliases": [
+            "luton",
+            "ltn",
+            "london luton"
+          ],
+          "p": 0.08
+        },
+        {
+          "id": "lcy",
+          "name": "London City (LCY)",
+          "aliases": [
+            "london city",
+            "city airport",
+            "lcy",
+            "london city airport"
+          ],
+          "p": 0.08
+        },
+        {
+          "id": "sen",
+          "name": "London Southend (SEN)",
+          "aliases": [
+            "southend",
+            "sen",
+            "london southend"
+          ],
+          "p": 0.03
+        },
+        {
+          "id": "bqh",
+          "name": "London Biggin Hill (BQH)",
+          "aliases": [
+            "biggin hill",
+            "bqh"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "oxf",
+          "name": "London Oxford (OXF)",
+          "aliases": [
+            "oxford",
+            "oxf",
+            "london oxford",
+            "kidlington"
+          ],
+          "p": 0.002
+        },
+        {
+          "id": "lyx",
+          "name": "London Ashford / Lydd (LYX)",
+          "aliases": [
+            "lydd",
+            "lyx",
+            "london ashford",
+            "ashford"
+          ],
+          "p": 0.001
+        }
+      ],
+      "review": "Accepts the airport name or its code. Includes London-branded airports outside Greater London (Oxford OXF, Ashford/Lydd LYX) and Biggin Hill (BQH, business aviation). LON is a metropolitan city code, not an airport, so it is not accepted."
+    },
+    {
+      "id": "pack-airlines-iata-nyc-airports",
+      "text": "Name a New York City-area airport or its IATA code",
+      "kind": "airport",
+      "difficulty": 1,
+      "answers": [
+        {
+          "id": "jfk",
+          "name": "New York JFK (JFK)",
+          "aliases": [
+            "jfk",
+            "kennedy",
+            "john f kennedy",
+            "idlewild",
+            "new york jfk"
+          ],
+          "p": 0.45
+        },
+        {
+          "id": "lga",
+          "name": "LaGuardia (LGA)",
+          "aliases": [
+            "laguardia",
+            "lga"
+          ],
+          "p": 0.25
+        },
+        {
+          "id": "ewr",
+          "name": "Newark Liberty (EWR)",
+          "aliases": [
+            "newark",
+            "ewr",
+            "newark liberty"
+          ],
+          "p": 0.2
+        },
+        {
+          "id": "hpn",
+          "name": "Westchester County (HPN)",
+          "aliases": [
+            "westchester",
+            "hpn",
+            "white plains"
+          ],
+          "p": 0.02
+        },
+        {
+          "id": "isp",
+          "name": "Long Island MacArthur (ISP)",
+          "aliases": [
+            "islip",
+            "isp",
+            "long island macarthur",
+            "macarthur"
+          ],
+          "p": 0.02
+        },
+        {
+          "id": "swf",
+          "name": "New York Stewart (SWF)",
+          "aliases": [
+            "stewart",
+            "swf",
+            "newburgh",
+            "new york stewart"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "teb",
+          "name": "Teterboro (TEB)",
+          "aliases": [
+            "teterboro",
+            "teb"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "frg",
+          "name": "Republic Airport (FRG)",
+          "aliases": [
+            "republic",
+            "frg",
+            "farmingdale",
+            "republic airport"
+          ],
+          "p": 0.002
+        }
+      ],
+      "review": "Includes NJ/upstate airports marketed for NYC (EWR, SWF) plus Westchester, Islip, Teterboro and Republic. Excluded: Trenton (TTN), Atlantic City (ACY), Allentown (ABE) as not NYC-area."
+    },
+    {
+      "id": "pack-airlines-iata-a380-operators",
+      "text": "Name an airline that has flown the A380, or its code",
+      "kind": "airline",
+      "difficulty": 2,
+      "answers": [
+        {
+          "id": "ek",
+          "name": "Emirates (EK)",
+          "aliases": [
+            "emirates",
+            "ek"
+          ],
+          "p": 0.4
+        },
+        {
+          "id": "sq",
+          "name": "Singapore Airlines (SQ)",
+          "aliases": [
+            "singapore airlines",
+            "singapore",
+            "sq",
+            "sia"
+          ],
+          "p": 0.12
+        },
+        {
+          "id": "qf",
+          "name": "Qantas (QF)",
+          "aliases": [
+            "qantas",
+            "qf"
+          ],
+          "p": 0.1
+        },
+        {
+          "id": "ba",
+          "name": "British Airways (BA)",
+          "aliases": [
+            "british airways",
+            "ba"
+          ],
+          "p": 0.08
+        },
+        {
+          "id": "lh",
+          "name": "Lufthansa (LH)",
+          "aliases": [
+            "lufthansa",
+            "lh"
+          ],
+          "p": 0.06
+        },
+        {
+          "id": "af",
+          "name": "Air France (AF)",
+          "aliases": [
+            "air france",
+            "af"
+          ],
+          "p": 0.05
+        },
+        {
+          "id": "qr",
+          "name": "Qatar Airways (QR)",
+          "aliases": [
+            "qatar airways",
+            "qatar",
+            "qr"
+          ],
+          "p": 0.04
+        },
+        {
+          "id": "ey",
+          "name": "Etihad Airways (EY)",
+          "aliases": [
+            "etihad",
+            "etihad airways",
+            "ey"
+          ],
+          "p": 0.03
+        },
+        {
+          "id": "ke",
+          "name": "Korean Air (KE)",
+          "aliases": [
+            "korean air",
+            "korean",
+            "ke"
+          ],
+          "p": 0.02
+        },
+        {
+          "id": "oz",
+          "name": "Asiana Airlines (OZ)",
+          "aliases": [
+            "asiana",
+            "asiana airlines",
+            "oz"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "nh",
+          "name": "ANA All Nippon Airways (NH)",
+          "aliases": [
+            "ana",
+            "all nippon airways",
+            "all nippon",
+            "nh"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "cz",
+          "name": "China Southern (CZ)",
+          "aliases": [
+            "china southern",
+            "china southern airlines",
+            "cz"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "mh",
+          "name": "Malaysia Airlines (MH)",
+          "aliases": [
+            "malaysia airlines",
+            "malaysia",
+            "mh"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "tg",
+          "name": "Thai Airways (TG)",
+          "aliases": [
+            "thai airways",
+            "thai",
+            "tg"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "hifly",
+          "name": "Hi Fly",
+          "aliases": [
+            "hi fly",
+            "hi fly malta",
+            "5k"
+          ],
+          "p": 0.003
+        },
+        {
+          "id": "global",
+          "name": "Global Airlines",
+          "aliases": [
+            "global airlines",
+            "global"
+          ],
+          "p": 0.002
+        }
+      ],
+      "review": "Current and former A380 passenger operators. Hi Fly (wet-lease operator, 2018-2020) and Global Airlines (UK start-up, A380 flights from 2025 under Hi Fly Malta's AOC) included at low p; please verify Global Airlines. Hi Fly code 5K worth checking."
+    },
+    {
+      "id": "pack-airlines-iata-gulf-airlines",
+      "text": "Name a current Gulf (GCC) airline or its IATA code",
+      "kind": "airline",
+      "difficulty": 2,
+      "answers": [
+        {
+          "id": "ek",
+          "name": "Emirates (EK)",
+          "aliases": [
+            "emirates",
+            "ek"
+          ],
+          "p": 0.35
+        },
+        {
+          "id": "qr",
+          "name": "Qatar Airways (QR)",
+          "aliases": [
+            "qatar airways",
+            "qatar",
+            "qr"
+          ],
+          "p": 0.2
+        },
+        {
+          "id": "ey",
+          "name": "Etihad Airways (EY)",
+          "aliases": [
+            "etihad",
+            "etihad airways",
+            "ey"
+          ],
+          "p": 0.12
+        },
+        {
+          "id": "sv",
+          "name": "Saudia (SV)",
+          "aliases": [
+            "saudia",
+            "saudi arabian airlines",
+            "saudi airlines",
+            "saudi",
+            "sv"
+          ],
+          "p": 0.07
+        },
+        {
+          "id": "fz",
+          "name": "flydubai (FZ)",
+          "aliases": [
+            "flydubai",
+            "fz"
+          ],
+          "p": 0.06
+        },
+        {
+          "id": "g9",
+          "name": "Air Arabia (G9)",
+          "aliases": [
+            "air arabia",
+            "g9"
+          ],
+          "p": 0.05
+        },
+        {
+          "id": "gf",
+          "name": "Gulf Air (GF)",
+          "aliases": [
+            "gulf air",
+            "gf"
+          ],
+          "p": 0.04
+        },
+        {
+          "id": "wy",
+          "name": "Oman Air (WY)",
+          "aliases": [
+            "oman air",
+            "wy"
+          ],
+          "p": 0.03
+        },
+        {
+          "id": "ku",
+          "name": "Kuwait Airways (KU)",
+          "aliases": [
+            "kuwait airways",
+            "kuwait",
+            "ku"
+          ],
+          "p": 0.02
+        },
+        {
+          "id": "xy",
+          "name": "flynas (XY)",
+          "aliases": [
+            "flynas",
+            "nas air",
+            "xy"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "rx",
+          "name": "Riyadh Air (RX)",
+          "aliases": [
+            "riyadh air",
+            "rx"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "f3",
+          "name": "flyadeal (F3)",
+          "aliases": [
+            "flyadeal",
+            "f3"
+          ],
+          "p": 0.005
+        },
+        {
+          "id": "j9",
+          "name": "Jazeera Airways (J9)",
+          "aliases": [
+            "jazeera airways",
+            "jazeera",
+            "j9"
+          ],
+          "p": 0.005
+        },
+        {
+          "id": "ov",
+          "name": "SalamAir (OV)",
+          "aliases": [
+            "salamair",
+            "ov"
+          ],
+          "p": 0.003
+        },
+        {
+          "id": "3l",
+          "name": "Air Arabia Abu Dhabi (3L)",
+          "aliases": [
+            "air arabia abu dhabi",
+            "3l"
+          ],
+          "p": 0.002
+        }
+      ],
+      "review": "Passenger airlines based in the six GCC states and operating in 2026. Riyadh Air included (launched commercial flights late 2025; verify). Excluded: Wizz Air Abu Dhabi (ceased Sept 2025), Saudi Gulf, Bahrain Air (defunct), cargo-only and private operators. Nesma Airlines (Saudi) left out as unsure."
+    },
+    {
+      "id": "pack-airlines-iata-hawaii-airports",
+      "text": "Name a Hawaii airport or its IATA code",
+      "kind": "airport",
+      "difficulty": 2,
+      "answers": [
+        {
+          "id": "hnl",
+          "name": "Honolulu Daniel K. Inouye (HNL)",
+          "aliases": [
+            "honolulu",
+            "hnl",
+            "daniel k inouye",
+            "inouye",
+            "honolulu international"
+          ],
+          "p": 0.5
+        },
+        {
+          "id": "ogg",
+          "name": "Kahului, Maui (OGG)",
+          "aliases": [
+            "kahului",
+            "ogg",
+            "maui"
+          ],
+          "p": 0.15
+        },
+        {
+          "id": "koa",
+          "name": "Kona (KOA)",
+          "aliases": [
+            "kona",
+            "koa",
+            "keahole",
+            "ellison onizuka"
+          ],
+          "p": 0.1
+        },
+        {
+          "id": "lih",
+          "name": "Lihue, Kauai (LIH)",
+          "aliases": [
+            "lihue",
+            "lih",
+            "kauai"
+          ],
+          "p": 0.1
+        },
+        {
+          "id": "ito",
+          "name": "Hilo (ITO)",
+          "aliases": [
+            "hilo",
+            "ito"
+          ],
+          "p": 0.08
+        },
+        {
+          "id": "mkk",
+          "name": "Molokai (MKK)",
+          "aliases": [
+            "molokai",
+            "mkk",
+            "hoolehua"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "lny",
+          "name": "Lanai (LNY)",
+          "aliases": [
+            "lanai",
+            "lny"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "jhm",
+          "name": "Kapalua (JHM)",
+          "aliases": [
+            "kapalua",
+            "jhm",
+            "west maui"
+          ],
+          "p": 0.005
+        },
+        {
+          "id": "hnm",
+          "name": "Hana (HNM)",
+          "aliases": [
+            "hana",
+            "hnm"
+          ],
+          "p": 0.003
+        },
+        {
+          "id": "mue",
+          "name": "Waimea-Kohala (MUE)",
+          "aliases": [
+            "waimea kohala",
+            "waimea",
+            "kamuela",
+            "mue"
+          ],
+          "p": 0.002
+        },
+        {
+          "id": "lup",
+          "name": "Kalaupapa (LUP)",
+          "aliases": [
+            "kalaupapa",
+            "lup"
+          ],
+          "p": 0.002
+        }
+      ],
+      "review": "Public airports with IATA codes and (current or recent) commercial service. Military fields and Dillingham (HDH) / Princeville (HPV) left out as unsure."
+    },
+    {
+      "id": "pack-airlines-iata-united-hubs",
+      "text": "Name a United Airlines hub or its IATA code",
+      "kind": "airport",
+      "difficulty": 2,
+      "answers": [
+        {
+          "id": "ord",
+          "name": "Chicago O'Hare (ORD)",
+          "aliases": [
+            "ohare",
+            "chicago",
+            "chicago ohare",
+            "ord"
+          ],
+          "p": 0.25
+        },
+        {
+          "id": "den",
+          "name": "Denver (DEN)",
+          "aliases": [
+            "denver",
+            "den"
+          ],
+          "p": 0.15
+        },
+        {
+          "id": "ewr",
+          "name": "Newark (EWR)",
+          "aliases": [
+            "newark",
+            "ewr",
+            "newark liberty"
+          ],
+          "p": 0.15
+        },
+        {
+          "id": "sfo",
+          "name": "San Francisco (SFO)",
+          "aliases": [
+            "san francisco",
+            "sfo"
+          ],
+          "p": 0.15
+        },
+        {
+          "id": "iah",
+          "name": "Houston George Bush Intercontinental (IAH)",
+          "aliases": [
+            "houston",
+            "iah",
+            "bush intercontinental",
+            "george bush intercontinental"
+          ],
+          "p": 0.12
+        },
+        {
+          "id": "iad",
+          "name": "Washington Dulles (IAD)",
+          "aliases": [
+            "dulles",
+            "iad",
+            "washington dulles",
+            "washington"
+          ],
+          "p": 0.08
+        },
+        {
+          "id": "lax",
+          "name": "Los Angeles (LAX)",
+          "aliases": [
+            "los angeles",
+            "lax"
+          ],
+          "p": 0.08
+        },
+        {
+          "id": "gum",
+          "name": "Guam (GUM)",
+          "aliases": [
+            "guam",
+            "gum",
+            "antonio b won pat"
+          ],
+          "p": 0.02
+        }
+      ],
+      "review": "United's eight hubs: Chicago O'Hare, Denver, Houston IAH, Newark, San Francisco, Washington Dulles, Los Angeles, Guam."
+    },
+    {
+      "id": "pack-airlines-iata-australia-capitals",
+      "text": "Name an Australian capital city airport or its code",
+      "kind": "airport",
+      "difficulty": 2,
+      "answers": [
+        {
+          "id": "syd",
+          "name": "Sydney Kingsford Smith (SYD)",
+          "aliases": [
+            "sydney",
+            "syd",
+            "kingsford smith",
+            "mascot"
+          ],
+          "p": 0.35
+        },
+        {
+          "id": "mel",
+          "name": "Melbourne Tullamarine (MEL)",
+          "aliases": [
+            "melbourne",
+            "mel",
+            "tullamarine"
+          ],
+          "p": 0.2
+        },
+        {
+          "id": "bne",
+          "name": "Brisbane (BNE)",
+          "aliases": [
+            "brisbane",
+            "bne"
+          ],
+          "p": 0.12
+        },
+        {
+          "id": "per",
+          "name": "Perth (PER)",
+          "aliases": [
+            "perth",
+            "per"
+          ],
+          "p": 0.08
+        },
+        {
+          "id": "adl",
+          "name": "Adelaide (ADL)",
+          "aliases": [
+            "adelaide",
+            "adl"
+          ],
+          "p": 0.06
+        },
+        {
+          "id": "cbr",
+          "name": "Canberra (CBR)",
+          "aliases": [
+            "canberra",
+            "cbr"
+          ],
+          "p": 0.05
+        },
+        {
+          "id": "hba",
+          "name": "Hobart (HBA)",
+          "aliases": [
+            "hobart",
+            "hba"
+          ],
+          "p": 0.03
+        },
+        {
+          "id": "drw",
+          "name": "Darwin (DRW)",
+          "aliases": [
+            "darwin",
+            "drw"
+          ],
+          "p": 0.03
+        },
+        {
+          "id": "avv",
+          "name": "Melbourne Avalon (AVV)",
+          "aliases": [
+            "avalon",
+            "avv"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "wsi",
+          "name": "Western Sydney International (WSI)",
+          "aliases": [
+            "western sydney",
+            "wsi",
+            "badgerys creek",
+            "nancy bird walton"
+          ],
+          "p": 0.005
+        },
+        {
+          "id": "meb",
+          "name": "Essendon Fields (MEB)",
+          "aliases": [
+            "essendon",
+            "essendon fields",
+            "meb"
+          ],
+          "p": 0.003
+        }
+      ],
+      "review": "State and territory capitals' airline airports, incl. Melbourne Avalon and Essendon. Western Sydney International (WSI) included as it was due to open in late 2026; verify. GA airfields (Bankstown, Moorabbin, Archerfield, Jandakot, Parafield) excluded."
+    },
+    {
+      "id": "pack-airlines-iata-alliance-founders",
+      "text": "Name a founding member of Star, oneworld or SkyTeam",
+      "kind": "airline",
+      "difficulty": 3,
+      "answers": [
+        {
+          "id": "ua",
+          "name": "United Airlines (UA)",
+          "aliases": [
+            "united",
+            "united airlines",
+            "ua"
+          ],
+          "p": 0.2
+        },
+        {
+          "id": "lh",
+          "name": "Lufthansa (LH)",
+          "aliases": [
+            "lufthansa",
+            "lh"
+          ],
+          "p": 0.15
+        },
+        {
+          "id": "aa",
+          "name": "American Airlines (AA)",
+          "aliases": [
+            "american",
+            "american airlines",
+            "aa"
+          ],
+          "p": 0.15
+        },
+        {
+          "id": "ba",
+          "name": "British Airways (BA)",
+          "aliases": [
+            "british airways",
+            "ba"
+          ],
+          "p": 0.12
+        },
+        {
+          "id": "dl",
+          "name": "Delta Air Lines (DL)",
+          "aliases": [
+            "delta",
+            "delta air lines",
+            "dl"
+          ],
+          "p": 0.08
+        },
+        {
+          "id": "ac",
+          "name": "Air Canada (AC)",
+          "aliases": [
+            "air canada",
+            "ac"
+          ],
+          "p": 0.07
+        },
+        {
+          "id": "af",
+          "name": "Air France (AF)",
+          "aliases": [
+            "air france",
+            "af"
+          ],
+          "p": 0.07
+        },
+        {
+          "id": "qf",
+          "name": "Qantas (QF)",
+          "aliases": [
+            "qantas",
+            "qf"
+          ],
+          "p": 0.05
+        },
+        {
+          "id": "cx",
+          "name": "Cathay Pacific (CX)",
+          "aliases": [
+            "cathay pacific",
+            "cathay",
+            "cx"
+          ],
+          "p": 0.04
+        },
+        {
+          "id": "sk",
+          "name": "SAS Scandinavian Airlines (SK)",
+          "aliases": [
+            "sas",
+            "scandinavian airlines",
+            "sk"
+          ],
+          "p": 0.03
+        },
+        {
+          "id": "tg",
+          "name": "Thai Airways (TG)",
+          "aliases": [
+            "thai",
+            "thai airways",
+            "tg"
+          ],
+          "p": 0.03
+        },
+        {
+          "id": "ke",
+          "name": "Korean Air (KE)",
+          "aliases": [
+            "korean air",
+            "korean",
+            "ke"
+          ],
+          "p": 0.02
+        },
+        {
+          "id": "cp",
+          "name": "Canadian Airlines (CP)",
+          "aliases": [
+            "canadian airlines",
+            "canadian airlines international",
+            "canadian",
+            "cp"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "am",
+          "name": "Aeromexico (AM)",
+          "aliases": [
+            "aeromexico",
+            "am"
+          ],
+          "p": 0.01
+        }
+      ],
+      "review": "Star Alliance 1997: United, Lufthansa, Air Canada, SAS, Thai. oneworld (announced 1998, launched 1999): American, British Airways, Cathay Pacific, Qantas, Canadian Airlines. SkyTeam 2000: Delta, Air France, Aeromexico, Korean Air. Iberia/Finnair joined oneworld later in 1999 and are not counted."
+    },
+    {
+      "id": "pack-airlines-iata-canada-capitals",
+      "text": "Name a Canadian capital city airport or its IATA code",
+      "kind": "airport",
+      "difficulty": 3,
+      "answers": [
+        {
+          "id": "yyz",
+          "name": "Toronto Pearson (YYZ)",
+          "aliases": [
+            "toronto",
+            "toronto pearson",
+            "pearson",
+            "yyz"
+          ],
+          "p": 0.25
+        },
+        {
+          "id": "yow",
+          "name": "Ottawa Macdonald-Cartier (YOW)",
+          "aliases": [
+            "ottawa",
+            "yow",
+            "macdonald cartier"
+          ],
+          "p": 0.15
+        },
+        {
+          "id": "yeg",
+          "name": "Edmonton (YEG)",
+          "aliases": [
+            "edmonton",
+            "yeg"
+          ],
+          "p": 0.08
+        },
+        {
+          "id": "yyj",
+          "name": "Victoria (YYJ)",
+          "aliases": [
+            "victoria",
+            "yyj"
+          ],
+          "p": 0.07
+        },
+        {
+          "id": "yqb",
+          "name": "Quebec City Jean Lesage (YQB)",
+          "aliases": [
+            "quebec",
+            "quebec city",
+            "yqb",
+            "jean lesage"
+          ],
+          "p": 0.07
+        },
+        {
+          "id": "yhz",
+          "name": "Halifax Stanfield (YHZ)",
+          "aliases": [
+            "halifax",
+            "yhz",
+            "stanfield"
+          ],
+          "p": 0.06
+        },
+        {
+          "id": "ywg",
+          "name": "Winnipeg Richardson (YWG)",
+          "aliases": [
+            "winnipeg",
+            "ywg",
+            "richardson"
+          ],
+          "p": 0.05
+        },
+        {
+          "id": "yqr",
+          "name": "Regina (YQR)",
+          "aliases": [
+            "regina",
+            "yqr"
+          ],
+          "p": 0.03
+        },
+        {
+          "id": "yyt",
+          "name": "St. John's (YYT)",
+          "aliases": [
+            "st johns",
+            "saint johns",
+            "yyt"
+          ],
+          "p": 0.03
+        },
+        {
+          "id": "ytz",
+          "name": "Toronto Billy Bishop (YTZ)",
+          "aliases": [
+            "billy bishop",
+            "ytz",
+            "toronto island",
+            "toronto city"
+          ],
+          "p": 0.03
+        },
+        {
+          "id": "yfc",
+          "name": "Fredericton (YFC)",
+          "aliases": [
+            "fredericton",
+            "yfc"
+          ],
+          "p": 0.02
+        },
+        {
+          "id": "yyg",
+          "name": "Charlottetown (YYG)",
+          "aliases": [
+            "charlottetown",
+            "yyg"
+          ],
+          "p": 0.02
+        },
+        {
+          "id": "yxy",
+          "name": "Whitehorse (YXY)",
+          "aliases": [
+            "whitehorse",
+            "yxy",
+            "erik nielsen"
+          ],
+          "p": 0.02
+        },
+        {
+          "id": "yzf",
+          "name": "Yellowknife (YZF)",
+          "aliases": [
+            "yellowknife",
+            "yzf"
+          ],
+          "p": 0.02
+        },
+        {
+          "id": "yfb",
+          "name": "Iqaluit (YFB)",
+          "aliases": [
+            "iqaluit",
+            "yfb"
+          ],
+          "p": 0.02
+        }
+      ],
+      "review": "Capital = national, provincial or territorial capital (Ottawa plus 13). Toronto has two (YYZ, YTZ); bare 'Toronto' maps to YYZ. Metro code YTO not accepted."
+    },
+    {
+      "id": "pack-airlines-iata-president-airports",
+      "text": "Name a US airport named after a president, or its code",
+      "kind": "airport",
+      "difficulty": 3,
+      "answers": [
+        {
+          "id": "jfk",
+          "name": "New York JFK (JFK)",
+          "aliases": [
+            "jfk",
+            "kennedy",
+            "john f kennedy",
+            "john f kennedy international"
+          ],
+          "p": 0.45
+        },
+        {
+          "id": "dca",
+          "name": "Ronald Reagan Washington National (DCA)",
+          "aliases": [
+            "dca",
+            "reagan",
+            "ronald reagan",
+            "reagan national",
+            "washington national"
+          ],
+          "p": 0.25
+        },
+        {
+          "id": "iah",
+          "name": "Houston George Bush Intercontinental (IAH)",
+          "aliases": [
+            "iah",
+            "bush",
+            "george bush",
+            "bush intercontinental",
+            "houston intercontinental"
+          ],
+          "p": 0.12
+        },
+        {
+          "id": "grr",
+          "name": "Gerald R. Ford International (GRR)",
+          "aliases": [
+            "grr",
+            "ford",
+            "gerald ford",
+            "gerald r ford",
+            "grand rapids"
+          ],
+          "p": 0.05
+        },
+        {
+          "id": "lit",
+          "name": "Clinton National, Little Rock (LIT)",
+          "aliases": [
+            "lit",
+            "clinton",
+            "bill clinton",
+            "clinton national",
+            "bill and hillary clinton",
+            "little rock"
+          ],
+          "p": 0.05
+        },
+        {
+          "id": "spi",
+          "name": "Abraham Lincoln Capital (SPI)",
+          "aliases": [
+            "spi",
+            "lincoln",
+            "abraham lincoln",
+            "springfield"
+          ],
+          "p": 0.04
+        },
+        {
+          "id": "ict",
+          "name": "Wichita Eisenhower National (ICT)",
+          "aliases": [
+            "ict",
+            "eisenhower",
+            "dwight d eisenhower",
+            "wichita"
+          ],
+          "p": 0.03
+        }
+      ],
+      "review": "Named for a US president: JFK, Reagan National, George Bush Intercontinental, Gerald R. Ford (Grand Rapids), Clinton National (Little Rock), Eisenhower (Wichita), Abraham Lincoln Capital (Springfield IL). FLAG: a proposed renaming of Palm Beach (PBI) after Donald Trump and a possible Jimmy Carter Regional (Americus GA) not verified, so not included. Washington Dulles is named after John Foster Dulles, not a president."
+    }
+  ]
+}

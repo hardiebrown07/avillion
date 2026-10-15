@@ -1,0 +1,1704 @@
+{
+  "domain": "pack-warbirds",
+  "prompts": [
+    {
+      "id": "pack-warbirds-four-engine-bomber",
+      "text": "Name a four-engine bomber that flew in WWII",
+      "kind": "aircraft",
+      "difficulty": 1,
+      "answers": [
+        {
+          "id": "b17",
+          "name": "Boeing B-17 Flying Fortress",
+          "aliases": [
+            "b17",
+            "flying fortress",
+            "fortress",
+            "fort",
+            "b17g",
+            "b17f",
+            "memphis belle",
+            "boeing b17"
+          ],
+          "p": 0.3
+        },
+        {
+          "id": "lancaster",
+          "name": "Avro Lancaster",
+          "aliases": [
+            "lancaster",
+            "lanc",
+            "avro lanc"
+          ],
+          "p": 0.25
+        },
+        {
+          "id": "b29",
+          "name": "Boeing B-29 Superfortress",
+          "aliases": [
+            "b29",
+            "superfortress",
+            "superfort",
+            "enola gay",
+            "bockscar"
+          ],
+          "p": 0.14
+        },
+        {
+          "id": "b24",
+          "name": "Consolidated B-24 Liberator",
+          "aliases": [
+            "b24",
+            "liberator",
+            "lib",
+            "pb4y",
+            "pb4y1",
+            "b24j"
+          ],
+          "p": 0.1
+        },
+        {
+          "id": "halifax",
+          "name": "Handley Page Halifax",
+          "aliases": [
+            "halifax",
+            "halibag",
+            "hp halifax"
+          ],
+          "p": 0.06
+        },
+        {
+          "id": "stirling",
+          "name": "Short Stirling",
+          "aliases": [
+            "stirling"
+          ],
+          "p": 0.03
+        },
+        {
+          "id": "fw200",
+          "name": "Focke-Wulf Fw 200 Condor",
+          "aliases": [
+            "fw200",
+            "condor",
+            "fw200 condor",
+            "kurier"
+          ],
+          "p": 0.015
+        },
+        {
+          "id": "he177",
+          "name": "Heinkel He 177 Greif",
+          "aliases": [
+            "he177",
+            "greif"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "b32",
+          "name": "Consolidated B-32 Dominator",
+          "aliases": [
+            "b32",
+            "dominator"
+          ],
+          "p": 0.005
+        },
+        {
+          "id": "pe8",
+          "name": "Petlyakov Pe-8",
+          "aliases": [
+            "pe8",
+            "tb7",
+            "ant42"
+          ],
+          "p": 0.005
+        },
+        {
+          "id": "privateer",
+          "name": "Consolidated PB4Y-2 Privateer",
+          "aliases": [
+            "privateer",
+            "pb4y2"
+          ],
+          "p": 0.003
+        },
+        {
+          "id": "me264",
+          "name": "Messerschmitt Me 264",
+          "aliases": [
+            "me264",
+            "amerika bomber",
+            "amerikabomber"
+          ],
+          "p": 0.003
+        },
+        {
+          "id": "tb3",
+          "name": "Tupolev TB-3",
+          "aliases": [
+            "tb3",
+            "ant6"
+          ],
+          "p": 0.002
+        },
+        {
+          "id": "p108",
+          "name": "Piaggio P.108",
+          "aliases": [
+            "p108",
+            "piaggio p108"
+          ],
+          "p": 0.002
+        },
+        {
+          "id": "ju290",
+          "name": "Junkers Ju 290",
+          "aliases": [
+            "ju290"
+          ],
+          "p": 0.002
+        },
+        {
+          "id": "g8n",
+          "name": "Nakajima G8N Renzan",
+          "aliases": [
+            "g8n",
+            "renzan",
+            "rita"
+          ],
+          "p": 0.002
+        },
+        {
+          "id": "ju390",
+          "name": "Junkers Ju 390",
+          "aliases": [
+            "ju390"
+          ],
+          "p": 0.001
+        }
+      ],
+      "review": "Includes prototypes that flew during the war (Me 264, Ju 390, G8N). Ju 290 included as it had bomber/armed maritime variants. Excluded: Avro Lincoln (entered service Aug 1945, no WWII combat), four-engine flying boats such as the H8K (patrol bombers), prewar-only prototypes (Do 19, Ju 89, XB-15)."
+    },
+    {
+      "id": "pack-warbirds-battle-of-britain",
+      "text": "Name an aircraft type that fought in the Battle of Britain",
+      "kind": "aircraft",
+      "difficulty": 1,
+      "answers": [
+        {
+          "id": "spitfire",
+          "name": "Supermarine Spitfire",
+          "aliases": [
+            "spitfire",
+            "spit",
+            "spitfire mk i",
+            "spitfire i",
+            "supermarine"
+          ],
+          "p": 0.42
+        },
+        {
+          "id": "hurricane",
+          "name": "Hawker Hurricane",
+          "aliases": [
+            "hurricane",
+            "hurri",
+            "hurricane mk i"
+          ],
+          "p": 0.25
+        },
+        {
+          "id": "bf109",
+          "name": "Messerschmitt Bf 109",
+          "aliases": [
+            "bf109",
+            "me109",
+            "109",
+            "messerschmitt 109",
+            "messerschmitt",
+            "bf109e",
+            "emil"
+          ],
+          "p": 0.1
+        },
+        {
+          "id": "ju87",
+          "name": "Junkers Ju 87 Stuka",
+          "aliases": [
+            "ju87",
+            "stuka",
+            "87"
+          ],
+          "p": 0.05
+        },
+        {
+          "id": "bf110",
+          "name": "Messerschmitt Bf 110",
+          "aliases": [
+            "bf110",
+            "me110",
+            "110",
+            "zerstorer"
+          ],
+          "p": 0.03
+        },
+        {
+          "id": "he111",
+          "name": "Heinkel He 111",
+          "aliases": [
+            "he111",
+            "111",
+            "heinkel"
+          ],
+          "p": 0.03
+        },
+        {
+          "id": "ju88",
+          "name": "Junkers Ju 88",
+          "aliases": [
+            "ju88",
+            "88"
+          ],
+          "p": 0.02
+        },
+        {
+          "id": "do17",
+          "name": "Dornier Do 17",
+          "aliases": [
+            "do17",
+            "flying pencil",
+            "dornier"
+          ],
+          "p": 0.02
+        },
+        {
+          "id": "defiant",
+          "name": "Boulton Paul Defiant",
+          "aliases": [
+            "defiant"
+          ],
+          "p": 0.015
+        },
+        {
+          "id": "blenheim",
+          "name": "Bristol Blenheim",
+          "aliases": [
+            "blenheim"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "gladiator",
+          "name": "Gloster Gladiator",
+          "aliases": [
+            "gladiator"
+          ],
+          "p": 0.005
+        },
+        {
+          "id": "beaufighter",
+          "name": "Bristol Beaufighter",
+          "aliases": [
+            "beaufighter",
+            "beau"
+          ],
+          "p": 0.004
+        },
+        {
+          "id": "wellington",
+          "name": "Vickers Wellington",
+          "aliases": [
+            "wellington",
+            "wimpy"
+          ],
+          "p": 0.003
+        },
+        {
+          "id": "do215",
+          "name": "Dornier Do 215",
+          "aliases": [
+            "do215"
+          ],
+          "p": 0.002
+        },
+        {
+          "id": "cr42",
+          "name": "Fiat CR.42 Falco",
+          "aliases": [
+            "cr42",
+            "falco",
+            "fiat cr42"
+          ],
+          "p": 0.002
+        },
+        {
+          "id": "battle",
+          "name": "Fairey Battle",
+          "aliases": [
+            "battle"
+          ],
+          "p": 0.002
+        },
+        {
+          "id": "br20",
+          "name": "Fiat BR.20 Cicogna",
+          "aliases": [
+            "br20",
+            "cicogna"
+          ],
+          "p": 0.001
+        },
+        {
+          "id": "g50",
+          "name": "Fiat G.50 Freccia",
+          "aliases": [
+            "g50",
+            "freccia"
+          ],
+          "p": 0.001
+        },
+        {
+          "id": "he59",
+          "name": "Heinkel He 59",
+          "aliases": [
+            "he59"
+          ],
+          "p": 0.001
+        },
+        {
+          "id": "hampden",
+          "name": "Handley Page Hampden",
+          "aliases": [
+            "hampden"
+          ],
+          "p": 0.001
+        },
+        {
+          "id": "whitley",
+          "name": "Armstrong Whitworth Whitley",
+          "aliases": [
+            "whitley"
+          ],
+          "p": 0.001
+        },
+        {
+          "id": "hudson",
+          "name": "Lockheed Hudson",
+          "aliases": [
+            "hudson"
+          ],
+          "p": 0.001
+        },
+        {
+          "id": "anson",
+          "name": "Avro Anson",
+          "aliases": [
+            "anson"
+          ],
+          "p": 0.001
+        },
+        {
+          "id": "lysander",
+          "name": "Westland Lysander",
+          "aliases": [
+            "lysander",
+            "lizzie"
+          ],
+          "p": 0.001
+        }
+      ],
+      "review": "Covers RAF and Luftwaffe/Italian types active July-Oct 1940, including Bomber/Coastal Command types that attacked invasion ports and German air-sea rescue He 59s. Excluded: Westland Whirlwind (operational only from Dec 1940); CANT Z.1007 (not confident it flew with the Corpo Aereo Italiano)."
+    },
+    {
+      "id": "pack-warbirds-german-fighter",
+      "text": "Name a German WWII fighter, incl. jets & night fighters",
+      "kind": "aircraft",
+      "difficulty": 1,
+      "answers": [
+        {
+          "id": "bf109",
+          "name": "Messerschmitt Bf 109",
+          "aliases": [
+            "bf109",
+            "me109",
+            "109",
+            "messerschmitt 109",
+            "emil",
+            "gustav",
+            "bf109e",
+            "bf109g",
+            "bf109k"
+          ],
+          "p": 0.4
+        },
+        {
+          "id": "fw190",
+          "name": "Focke-Wulf Fw 190",
+          "aliases": [
+            "fw190",
+            "190",
+            "focke wulf 190",
+            "wurger",
+            "butcher bird",
+            "dora",
+            "fw190a",
+            "fw190d"
+          ],
+          "p": 0.2
+        },
+        {
+          "id": "me262",
+          "name": "Messerschmitt Me 262 Schwalbe",
+          "aliases": [
+            "me262",
+            "262",
+            "schwalbe",
+            "sturmvogel",
+            "messerschmitt 262"
+          ],
+          "p": 0.18
+        },
+        {
+          "id": "me163",
+          "name": "Messerschmitt Me 163 Komet",
+          "aliases": [
+            "me163",
+            "163",
+            "komet"
+          ],
+          "p": 0.05
+        },
+        {
+          "id": "bf110",
+          "name": "Messerschmitt Bf 110",
+          "aliases": [
+            "bf110",
+            "me110",
+            "110",
+            "zerstorer"
+          ],
+          "p": 0.04
+        },
+        {
+          "id": "he162",
+          "name": "Heinkel He 162 Volksjager",
+          "aliases": [
+            "he162",
+            "volksjager",
+            "salamander",
+            "spatz"
+          ],
+          "p": 0.02
+        },
+        {
+          "id": "me410",
+          "name": "Messerschmitt Me 410 Hornisse",
+          "aliases": [
+            "me410",
+            "410",
+            "hornisse"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "ta152",
+          "name": "Focke-Wulf Ta 152",
+          "aliases": [
+            "ta152",
+            "152"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "he219",
+          "name": "Heinkel He 219 Uhu",
+          "aliases": [
+            "he219",
+            "uhu",
+            "owl"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "do335",
+          "name": "Dornier Do 335 Pfeil",
+          "aliases": [
+            "do335",
+            "pfeil",
+            "ameisenbar",
+            "anteater"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "ju88",
+          "name": "Junkers Ju 88 (night fighter)",
+          "aliases": [
+            "ju88",
+            "ju88c",
+            "ju88g",
+            "88"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "ho229",
+          "name": "Horten Ho 229",
+          "aliases": [
+            "ho229",
+            "go229",
+            "horten",
+            "horten ix",
+            "horten h ix"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "me210",
+          "name": "Messerschmitt Me 210",
+          "aliases": [
+            "me210",
+            "210"
+          ],
+          "p": 0.003
+        },
+        {
+          "id": "ba349",
+          "name": "Bachem Ba 349 Natter",
+          "aliases": [
+            "ba349",
+            "natter"
+          ],
+          "p": 0.003
+        },
+        {
+          "id": "he280",
+          "name": "Heinkel He 280",
+          "aliases": [
+            "he280"
+          ],
+          "p": 0.003
+        },
+        {
+          "id": "ta154",
+          "name": "Focke-Wulf Ta 154 Moskito",
+          "aliases": [
+            "ta154",
+            "moskito"
+          ],
+          "p": 0.002
+        },
+        {
+          "id": "do217",
+          "name": "Dornier Do 217 (night fighter)",
+          "aliases": [
+            "do217",
+            "do217j",
+            "do217n"
+          ],
+          "p": 0.002
+        },
+        {
+          "id": "he100",
+          "name": "Heinkel He 100",
+          "aliases": [
+            "he100",
+            "he113"
+          ],
+          "p": 0.002
+        },
+        {
+          "id": "he112",
+          "name": "Heinkel He 112",
+          "aliases": [
+            "he112"
+          ],
+          "p": 0.001
+        },
+        {
+          "id": "fw187",
+          "name": "Focke-Wulf Fw 187 Falke",
+          "aliases": [
+            "fw187",
+            "falke"
+          ],
+          "p": 0.001
+        },
+        {
+          "id": "ar68",
+          "name": "Arado Ar 68",
+          "aliases": [
+            "ar68"
+          ],
+          "p": 0.001
+        }
+      ],
+      "review": "Ju 88 and Do 217 count via their dedicated night-fighter versions. Includes types that flew but saw little or no service (He 100, He 280, Ho 229, Ba 349, Do 335) and He 112 (fought with Romania/Hungary). Excluded: He 51 (trainer/ground attack by WWII), Me 209 II, BV 155, Ar 234 night-fighter conversion, Do 17Z-10."
+    },
+    {
+      "id": "pack-warbirds-carrier-aircraft",
+      "text": "Name a WWII carrier-based combat aircraft",
+      "kind": "aircraft",
+      "difficulty": 2,
+      "answers": [
+        {
+          "id": "a6m",
+          "name": "Mitsubishi A6M Zero",
+          "aliases": [
+            "a6m",
+            "zero",
+            "zeke",
+            "reisen",
+            "a6m2",
+            "a6m5",
+            "mitsubishi zero",
+            "zero sen"
+          ],
+          "p": 0.2
+        },
+        {
+          "id": "f4u",
+          "name": "Vought F4U Corsair",
+          "aliases": [
+            "f4u",
+            "corsair",
+            "fg1",
+            "f3a",
+            "whistling death"
+          ],
+          "p": 0.17
+        },
+        {
+          "id": "f6f",
+          "name": "Grumman F6F Hellcat",
+          "aliases": [
+            "f6f",
+            "hellcat"
+          ],
+          "p": 0.14
+        },
+        {
+          "id": "f4f",
+          "name": "Grumman F4F Wildcat",
+          "aliases": [
+            "f4f",
+            "wildcat",
+            "martlet",
+            "fm1",
+            "fm2"
+          ],
+          "p": 0.09
+        },
+        {
+          "id": "sbd",
+          "name": "Douglas SBD Dauntless",
+          "aliases": [
+            "sbd",
+            "dauntless",
+            "slow but deadly"
+          ],
+          "p": 0.07
+        },
+        {
+          "id": "tbf",
+          "name": "Grumman TBF Avenger",
+          "aliases": [
+            "tbf",
+            "tbm",
+            "avenger",
+            "tarpon",
+            "tbm avenger"
+          ],
+          "p": 0.07
+        },
+        {
+          "id": "swordfish",
+          "name": "Fairey Swordfish",
+          "aliases": [
+            "swordfish",
+            "stringbag"
+          ],
+          "p": 0.06
+        },
+        {
+          "id": "sb2c",
+          "name": "Curtiss SB2C Helldiver",
+          "aliases": [
+            "sb2c",
+            "helldiver"
+          ],
+          "p": 0.03
+        },
+        {
+          "id": "tbd",
+          "name": "Douglas TBD Devastator",
+          "aliases": [
+            "tbd",
+            "devastator"
+          ],
+          "p": 0.02
+        },
+        {
+          "id": "d3a",
+          "name": "Aichi D3A Val",
+          "aliases": [
+            "d3a",
+            "val",
+            "aichi val"
+          ],
+          "p": 0.02
+        },
+        {
+          "id": "b5n",
+          "name": "Nakajima B5N Kate",
+          "aliases": [
+            "b5n",
+            "kate",
+            "nakajima kate"
+          ],
+          "p": 0.02
+        },
+        {
+          "id": "seafire",
+          "name": "Supermarine Seafire",
+          "aliases": [
+            "seafire"
+          ],
+          "p": 0.015
+        },
+        {
+          "id": "seahurricane",
+          "name": "Hawker Sea Hurricane",
+          "aliases": [
+            "sea hurricane"
+          ],
+          "p": 0.006
+        },
+        {
+          "id": "f8f",
+          "name": "Grumman F8F Bearcat",
+          "aliases": [
+            "f8f",
+            "bearcat"
+          ],
+          "p": 0.006
+        },
+        {
+          "id": "barracuda",
+          "name": "Fairey Barracuda",
+          "aliases": [
+            "barracuda"
+          ],
+          "p": 0.005
+        },
+        {
+          "id": "d4y",
+          "name": "Yokosuka D4Y Suisei",
+          "aliases": [
+            "d4y",
+            "suisei",
+            "judy"
+          ],
+          "p": 0.004
+        },
+        {
+          "id": "albacore",
+          "name": "Fairey Albacore",
+          "aliases": [
+            "albacore",
+            "applecore"
+          ],
+          "p": 0.004
+        },
+        {
+          "id": "b6n",
+          "name": "Nakajima B6N Tenzan",
+          "aliases": [
+            "b6n",
+            "tenzan",
+            "jill"
+          ],
+          "p": 0.003
+        },
+        {
+          "id": "fulmar",
+          "name": "Fairey Fulmar",
+          "aliases": [
+            "fulmar"
+          ],
+          "p": 0.003
+        },
+        {
+          "id": "firefly",
+          "name": "Fairey Firefly",
+          "aliases": [
+            "firefly"
+          ],
+          "p": 0.003
+        },
+        {
+          "id": "f2a",
+          "name": "Brewster F2A Buffalo",
+          "aliases": [
+            "f2a",
+            "buffalo",
+            "brewster buffalo"
+          ],
+          "p": 0.003
+        },
+        {
+          "id": "a5m",
+          "name": "Mitsubishi A5M",
+          "aliases": [
+            "a5m",
+            "claude"
+          ],
+          "p": 0.002
+        },
+        {
+          "id": "seagladiator",
+          "name": "Gloster Sea Gladiator",
+          "aliases": [
+            "sea gladiator"
+          ],
+          "p": 0.002
+        },
+        {
+          "id": "skua",
+          "name": "Blackburn Skua",
+          "aliases": [
+            "skua"
+          ],
+          "p": 0.002
+        },
+        {
+          "id": "sb2u",
+          "name": "Vought SB2U Vindicator",
+          "aliases": [
+            "sb2u",
+            "vindicator",
+            "chesapeake"
+          ],
+          "p": 0.002
+        },
+        {
+          "id": "b7a",
+          "name": "Aichi B7A Ryusei",
+          "aliases": [
+            "b7a",
+            "ryusei",
+            "grace"
+          ],
+          "p": 0.001
+        },
+        {
+          "id": "roc",
+          "name": "Blackburn Roc",
+          "aliases": [
+            "roc"
+          ],
+          "p": 0.001
+        },
+        {
+          "id": "fr1",
+          "name": "Ryan FR Fireball",
+          "aliases": [
+            "fr1",
+            "fireball",
+            "ryan fireball"
+          ],
+          "p": 0.001
+        }
+      ],
+      "review": "Any nation. Lend-lease names (Martlet, Tarpon) are aliases of the US type. F8F Bearcat included: it was aboard USS Langley when the war ended but saw no combat. Excluded: C6N Saiun (not confident it flew from carriers in combat), cruiser/battleship floatplanes, Graf Zeppelin designs (Bf 109T, Ju 87C), Blackburn Firebrand (service from Sept 1945)."
+    },
+    {
+      "id": "pack-warbirds-flying-boat",
+      "text": "Name a WWII military flying boat or amphibian",
+      "kind": "aircraft",
+      "difficulty": 2,
+      "answers": [
+        {
+          "id": "pby",
+          "name": "Consolidated PBY Catalina",
+          "aliases": [
+            "pby",
+            "catalina",
+            "canso",
+            "pby5a",
+            "cat",
+            "dumbo"
+          ],
+          "p": 0.4
+        },
+        {
+          "id": "sunderland",
+          "name": "Short Sunderland",
+          "aliases": [
+            "sunderland",
+            "flying porcupine"
+          ],
+          "p": 0.3
+        },
+        {
+          "id": "pbm",
+          "name": "Martin PBM Mariner",
+          "aliases": [
+            "pbm",
+            "mariner"
+          ],
+          "p": 0.04
+        },
+        {
+          "id": "walrus",
+          "name": "Supermarine Walrus",
+          "aliases": [
+            "walrus",
+            "shagbat"
+          ],
+          "p": 0.04
+        },
+        {
+          "id": "pb2y",
+          "name": "Consolidated PB2Y Coronado",
+          "aliases": [
+            "pb2y",
+            "coronado"
+          ],
+          "p": 0.02
+        },
+        {
+          "id": "b314",
+          "name": "Boeing 314 Clipper",
+          "aliases": [
+            "314",
+            "boeing 314",
+            "b314",
+            "clipper",
+            "yankee clipper",
+            "dixie clipper"
+          ],
+          "p": 0.02
+        },
+        {
+          "id": "h8k",
+          "name": "Kawanishi H8K",
+          "aliases": [
+            "h8k",
+            "emily"
+          ],
+          "p": 0.02
+        },
+        {
+          "id": "goose",
+          "name": "Grumman Goose",
+          "aliases": [
+            "goose",
+            "jrf",
+            "g21"
+          ],
+          "p": 0.02
+        },
+        {
+          "id": "mars",
+          "name": "Martin JRM Mars",
+          "aliases": [
+            "jrm",
+            "mars",
+            "martin mars",
+            "xpb2m"
+          ],
+          "p": 0.015
+        },
+        {
+          "id": "h6k",
+          "name": "Kawanishi H6K",
+          "aliases": [
+            "h6k",
+            "mavis"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "bv138",
+          "name": "Blohm & Voss BV 138",
+          "aliases": [
+            "bv138",
+            "flying clog",
+            "seedrache"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "do24",
+          "name": "Dornier Do 24",
+          "aliases": [
+            "do24"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "bv222",
+          "name": "Blohm & Voss BV 222 Wiking",
+          "aliases": [
+            "bv222",
+            "wiking"
+          ],
+          "p": 0.008
+        },
+        {
+          "id": "do18",
+          "name": "Dornier Do 18",
+          "aliases": [
+            "do18"
+          ],
+          "p": 0.006
+        },
+        {
+          "id": "empire",
+          "name": "Short Empire (C-class)",
+          "aliases": [
+            "short empire",
+            "empire",
+            "c class",
+            "short c class",
+            "s23",
+            "s30",
+            "s33"
+          ],
+          "p": 0.005
+        },
+        {
+          "id": "widgeon",
+          "name": "Grumman Widgeon",
+          "aliases": [
+            "widgeon",
+            "j4f",
+            "g44"
+          ],
+          "p": 0.005
+        },
+        {
+          "id": "duck",
+          "name": "Grumman J2F Duck",
+          "aliases": [
+            "j2f",
+            "duck",
+            "grumman duck"
+          ],
+          "p": 0.005
+        },
+        {
+          "id": "seaotter",
+          "name": "Supermarine Sea Otter",
+          "aliases": [
+            "sea otter"
+          ],
+          "p": 0.003
+        },
+        {
+          "id": "bv238",
+          "name": "Blohm & Voss BV 238",
+          "aliases": [
+            "bv238"
+          ],
+          "p": 0.003
+        },
+        {
+          "id": "mbr2",
+          "name": "Beriev MBR-2",
+          "aliases": [
+            "mbr2",
+            "be2"
+          ],
+          "p": 0.003
+        },
+        {
+          "id": "z501",
+          "name": "CANT Z.501 Gabbiano",
+          "aliases": [
+            "z501",
+            "cant z501",
+            "gabbiano"
+          ],
+          "p": 0.003
+        },
+        {
+          "id": "lerwick",
+          "name": "Saro Lerwick",
+          "aliases": [
+            "lerwick"
+          ],
+          "p": 0.002
+        },
+        {
+          "id": "stranraer",
+          "name": "Supermarine Stranraer",
+          "aliases": [
+            "stranraer"
+          ],
+          "p": 0.002
+        },
+        {
+          "id": "do26",
+          "name": "Dornier Do 26",
+          "aliases": [
+            "do26"
+          ],
+          "p": 0.002
+        },
+        {
+          "id": "london",
+          "name": "Saro London",
+          "aliases": [
+            "saro london"
+          ],
+          "p": 0.001
+        },
+        {
+          "id": "singapore",
+          "name": "Short Singapore",
+          "aliases": [
+            "singapore",
+            "short singapore"
+          ],
+          "p": 0.001
+        },
+        {
+          "id": "che2",
+          "name": "Chetverikov MDR-6 (Che-2)",
+          "aliases": [
+            "mdr6",
+            "che2"
+          ],
+          "p": 0.001
+        },
+        {
+          "id": "bizerte",
+          "name": "Breguet Bizerte",
+          "aliases": [
+            "bizerte",
+            "br521",
+            "breguet 521"
+          ],
+          "p": 0.001
+        }
+      ],
+      "review": "Hulled flying boats and amphibians in military service (incl. impressed airliners like the Boeing 314 and Short Empire). Floatplanes excluded (Ar 196, CANT Z.506, Kingfisher). Excluded: Sikorsky VS-44 (civil-operated), Hughes H-4 (flew 1947), Short Shetland (first flew late 1944, prototype only; not confident)."
+    },
+    {
+      "id": "pack-warbirds-merlin-powered",
+      "text": "Name a WWII-era aircraft powered by a Rolls-Royce Merlin",
+      "kind": "aircraft",
+      "difficulty": 2,
+      "answers": [
+        {
+          "id": "spitfire",
+          "name": "Supermarine Spitfire",
+          "aliases": [
+            "spitfire",
+            "spit"
+          ],
+          "p": 0.35
+        },
+        {
+          "id": "hurricane",
+          "name": "Hawker Hurricane",
+          "aliases": [
+            "hurricane",
+            "hurri"
+          ],
+          "p": 0.2
+        },
+        {
+          "id": "lancaster",
+          "name": "Avro Lancaster",
+          "aliases": [
+            "lancaster",
+            "lanc"
+          ],
+          "p": 0.15
+        },
+        {
+          "id": "mosquito",
+          "name": "de Havilland Mosquito",
+          "aliases": [
+            "mosquito",
+            "mossie",
+            "wooden wonder"
+          ],
+          "p": 0.1
+        },
+        {
+          "id": "p51",
+          "name": "North American P-51 Mustang",
+          "aliases": [
+            "p51",
+            "mustang",
+            "p51d",
+            "p51b",
+            "p51c",
+            "mustang iii",
+            "mustang iv"
+          ],
+          "p": 0.08
+        },
+        {
+          "id": "halifax",
+          "name": "Handley Page Halifax",
+          "aliases": [
+            "halifax"
+          ],
+          "p": 0.02
+        },
+        {
+          "id": "defiant",
+          "name": "Boulton Paul Defiant",
+          "aliases": [
+            "defiant"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "battle",
+          "name": "Fairey Battle",
+          "aliases": [
+            "battle"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "seafire",
+          "name": "Supermarine Seafire",
+          "aliases": [
+            "seafire"
+          ],
+          "p": 0.005
+        },
+        {
+          "id": "p40",
+          "name": "Curtiss P-40F/L Warhawk",
+          "aliases": [
+            "p40",
+            "p40f",
+            "p40l",
+            "warhawk",
+            "kittyhawk",
+            "kittyhawk ii"
+          ],
+          "p": 0.005
+        },
+        {
+          "id": "wellington",
+          "name": "Vickers Wellington",
+          "aliases": [
+            "wellington",
+            "wimpy"
+          ],
+          "p": 0.003
+        },
+        {
+          "id": "whitley",
+          "name": "Armstrong Whitworth Whitley",
+          "aliases": [
+            "whitley"
+          ],
+          "p": 0.002
+        },
+        {
+          "id": "beaufighter",
+          "name": "Bristol Beaufighter",
+          "aliases": [
+            "beaufighter",
+            "beaufighter ii"
+          ],
+          "p": 0.002
+        },
+        {
+          "id": "barracuda",
+          "name": "Fairey Barracuda",
+          "aliases": [
+            "barracuda"
+          ],
+          "p": 0.002
+        },
+        {
+          "id": "fulmar",
+          "name": "Fairey Fulmar",
+          "aliases": [
+            "fulmar"
+          ],
+          "p": 0.002
+        },
+        {
+          "id": "york",
+          "name": "Avro York",
+          "aliases": [
+            "york"
+          ],
+          "p": 0.002
+        },
+        {
+          "id": "lincoln",
+          "name": "Avro Lincoln",
+          "aliases": [
+            "lincoln"
+          ],
+          "p": 0.002
+        },
+        {
+          "id": "hornet",
+          "name": "de Havilland Hornet",
+          "aliases": [
+            "hornet",
+            "sea hornet",
+            "dh103"
+          ],
+          "p": 0.002
+        },
+        {
+          "id": "henley",
+          "name": "Hawker Henley",
+          "aliases": [
+            "henley"
+          ],
+          "p": 0.001
+        },
+        {
+          "id": "lancastrian",
+          "name": "Avro Lancastrian",
+          "aliases": [
+            "lancastrian"
+          ],
+          "p": 0.001
+        },
+        {
+          "id": "m20",
+          "name": "Miles M.20",
+          "aliases": [
+            "m20",
+            "miles m20"
+          ],
+          "p": 0.001
+        }
+      ],
+      "review": "Includes types where only some marks were Merlin-powered (Halifax I/II/V, Wellington II, Whitley IV/V, Beaufighter II, P-40F/L, P-51B/C/D via Packard Merlin) and late-war types that flew before VJ Day (Lincoln, Hornet, Lancastrian). Excluded: postwar types (Tudor, North Star, HA-1112 Buchon), Avro Manchester (Vulture), Hawker Hotspur (single prototype; unsure)."
+    },
+    {
+      "id": "pack-warbirds-wartime-jet",
+      "text": "Name a jet aircraft that flew before WWII ended",
+      "kind": "aircraft",
+      "difficulty": 3,
+      "answers": [
+        {
+          "id": "me262",
+          "name": "Messerschmitt Me 262",
+          "aliases": [
+            "me262",
+            "262",
+            "schwalbe",
+            "sturmvogel"
+          ],
+          "p": 0.4
+        },
+        {
+          "id": "meteor",
+          "name": "Gloster Meteor",
+          "aliases": [
+            "meteor",
+            "gloster meteor",
+            "f940"
+          ],
+          "p": 0.15
+        },
+        {
+          "id": "he178",
+          "name": "Heinkel He 178",
+          "aliases": [
+            "he178"
+          ],
+          "p": 0.06
+        },
+        {
+          "id": "e2839",
+          "name": "Gloster E.28/39",
+          "aliases": [
+            "e2839",
+            "gloster whittle",
+            "whittle",
+            "pioneer",
+            "squirt"
+          ],
+          "p": 0.05
+        },
+        {
+          "id": "p59",
+          "name": "Bell P-59 Airacomet",
+          "aliases": [
+            "p59",
+            "xp59",
+            "xp59a",
+            "airacomet"
+          ],
+          "p": 0.05
+        },
+        {
+          "id": "p80",
+          "name": "Lockheed P-80 Shooting Star",
+          "aliases": [
+            "p80",
+            "xp80",
+            "yp80",
+            "f80",
+            "shooting star",
+            "lulu belle"
+          ],
+          "p": 0.05
+        },
+        {
+          "id": "ar234",
+          "name": "Arado Ar 234 Blitz",
+          "aliases": [
+            "ar234",
+            "blitz"
+          ],
+          "p": 0.04
+        },
+        {
+          "id": "he162",
+          "name": "Heinkel He 162 Volksjager",
+          "aliases": [
+            "he162",
+            "volksjager",
+            "salamander"
+          ],
+          "p": 0.03
+        },
+        {
+          "id": "vampire",
+          "name": "de Havilland Vampire",
+          "aliases": [
+            "vampire",
+            "dh100",
+            "spider crab"
+          ],
+          "p": 0.03
+        },
+        {
+          "id": "he280",
+          "name": "Heinkel He 280",
+          "aliases": [
+            "he280"
+          ],
+          "p": 0.02
+        },
+        {
+          "id": "ho229",
+          "name": "Horten Ho 229",
+          "aliases": [
+            "ho229",
+            "go229",
+            "horten",
+            "horten ix"
+          ],
+          "p": 0.02
+        },
+        {
+          "id": "campini",
+          "name": "Caproni Campini N.1",
+          "aliases": [
+            "campini",
+            "caproni campini",
+            "n1",
+            "cc2"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "ju287",
+          "name": "Junkers Ju 287",
+          "aliases": [
+            "ju287"
+          ],
+          "p": 0.005
+        },
+        {
+          "id": "kikka",
+          "name": "Nakajima Kikka",
+          "aliases": [
+            "kikka"
+          ],
+          "p": 0.005
+        },
+        {
+          "id": "fr1",
+          "name": "Ryan FR Fireball",
+          "aliases": [
+            "fr1",
+            "fireball"
+          ],
+          "p": 0.003
+        },
+        {
+          "id": "fi103r",
+          "name": "Fieseler Fi 103R Reichenberg",
+          "aliases": [
+            "fi103r",
+            "reichenberg",
+            "piloted v1",
+            "manned v1"
+          ],
+          "p": 0.002
+        },
+        {
+          "id": "xp83",
+          "name": "Bell XP-83",
+          "aliases": [
+            "xp83",
+            "p83"
+          ],
+          "p": 0.001
+        },
+        {
+          "id": "xf15c",
+          "name": "Curtiss XF15C",
+          "aliases": [
+            "xf15c"
+          ],
+          "p": 0.001
+        },
+        {
+          "id": "su5",
+          "name": "Sukhoi Su-5",
+          "aliases": [
+            "su5",
+            "i107"
+          ],
+          "p": 0.001
+        },
+        {
+          "id": "i250",
+          "name": "Mikoyan-Gurevich I-250 (MiG-13)",
+          "aliases": [
+            "i250",
+            "mig13"
+          ],
+          "p": 0.001
+        }
+      ],
+      "review": "Turbojet, motorjet or pulsejet aircraft that flew before 2 Sept 1945, including mixed piston/jet types (FR Fireball, XF15C). Pure rocket aircraft (Me 163, BI-1, J8M, Natter) are NOT jets and are excluded. Excluded as unsure: Me 328 (powered flights), Ohka Model 22 (motorjet), Coanda-1910 (disputed)."
+    },
+    {
+      "id": "pack-warbirds-us-ace-25",
+      "text": "Name a US WWII fighter ace with 25+ aerial victories",
+      "kind": "person",
+      "difficulty": 3,
+      "answers": [
+        {
+          "id": "bong",
+          "name": "Richard Bong",
+          "aliases": [
+            "richard bong",
+            "dick bong",
+            "bong",
+            "richard ira bong"
+          ],
+          "p": 0.25
+        },
+        {
+          "id": "boyington",
+          "name": "Gregory 'Pappy' Boyington",
+          "aliases": [
+            "pappy boyington",
+            "boyington",
+            "greg boyington",
+            "gregory boyington"
+          ],
+          "p": 0.2
+        },
+        {
+          "id": "mcguire",
+          "name": "Thomas McGuire",
+          "aliases": [
+            "thomas mcguire",
+            "tommy mcguire",
+            "mcguire"
+          ],
+          "p": 0.1
+        },
+        {
+          "id": "mccampbell",
+          "name": "David McCampbell",
+          "aliases": [
+            "david mccampbell",
+            "dave mccampbell",
+            "mccampbell"
+          ],
+          "p": 0.08
+        },
+        {
+          "id": "gabreski",
+          "name": "Francis 'Gabby' Gabreski",
+          "aliases": [
+            "gabby gabreski",
+            "gabreski",
+            "francis gabreski"
+          ],
+          "p": 0.08
+        },
+        {
+          "id": "johnson",
+          "name": "Robert S. Johnson",
+          "aliases": [
+            "robert s johnson",
+            "robert johnson",
+            "bob johnson"
+          ],
+          "p": 0.08
+        },
+        {
+          "id": "foss",
+          "name": "Joe Foss",
+          "aliases": [
+            "joe foss",
+            "foss",
+            "joseph foss"
+          ],
+          "p": 0.08
+        },
+        {
+          "id": "preddy",
+          "name": "George Preddy",
+          "aliases": [
+            "george preddy",
+            "preddy"
+          ],
+          "p": 0.05
+        },
+        {
+          "id": "macdonald",
+          "name": "Charles MacDonald",
+          "aliases": [
+            "charles macdonald",
+            "charles h macdonald",
+            "macdonald"
+          ],
+          "p": 0.03
+        },
+        {
+          "id": "hanson",
+          "name": "Robert M. Hanson",
+          "aliases": [
+            "robert hanson",
+            "robert m hanson",
+            "butcher bob",
+            "hanson"
+          ],
+          "p": 0.02
+        }
+      ],
+      "review": "Uses commonly cited official WWII credits: Bong 40, McGuire 38, McCampbell 34, Gabreski 28, R.S. Johnson 27, MacDonald 27, Preddy 26.83, Foss 26, Boyington 26 (28 claimed incl. AVG), Hanson 25. Just below the line: John C. Meyer 24, Cecil Harris 24, Eugene Valencia 23 (excluded). Surname-only aliases kept except where ambiguous."
+    }
+  ]
+}
