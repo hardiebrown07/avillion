@@ -1,0 +1,107 @@
+@font-face {
+	font-family: 'Space Grotesk';
+	font-style: normal;
+	font-weight: 600;
+	font-display: swap;
+	src: url('/fonts/space-grotesk-600.woff2') format('woff2');
+}
+@font-face {
+	font-family: 'Space Grotesk';
+	font-style: normal;
+	font-weight: 700 800;
+	font-display: swap;
+	src: url('/fonts/space-grotesk-700.woff2') format('woff2');
+}
+@font-face {
+	font-family: 'Space Mono';
+	font-style: normal;
+	font-weight: 400;
+	font-display: swap;
+	src: url('/fonts/space-mono-400.woff2') format('woff2');
+}
+@font-face {
+	font-family: 'Space Mono';
+	font-style: normal;
+	font-weight: 700;
+	font-display: swap;
+	src: url('/fonts/space-mono-700.woff2') format('woff2');
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+	html {
+		background: #0e1320;
+		-webkit-text-size-adjust: 100%;
+		-webkit-tap-highlight-color: transparent;
+	}
+	body {
+		@apply bg-surface font-body-md text-body-md text-on-surface antialiased;
+		min-height: 100dvh;
+		overscroll-behavior-y: none;
+	}
+	::selection {
+		@apply bg-primary-container text-on-primary-container;
+	}
+	:focus-visible {
+		outline: 2px solid #00f0ff;
+		outline-offset: 2px;
+	}
+	/* CRT scanlines + vignette: one fixed pseudo-element, never repaints on scroll. */
+	body::after {
+		content: '';
+		position: fixed;
+		inset: 0;
+		z-index: 60;
+		pointer-events: none;
+		background:
+			linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.28) 50%) 0 0 / 100% 3px,
+			radial-gradient(ellipse at center, transparent 55%, rgba(0, 0, 0, 0.55) 100%);
+	}
+}
+
+@layer utilities {
+	/* Page bodies under the fixed header (4rem) and above the tab bar (4rem). */
+	.screen {
+		padding-top: calc(4rem + env(safe-area-inset-top, 0px));
+		padding-bottom: calc(5rem + env(safe-area-inset-bottom, 0px));
+	}
+	.screen-stack {
+		padding-top: calc(4rem + env(safe-area-inset-top, 0px));
+		padding-bottom: calc(1.5rem + env(safe-area-inset-bottom, 0px));
+	}
+	.pt-safe {
+		padding-top: env(safe-area-inset-top, 0px);
+	}
+	.pb-safe {
+		padding-bottom: env(safe-area-inset-bottom, 0px);
+	}
+	.icon {
+		width: 1em;
+		height: 1em;
+		fill: currentColor;
+		flex-shrink: 0;
+	}
+	.glow-cyan {
+		filter: drop-shadow(0 0 8px rgba(0, 240, 255, 0.6));
+	}
+	.no-scrollbar::-webkit-scrollbar {
+		display: none;
+	}
+	.tabular {
+		font-variant-numeric: tabular-nums;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
+		scroll-behavior: auto !important;
+	}
+}

@@ -1,0 +1,10 @@
+{
+	"name": "AVILLION",
+	"short_name": "AVILLION",
+	"description": "The daily aviation word game. Rarer answers climb higher.",
+	"start_url": "/",
+	"display": "standalone",
+	"background_color": "#0e1320",
+	"theme_color": "#0e1320",
+	"icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
