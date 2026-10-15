@@ -11549,6 +11549,2040 @@
         }
       ],
       "review": "Any era, including WWII radial/V-12 makers. Thielert/Centurion now part of Continental but kept separate. Gnome, Le Rhone and Gnome-Rhone merged."
+    },
+    {
+      "id": "industry-defunct-british-maker",
+      "text": "Name a defunct British aircraft manufacturer",
+      "kind": "manufacturer",
+      "difficulty": 2,
+      "answers": [
+        {
+          "id": "avro",
+          "name": "Avro",
+          "aliases": [
+            "a v roe and company",
+            "a v roe"
+          ],
+          "p": 0.1361
+        },
+        {
+          "id": "vickers",
+          "name": "Vickers",
+          "aliases": [
+            "vickers armstrongs",
+            "vickers aviation"
+          ],
+          "p": 0.0794
+        },
+        {
+          "id": "hawker",
+          "name": "Hawker",
+          "aliases": [
+            "hawker aircraft",
+            "hawker engineering",
+            "h g hawker"
+          ],
+          "p": 0.0907
+        },
+        {
+          "id": "hs",
+          "name": "Hawker Siddeley",
+          "aliases": [
+            "hawker siddeley aviation",
+            "hsa"
+          ],
+          "p": 0.0454
+        },
+        {
+          "id": "dh",
+          "name": "de Havilland",
+          "aliases": [
+            "de havilland aircraft company",
+            "dehavilland"
+          ],
+          "p": 0.0907
+        },
+        {
+          "id": "bristol",
+          "name": "Bristol Aeroplane Company",
+          "aliases": [
+            "bristol",
+            "bristol aircraft"
+          ],
+          "p": 0.0567
+        },
+        {
+          "id": "hp",
+          "name": "Handley Page",
+          "aliases": [],
+          "p": 0.0454
+        },
+        {
+          "id": "aw",
+          "name": "Armstrong Whitworth",
+          "aliases": [],
+          "p": 0.0227
+        },
+        {
+          "id": "gloster",
+          "name": "Gloster",
+          "aliases": [
+            "gloster aircraft company",
+            "gloucestershire aircraft"
+          ],
+          "p": 0.034
+        },
+        {
+          "id": "supermarine",
+          "name": "Supermarine",
+          "aliases": [],
+          "p": 0.0907
+        },
+        {
+          "id": "fairey",
+          "name": "Fairey",
+          "aliases": [
+            "fairey aviation"
+          ],
+          "p": 0.034
+        },
+        {
+          "id": "blackburn",
+          "name": "Blackburn",
+          "aliases": [
+            "blackburn aircraft"
+          ],
+          "p": 0.0227
+        },
+        {
+          "id": "shorts",
+          "name": "Short Brothers",
+          "aliases": [
+            "shorts",
+            "short"
+          ],
+          "p": 0.0227
+        },
+        {
+          "id": "ee",
+          "name": "English Electric",
+          "aliases": [],
+          "p": 0.034
+        },
+        {
+          "id": "bac",
+          "name": "British Aircraft Corporation",
+          "aliases": [
+            "bac"
+          ],
+          "p": 0.034
+        },
+        {
+          "id": "bae",
+          "name": "British Aerospace",
+          "aliases": [
+            "bae"
+          ],
+          "p": 0.034
+        },
+        {
+          "id": "scottish",
+          "name": "Scottish Aviation",
+          "aliases": [],
+          "p": 0.0057
+        },
+        {
+          "id": "saro",
+          "name": "Saunders-Roe",
+          "aliases": [
+            "saro"
+          ],
+          "p": 0.0113
+        },
+        {
+          "id": "miles",
+          "name": "Miles Aircraft",
+          "aliases": [
+            "miles",
+            "phillips and powis"
+          ],
+          "p": 0.0113
+        },
+        {
+          "id": "percival",
+          "name": "Percival",
+          "aliases": [
+            "hunting percival",
+            "hunting",
+            "hunting aircraft",
+            "percival aircraft"
+          ],
+          "p": 0.0057
+        },
+        {
+          "id": "westland",
+          "name": "Westland",
+          "aliases": [
+            "westland aircraft",
+            "westland helicopters"
+          ],
+          "p": 0.0113
+        },
+        {
+          "id": "sopwith",
+          "name": "Sopwith",
+          "aliases": [
+            "sopwith aviation"
+          ],
+          "p": 0.034
+        },
+        {
+          "id": "airspeed",
+          "name": "Airspeed",
+          "aliases": [],
+          "p": 0.0057
+        },
+        {
+          "id": "boultonpaul",
+          "name": "Boulton Paul",
+          "aliases": [
+            "boulton and paul"
+          ],
+          "p": 0.0057
+        },
+        {
+          "id": "folland",
+          "name": "Folland",
+          "aliases": [
+            "folland aircraft"
+          ],
+          "p": 0.0057
+        },
+        {
+          "id": "beagle",
+          "name": "Beagle",
+          "aliases": [
+            "beagle aircraft"
+          ],
+          "p": 0.0034
+        },
+        {
+          "id": "auster",
+          "name": "Auster",
+          "aliases": [
+            "taylorcraft aeroplanes england"
+          ],
+          "p": 0.0034
+        },
+        {
+          "id": "edgley",
+          "name": "Edgley",
+          "aliases": [],
+          "p": 0.0011
+        },
+        {
+          "id": "airco",
+          "name": "Airco",
+          "aliases": [
+            "aircraft manufacturing company"
+          ],
+          "p": 0.0057
+        },
+        {
+          "id": "raf",
+          "name": "Royal Aircraft Factory",
+          "aliases": [],
+          "p": 0.0057
+        },
+        {
+          "id": "gal",
+          "name": "General Aircraft",
+          "aliases": [
+            "general aircraft limited",
+            "gal"
+          ],
+          "p": 0.0023
+        },
+        {
+          "id": "parnall",
+          "name": "Parnall",
+          "aliases": [],
+          "p": 0.0011
+        },
+        {
+          "id": "cierva",
+          "name": "Cierva Autogiro Company",
+          "aliases": [
+            "cierva"
+          ],
+          "p": 0.0023
+        },
+        {
+          "id": "martinsyde",
+          "name": "Martinsyde",
+          "aliases": [],
+          "p": 0.0011
+        },
+        {
+          "id": "spartan",
+          "name": "Spartan Aircraft",
+          "aliases": [],
+          "p": 0.0011
+        },
+        {
+          "id": "comper",
+          "name": "Comper",
+          "aliases": [
+            "comper aircraft"
+          ],
+          "p": 0.0011
+        },
+        {
+          "id": "grahamewhite",
+          "name": "Grahame-White",
+          "aliases": [
+            "grahame white aviation"
+          ],
+          "p": 0.0011
+        },
+        {
+          "id": "beardmore",
+          "name": "Beardmore",
+          "aliases": [
+            "william beardmore"
+          ],
+          "p": 0.0011
+        }
+      ],
+      "review": "\"Defunct\" = no longer exists as an independent aircraft maker under its name (merged or closed). Short Brothers (Belfast; Bombardier then Spirit/Airbus/Boeing) and Westland (now Leonardo Helicopters UK) included on that basis - check. British Aerospace counted (merged into BAE Systems 1999). Britten-Norman and Marshall excluded (still trading)."
+    },
+    {
+      "id": "industry-defunct-us-maker",
+      "text": "Name a defunct American aircraft manufacturer",
+      "kind": "manufacturer",
+      "difficulty": 2,
+      "answers": [
+        {
+          "id": "mdd",
+          "name": "McDonnell Douglas",
+          "aliases": [
+            "mdd"
+          ],
+          "p": 0.1884
+        },
+        {
+          "id": "douglas",
+          "name": "Douglas Aircraft",
+          "aliases": [
+            "douglas",
+            "douglas aircraft company"
+          ],
+          "p": 0.1005
+        },
+        {
+          "id": "mcdonnell",
+          "name": "McDonnell Aircraft",
+          "aliases": [
+            "mcdonnell"
+          ],
+          "p": 0.0377
+        },
+        {
+          "id": "grumman",
+          "name": "Grumman",
+          "aliases": [
+            "grumman aerospace",
+            "grumman aircraft engineering"
+          ],
+          "p": 0.0879
+        },
+        {
+          "id": "convair",
+          "name": "Convair",
+          "aliases": [
+            "consolidated vultee"
+          ],
+          "p": 0.0628
+        },
+        {
+          "id": "consolidated",
+          "name": "Consolidated Aircraft",
+          "aliases": [
+            "consolidated"
+          ],
+          "p": 0.0377
+        },
+        {
+          "id": "vultee",
+          "name": "Vultee",
+          "aliases": [],
+          "p": 0.0063
+        },
+        {
+          "id": "republic",
+          "name": "Republic Aviation",
+          "aliases": [
+            "republic"
+          ],
+          "p": 0.0377
+        },
+        {
+          "id": "seversky",
+          "name": "Seversky",
+          "aliases": [
+            "seversky aircraft"
+          ],
+          "p": 0.0063
+        },
+        {
+          "id": "naa",
+          "name": "North American Aviation",
+          "aliases": [
+            "north american",
+            "north american rockwell"
+          ],
+          "p": 0.0754
+        },
+        {
+          "id": "rockwell",
+          "name": "Rockwell International",
+          "aliases": [
+            "rockwell"
+          ],
+          "p": 0.0126
+        },
+        {
+          "id": "martin",
+          "name": "Glenn L. Martin Company",
+          "aliases": [
+            "martin",
+            "glenn l martin",
+            "martin marietta"
+          ],
+          "p": 0.0377
+        },
+        {
+          "id": "vought",
+          "name": "Vought",
+          "aliases": [
+            "chance vought",
+            "ltv",
+            "ling temco vought",
+            "vought aircraft industries"
+          ],
+          "p": 0.0377
+        },
+        {
+          "id": "curtiss",
+          "name": "Curtiss",
+          "aliases": [
+            "curtiss aeroplane",
+            "curtiss wright",
+            "curtiss aeroplane and motor company"
+          ],
+          "p": 0.0628
+        },
+        {
+          "id": "brewster",
+          "name": "Brewster",
+          "aliases": [
+            "brewster aeronautical"
+          ],
+          "p": 0.0126
+        },
+        {
+          "id": "northrop",
+          "name": "Northrop",
+          "aliases": [
+            "northrop corporation"
+          ],
+          "p": 0.0251
+        },
+        {
+          "id": "lockheed",
+          "name": "Lockheed",
+          "aliases": [
+            "lockheed corporation",
+            "lockheed aircraft"
+          ],
+          "p": 0.0251
+        },
+        {
+          "id": "fairchild",
+          "name": "Fairchild",
+          "aliases": [
+            "fairchild aircraft",
+            "fairchild republic",
+            "fairchild hiller"
+          ],
+          "p": 0.0251
+        },
+        {
+          "id": "hughes",
+          "name": "Hughes Aircraft",
+          "aliases": [
+            "hughes"
+          ],
+          "p": 0.0251
+        },
+        {
+          "id": "ryan",
+          "name": "Ryan",
+          "aliases": [
+            "ryan aeronautical",
+            "teledyne ryan"
+          ],
+          "p": 0.0126
+        },
+        {
+          "id": "stinson",
+          "name": "Stinson",
+          "aliases": [],
+          "p": 0.0126
+        },
+        {
+          "id": "waco",
+          "name": "Waco",
+          "aliases": [
+            "waco aircraft company"
+          ],
+          "p": 0.0063
+        },
+        {
+          "id": "luscombe",
+          "name": "Luscombe",
+          "aliases": [],
+          "p": 0.0063
+        },
+        {
+          "id": "erco",
+          "name": "ERCO",
+          "aliases": [
+            "ercoupe",
+            "engineering and research corporation"
+          ],
+          "p": 0.0038
+        },
+        {
+          "id": "bellanca",
+          "name": "Bellanca",
+          "aliases": [],
+          "p": 0.0038
+        },
+        {
+          "id": "stearman",
+          "name": "Stearman",
+          "aliases": [
+            "stearman aircraft"
+          ],
+          "p": 0.0126
+        },
+        {
+          "id": "travelair",
+          "name": "Travel Air",
+          "aliases": [
+            "travel air manufacturing"
+          ],
+          "p": 0.0038
+        },
+        {
+          "id": "eclipse",
+          "name": "Eclipse Aviation",
+          "aliases": [
+            "eclipse",
+            "eclipse aerospace",
+            "one aviation"
+          ],
+          "p": 0.0063
+        },
+        {
+          "id": "adam",
+          "name": "Adam Aircraft",
+          "aliases": [
+            "adam"
+          ],
+          "p": 0.0013
+        },
+        {
+          "id": "swearingen",
+          "name": "Swearingen",
+          "aliases": [
+            "swearingen aircraft"
+          ],
+          "p": 0.0025
+        },
+        {
+          "id": "sabreliner",
+          "name": "Sabreliner Corporation",
+          "aliases": [
+            "sabreliner"
+          ],
+          "p": 0.0013
+        },
+        {
+          "id": "temco",
+          "name": "Temco",
+          "aliases": [],
+          "p": 0.0013
+        },
+        {
+          "id": "globe",
+          "name": "Globe Aircraft",
+          "aliases": [
+            "globe"
+          ],
+          "p": 0.0013
+        },
+        {
+          "id": "kellett",
+          "name": "Kellett",
+          "aliases": [],
+          "p": 0.0013
+        },
+        {
+          "id": "keystone",
+          "name": "Keystone",
+          "aliases": [],
+          "p": 0.0013
+        },
+        {
+          "id": "thomasmorse",
+          "name": "Thomas-Morse",
+          "aliases": [],
+          "p": 0.0013
+        },
+        {
+          "id": "loening",
+          "name": "Loening",
+          "aliases": [],
+          "p": 0.0013
+        },
+        {
+          "id": "spartan",
+          "name": "Spartan Aircraft Company",
+          "aliases": [
+            "spartan"
+          ],
+          "p": 0.0013
+        },
+        {
+          "id": "burnelli",
+          "name": "Burnelli",
+          "aliases": [
+            "burnelli company"
+          ],
+          "p": 0.0013
+        },
+        {
+          "id": "stout",
+          "name": "Stout Metal Airplane",
+          "aliases": [
+            "stout"
+          ],
+          "p": 0.0013
+        },
+        {
+          "id": "americanaviation",
+          "name": "American Aviation",
+          "aliases": [
+            "grumman american"
+          ],
+          "p": 0.0025
+        },
+        {
+          "id": "bede",
+          "name": "Bede Aircraft",
+          "aliases": [
+            "bede"
+          ],
+          "p": 0.0025
+        },
+        {
+          "id": "rearwin",
+          "name": "Rearwin",
+          "aliases": [],
+          "p": 0.0013
+        },
+        {
+          "id": "culver",
+          "name": "Culver",
+          "aliases": [],
+          "p": 0.0013
+        },
+        {
+          "id": "howard",
+          "name": "Howard Aircraft",
+          "aliases": [
+            "howard"
+          ],
+          "p": 0.0013
+        },
+        {
+          "id": "vertol",
+          "name": "Vertol",
+          "aliases": [
+            "piasecki helicopter",
+            "vertol aircraft"
+          ],
+          "p": 0.0025
+        }
+      ],
+      "review": "\"Defunct\" = merged away or closed. Lockheed (merged 1995) and Northrop (renamed Northrop Grumman 1994) included - check. Curtiss included (Curtiss-Wright survives but no longer builds aircraft). Revived brand names (Waco Classic, Taylorcraft, Aeronca parts) treated as: Waco included, Taylorcraft/Aeronca excluded."
+    },
+    {
+      "id": "industry-french-maker",
+      "text": "Name a French aircraft manufacturer (any era)",
+      "kind": "manufacturer",
+      "difficulty": 2,
+      "answers": [
+        {
+          "id": "dassault",
+          "name": "Dassault",
+          "aliases": [
+            "dassault aviation",
+            "avions marcel bloch",
+            "bloch"
+          ],
+          "p": 0.3226
+        },
+        {
+          "id": "airbus",
+          "name": "Airbus",
+          "aliases": [
+            "airbus industrie"
+          ],
+          "p": 0.129
+        },
+        {
+          "id": "atr",
+          "name": "ATR",
+          "aliases": [],
+          "p": 0.0645
+        },
+        {
+          "id": "daher",
+          "name": "Daher",
+          "aliases": [
+            "socata",
+            "daher socata"
+          ],
+          "p": 0.0387
+        },
+        {
+          "id": "aerospatiale",
+          "name": "Aerospatiale",
+          "aliases": [],
+          "p": 0.0774
+        },
+        {
+          "id": "sud",
+          "name": "Sud Aviation",
+          "aliases": [
+            "sud est",
+            "sud ouest",
+            "sncase",
+            "sncaso"
+          ],
+          "p": 0.0516
+        },
+        {
+          "id": "nord",
+          "name": "Nord Aviation",
+          "aliases": [
+            "sncan",
+            "nord"
+          ],
+          "p": 0.0129
+        },
+        {
+          "id": "eurocopter",
+          "name": "Eurocopter",
+          "aliases": [
+            "airbus helicopters"
+          ],
+          "p": 0.0258
+        },
+        {
+          "id": "breguet",
+          "name": "Breguet",
+          "aliases": [
+            "breguet aviation"
+          ],
+          "p": 0.0258
+        },
+        {
+          "id": "morane",
+          "name": "Morane-Saulnier",
+          "aliases": [
+            "morane"
+          ],
+          "p": 0.0258
+        },
+        {
+          "id": "potez",
+          "name": "Potez",
+          "aliases": [],
+          "p": 0.0129
+        },
+        {
+          "id": "latecoere",
+          "name": "Latecoere",
+          "aliases": [],
+          "p": 0.0129
+        },
+        {
+          "id": "bleriot",
+          "name": "Bleriot",
+          "aliases": [
+            "bleriot aeronautique"
+          ],
+          "p": 0.0387
+        },
+        {
+          "id": "nieuport",
+          "name": "Nieuport",
+          "aliases": [
+            "nieuport delage"
+          ],
+          "p": 0.0258
+        },
+        {
+          "id": "spad",
+          "name": "SPAD",
+          "aliases": [
+            "societe pour l aviation et ses derives"
+          ],
+          "p": 0.0258
+        },
+        {
+          "id": "farman",
+          "name": "Farman",
+          "aliases": [],
+          "p": 0.0129
+        },
+        {
+          "id": "caudron",
+          "name": "Caudron",
+          "aliases": [],
+          "p": 0.0129
+        },
+        {
+          "id": "dewoitine",
+          "name": "Dewoitine",
+          "aliases": [],
+          "p": 0.0065
+        },
+        {
+          "id": "amiot",
+          "name": "Amiot",
+          "aliases": [],
+          "p": 0.0039
+        },
+        {
+          "id": "voisin",
+          "name": "Voisin",
+          "aliases": [],
+          "p": 0.0065
+        },
+        {
+          "id": "hanriot",
+          "name": "Hanriot",
+          "aliases": [],
+          "p": 0.0026
+        },
+        {
+          "id": "deperdussin",
+          "name": "Deperdussin",
+          "aliases": [],
+          "p": 0.0026
+        },
+        {
+          "id": "antoinette",
+          "name": "Antoinette",
+          "aliases": [],
+          "p": 0.0026
+        },
+        {
+          "id": "levasseur",
+          "name": "Levasseur",
+          "aliases": [],
+          "p": 0.0013
+        },
+        {
+          "id": "lioreolivier",
+          "name": "Lioré et Olivier",
+          "aliases": [
+            "leo"
+          ],
+          "p": 0.0026
+        },
+        {
+          "id": "loire",
+          "name": "Loire",
+          "aliases": [
+            "loire nieuport"
+          ],
+          "p": 0.0013
+        },
+        {
+          "id": "sncac",
+          "name": "SNCAC",
+          "aliases": [],
+          "p": 0.0013
+        },
+        {
+          "id": "fouga",
+          "name": "Fouga",
+          "aliases": [],
+          "p": 0.0039
+        },
+        {
+          "id": "holste",
+          "name": "Max Holste",
+          "aliases": [
+            "holste"
+          ],
+          "p": 0.0026
+        },
+        {
+          "id": "hureldubois",
+          "name": "Hurel-Dubois",
+          "aliases": [],
+          "p": 0.0013
+        },
+        {
+          "id": "reims",
+          "name": "Reims Aviation",
+          "aliases": [
+            "reims"
+          ],
+          "p": 0.0026
+        },
+        {
+          "id": "robin",
+          "name": "Robin",
+          "aliases": [
+            "avions pierre robin",
+            "apex aircraft",
+            "robin aircraft"
+          ],
+          "p": 0.0129
+        },
+        {
+          "id": "jodel",
+          "name": "Jodel",
+          "aliases": [],
+          "p": 0.0065
+        },
+        {
+          "id": "mudry",
+          "name": "Mudry",
+          "aliases": [
+            "cap aviation",
+            "avions mudry"
+          ],
+          "p": 0.0039
+        },
+        {
+          "id": "wassmer",
+          "name": "Wassmer",
+          "aliases": [],
+          "p": 0.0013
+        },
+        {
+          "id": "mauboussin",
+          "name": "Mauboussin",
+          "aliases": [],
+          "p": 0.0013
+        },
+        {
+          "id": "gourdou",
+          "name": "Gourdou-Leseurre",
+          "aliases": [],
+          "p": 0.0013
+        },
+        {
+          "id": "wibault",
+          "name": "Wibault",
+          "aliases": [],
+          "p": 0.0013
+        },
+        {
+          "id": "couzinet",
+          "name": "Couzinet",
+          "aliases": [],
+          "p": 0.0013
+        },
+        {
+          "id": "piel",
+          "name": "Piel",
+          "aliases": [],
+          "p": 0.0013
+        },
+        {
+          "id": "colomban",
+          "name": "Colomban",
+          "aliases": [],
+          "p": 0.0013
+        },
+        {
+          "id": "guimbal",
+          "name": "Guimbal",
+          "aliases": [
+            "helicopteres guimbal"
+          ],
+          "p": 0.0026
+        },
+        {
+          "id": "elixir",
+          "name": "Elixir Aircraft",
+          "aliases": [
+            "elixir"
+          ],
+          "p": 0.0026
+        },
+        {
+          "id": "aura",
+          "name": "Aura Aero",
+          "aliases": [],
+          "p": 0.0026
+        },
+        {
+          "id": "voltaero",
+          "name": "VoltAero",
+          "aliases": [],
+          "p": 0.0013
+        },
+        {
+          "id": "ascendance",
+          "name": "Ascendance",
+          "aliases": [
+            "ascendance flight technologies"
+          ],
+          "p": 0.0013
+        }
+      ],
+      "review": "Airbus and ATR accepted (Toulouse-based). Marcel Bloch's company is an alias of Dassault. Sud-Est/Sud-Ouest merged under Sud Aviation. Engine makers (Safran, Turbomeca) excluded."
+    },
+    {
+      "id": "industry-german-maker",
+      "text": "Name a German aircraft manufacturer (any era)",
+      "kind": "manufacturer",
+      "difficulty": 2,
+      "answers": [
+        {
+          "id": "messerschmitt",
+          "name": "Messerschmitt",
+          "aliases": [
+            "bayerische flugzeugwerke",
+            "bfw"
+          ],
+          "p": 0.2457
+        },
+        {
+          "id": "junkers",
+          "name": "Junkers",
+          "aliases": [],
+          "p": 0.1474
+        },
+        {
+          "id": "heinkel",
+          "name": "Heinkel",
+          "aliases": [],
+          "p": 0.0983
+        },
+        {
+          "id": "dornier",
+          "name": "Dornier",
+          "aliases": [
+            "fairchild dornier"
+          ],
+          "p": 0.0983
+        },
+        {
+          "id": "focke",
+          "name": "Focke-Wulf",
+          "aliases": [],
+          "p": 0.0983
+        },
+        {
+          "id": "fokker",
+          "name": "Fokker",
+          "aliases": [
+            "fokker flugzeugwerke"
+          ],
+          "p": 0.0369
+        },
+        {
+          "id": "arado",
+          "name": "Arado",
+          "aliases": [],
+          "p": 0.0246
+        },
+        {
+          "id": "bv",
+          "name": "Blohm & Voss",
+          "aliases": [
+            "blohm und voss",
+            "bv",
+            "hamburger flugzeugbau",
+            "hfb"
+          ],
+          "p": 0.0246
+        },
+        {
+          "id": "albatros",
+          "name": "Albatros",
+          "aliases": [],
+          "p": 0.0369
+        },
+        {
+          "id": "rumpler",
+          "name": "Rumpler",
+          "aliases": [],
+          "p": 0.0061
+        },
+        {
+          "id": "gotha",
+          "name": "Gotha",
+          "aliases": [
+            "gothaer waggonfabrik"
+          ],
+          "p": 0.0061
+        },
+        {
+          "id": "henschel",
+          "name": "Henschel",
+          "aliases": [],
+          "p": 0.0061
+        },
+        {
+          "id": "fieseler",
+          "name": "Fieseler",
+          "aliases": [],
+          "p": 0.0123
+        },
+        {
+          "id": "bucker",
+          "name": "Bucker",
+          "aliases": [],
+          "p": 0.0061
+        },
+        {
+          "id": "klemm",
+          "name": "Klemm",
+          "aliases": [],
+          "p": 0.0025
+        },
+        {
+          "id": "siebel",
+          "name": "Siebel",
+          "aliases": [],
+          "p": 0.0025
+        },
+        {
+          "id": "zeppelin",
+          "name": "Zeppelin",
+          "aliases": [
+            "luftschiffbau zeppelin",
+            "zeppelin staaken"
+          ],
+          "p": 0.0369
+        },
+        {
+          "id": "mbb",
+          "name": "Messerschmitt-Bolkow-Blohm",
+          "aliases": [
+            "mbb"
+          ],
+          "p": 0.0123
+        },
+        {
+          "id": "bolkow",
+          "name": "Bolkow",
+          "aliases": [],
+          "p": 0.0025
+        },
+        {
+          "id": "vfw",
+          "name": "VFW",
+          "aliases": [
+            "vfw fokker"
+          ],
+          "p": 0.0037
+        },
+        {
+          "id": "dasa",
+          "name": "DASA",
+          "aliases": [
+            "daimlerchrysler aerospace",
+            "deutsche aerospace"
+          ],
+          "p": 0.0037
+        },
+        {
+          "id": "airbus",
+          "name": "Airbus",
+          "aliases": [
+            "airbus deutschland",
+            "deutsche airbus"
+          ],
+          "p": 0.0123
+        },
+        {
+          "id": "grob",
+          "name": "Grob",
+          "aliases": [
+            "grob aircraft"
+          ],
+          "p": 0.0123
+        },
+        {
+          "id": "extra",
+          "name": "Extra",
+          "aliases": [
+            "extra flugzeugbau"
+          ],
+          "p": 0.0061
+        },
+        {
+          "id": "aquila",
+          "name": "Aquila",
+          "aliases": [],
+          "p": 0.0025
+        },
+        {
+          "id": "flightdesign",
+          "name": "Flight Design",
+          "aliases": [],
+          "p": 0.0025
+        },
+        {
+          "id": "lilium",
+          "name": "Lilium",
+          "aliases": [],
+          "p": 0.0061
+        },
+        {
+          "id": "volocopter",
+          "name": "Volocopter",
+          "aliases": [],
+          "p": 0.0061
+        },
+        {
+          "id": "pfalz",
+          "name": "Pfalz",
+          "aliases": [],
+          "p": 0.0037
+        },
+        {
+          "id": "halberstadt",
+          "name": "Halberstadt",
+          "aliases": [],
+          "p": 0.0025
+        },
+        {
+          "id": "hannover",
+          "name": "Hannover",
+          "aliases": [
+            "hannoversche waggonfabrik"
+          ],
+          "p": 0.0012
+        },
+        {
+          "id": "aeg",
+          "name": "AEG",
+          "aliases": [],
+          "p": 0.0025
+        },
+        {
+          "id": "lvg",
+          "name": "LVG",
+          "aliases": [],
+          "p": 0.0012
+        },
+        {
+          "id": "siemens",
+          "name": "Siemens-Schuckert",
+          "aliases": [],
+          "p": 0.0025
+        },
+        {
+          "id": "hansa",
+          "name": "Hansa-Brandenburg",
+          "aliases": [],
+          "p": 0.0025
+        },
+        {
+          "id": "fa",
+          "name": "Focke-Achgelis",
+          "aliases": [],
+          "p": 0.0025
+        },
+        {
+          "id": "horten",
+          "name": "Horten",
+          "aliases": [
+            "horten brothers"
+          ],
+          "p": 0.0061
+        },
+        {
+          "id": "weserflug",
+          "name": "Weserflug",
+          "aliases": [],
+          "p": 0.0012
+        },
+        {
+          "id": "bachem",
+          "name": "Bachem",
+          "aliases": [],
+          "p": 0.0025
+        },
+        {
+          "id": "schempp",
+          "name": "Schempp-Hirth",
+          "aliases": [],
+          "p": 0.0025
+        },
+        {
+          "id": "schleicher",
+          "name": "Schleicher",
+          "aliases": [
+            "alexander schleicher"
+          ],
+          "p": 0.0025
+        },
+        {
+          "id": "dg",
+          "name": "DG Flugzeugbau",
+          "aliases": [
+            "dg"
+          ],
+          "p": 0.0012
+        },
+        {
+          "id": "stemme",
+          "name": "Stemme",
+          "aliases": [],
+          "p": 0.0012
+        },
+        {
+          "id": "lange",
+          "name": "Lange Aviation",
+          "aliases": [],
+          "p": 0.0012
+        },
+        {
+          "id": "rohrbach",
+          "name": "Rohrbach",
+          "aliases": [],
+          "p": 0.0012
+        },
+        {
+          "id": "rfb",
+          "name": "Rhein-Flugzeugbau",
+          "aliases": [
+            "rfb"
+          ],
+          "p": 0.0012
+        },
+        {
+          "id": "udet",
+          "name": "Udet Flugzeugbau",
+          "aliases": [
+            "udet"
+          ],
+          "p": 0.0012
+        }
+      ],
+      "review": "Fokker counted for its WWI German works (Schwerin) - check. Airbus counted at low weight (Hamburg/Bremen operations). Horten counted as a design firm. Hamburger Flugzeugbau is an alias of Blohm & Voss."
+    },
+    {
+      "id": "industry-japanese-maker",
+      "text": "Name a Japanese aircraft manufacturer (any era)",
+      "kind": "manufacturer",
+      "difficulty": 2,
+      "answers": [
+        {
+          "id": "mitsubishi",
+          "name": "Mitsubishi",
+          "aliases": [
+            "mitsubishi heavy industries",
+            "mhi",
+            "mitsubishi aircraft"
+          ],
+          "p": 0.3846
+        },
+        {
+          "id": "kawasaki",
+          "name": "Kawasaki",
+          "aliases": [
+            "kawasaki heavy industries",
+            "khi",
+            "kawasaki aircraft"
+          ],
+          "p": 0.1648
+        },
+        {
+          "id": "nakajima",
+          "name": "Nakajima",
+          "aliases": [
+            "nakajima aircraft"
+          ],
+          "p": 0.1099
+        },
+        {
+          "id": "honda",
+          "name": "Honda",
+          "aliases": [
+            "honda aircraft",
+            "hondajet"
+          ],
+          "p": 0.1099
+        },
+        {
+          "id": "subaru",
+          "name": "Subaru",
+          "aliases": [
+            "fuji",
+            "fuji heavy industries"
+          ],
+          "p": 0.0549
+        },
+        {
+          "id": "shinmaywa",
+          "name": "ShinMaywa",
+          "aliases": [
+            "shin meiwa"
+          ],
+          "p": 0.044
+        },
+        {
+          "id": "kawanishi",
+          "name": "Kawanishi",
+          "aliases": [],
+          "p": 0.044
+        },
+        {
+          "id": "aichi",
+          "name": "Aichi",
+          "aliases": [],
+          "p": 0.033
+        },
+        {
+          "id": "namc",
+          "name": "NAMC",
+          "aliases": [
+            "nihon aircraft manufacturing corporation",
+            "nihon"
+          ],
+          "p": 0.022
+        },
+        {
+          "id": "tachikawa",
+          "name": "Tachikawa",
+          "aliases": [],
+          "p": 0.011
+        },
+        {
+          "id": "kyushu",
+          "name": "Kyushu",
+          "aliases": [],
+          "p": 0.0055
+        },
+        {
+          "id": "yokosuka",
+          "name": "Yokosuka",
+          "aliases": [
+            "yokosuka naval air technical arsenal",
+            "kugisho"
+          ],
+          "p": 0.011
+        },
+        {
+          "id": "showa",
+          "name": "Showa",
+          "aliases": [],
+          "p": 0.0022
+        },
+        {
+          "id": "kokusai",
+          "name": "Kokusai",
+          "aliases": [
+            "nippon kokusai"
+          ],
+          "p": 0.0011
+        },
+        {
+          "id": "skydrive",
+          "name": "SkyDrive",
+          "aliases": [],
+          "p": 0.0022
+        }
+      ],
+      "review": "Honda Aircraft (US-based subsidiary of Honda) accepted. Engine makers (IHI) and interior suppliers (Jamco) excluded. Yokosuka = Naval Air Technical Arsenal."
+    },
+    {
+      "id": "industry-quadjet-maker",
+      "text": "Name a maker of a four-engine jet airliner",
+      "kind": "manufacturer",
+      "difficulty": 2,
+      "answers": [
+        {
+          "id": "boeing",
+          "name": "Boeing",
+          "aliases": [],
+          "p": 0.3715
+        },
+        {
+          "id": "airbus",
+          "name": "Airbus",
+          "aliases": [],
+          "p": 0.2654
+        },
+        {
+          "id": "douglas",
+          "name": "Douglas",
+          "aliases": [
+            "douglas aircraft",
+            "mcdonnell douglas"
+          ],
+          "p": 0.0849
+        },
+        {
+          "id": "convair",
+          "name": "Convair",
+          "aliases": [],
+          "p": 0.0425
+        },
+        {
+          "id": "dh",
+          "name": "de Havilland",
+          "aliases": [
+            "dehavilland"
+          ],
+          "p": 0.0637
+        },
+        {
+          "id": "vickers",
+          "name": "Vickers",
+          "aliases": [
+            "vickers armstrongs",
+            "bac",
+            "british aircraft corporation"
+          ],
+          "p": 0.0425
+        },
+        {
+          "id": "ilyushin",
+          "name": "Ilyushin",
+          "aliases": [],
+          "p": 0.0531
+        },
+        {
+          "id": "bae",
+          "name": "British Aerospace",
+          "aliases": [
+            "bae"
+          ],
+          "p": 0.0425
+        },
+        {
+          "id": "avro",
+          "name": "Avro",
+          "aliases": [
+            "avro international aerospace"
+          ],
+          "p": 0.0212
+        },
+        {
+          "id": "tupolev",
+          "name": "Tupolev",
+          "aliases": [],
+          "p": 0.0053
+        },
+        {
+          "id": "avrocanada",
+          "name": "Avro Canada",
+          "aliases": [],
+          "p": 0.0053
+        },
+        {
+          "id": "baade",
+          "name": "VEB Flugzeugwerke Dresden",
+          "aliases": [
+            "baade"
+          ],
+          "p": 0.0021
+        }
+      ],
+      "review": "Boeing (707/720/747), Airbus (A340/A380), Douglas (DC-8), Convair (880/990), de Havilland (Comet), Vickers/BAC (VC10), Ilyushin (Il-62/86/96), BAe (146) and Avro (RJ). Prototype/limited: Tupolev Tu-110, Avro Canada C102, Baade 152."
+    },
+    {
+      "id": "industry-trijet-maker",
+      "text": "Name a maker of a three-engine jet airliner or bizjet",
+      "kind": "manufacturer",
+      "difficulty": 2,
+      "answers": [
+        {
+          "id": "boeing",
+          "name": "Boeing",
+          "aliases": [],
+          "p": 0.3125
+        },
+        {
+          "id": "mdd",
+          "name": "McDonnell Douglas",
+          "aliases": [
+            "douglas",
+            "mcdonnell",
+            "mdd"
+          ],
+          "p": 0.2292
+        },
+        {
+          "id": "lockheed",
+          "name": "Lockheed",
+          "aliases": [],
+          "p": 0.1875
+        },
+        {
+          "id": "tupolev",
+          "name": "Tupolev",
+          "aliases": [],
+          "p": 0.0833
+        },
+        {
+          "id": "hs",
+          "name": "Hawker Siddeley",
+          "aliases": [
+            "de havilland",
+            "dehavilland"
+          ],
+          "p": 0.0417
+        },
+        {
+          "id": "yakovlev",
+          "name": "Yakovlev",
+          "aliases": [],
+          "p": 0.0417
+        },
+        {
+          "id": "dassault",
+          "name": "Dassault",
+          "aliases": [
+            "dassault falcon"
+          ],
+          "p": 0.1042
+        }
+      ],
+      "review": "Boeing 727, McDonnell Douglas DC-10/MD-11, Lockheed L-1011, Hawker Siddeley (de Havilland) Trident, Tupolev Tu-154, Yakovlev Yak-40/42, Dassault Falcon 50/900/7X/8X."
+    },
+    {
+      "id": "industry-textron-brand",
+      "text": "Name an aviation brand owned by Textron",
+      "kind": "company",
+      "difficulty": 2,
+      "answers": [
+        {
+          "id": "cessna",
+          "name": "Cessna",
+          "aliases": [],
+          "p": 0.3571
+        },
+        {
+          "id": "beech",
+          "name": "Beechcraft",
+          "aliases": [
+            "beech",
+            "hawker beechcraft"
+          ],
+          "p": 0.2041
+        },
+        {
+          "id": "bell",
+          "name": "Bell",
+          "aliases": [
+            "bell textron",
+            "bell helicopter"
+          ],
+          "p": 0.2041
+        },
+        {
+          "id": "hawker",
+          "name": "Hawker",
+          "aliases": [],
+          "p": 0.051
+        },
+        {
+          "id": "lycoming",
+          "name": "Lycoming",
+          "aliases": [
+            "lycoming engines"
+          ],
+          "p": 0.0612
+        },
+        {
+          "id": "pipistrel",
+          "name": "Pipistrel",
+          "aliases": [],
+          "p": 0.0408
+        },
+        {
+          "id": "ta",
+          "name": "Textron Aviation",
+          "aliases": [],
+          "p": 0.0306
+        },
+        {
+          "id": "mccauley",
+          "name": "McCauley",
+          "aliases": [
+            "mccauley propeller systems"
+          ],
+          "p": 0.0204
+        },
+        {
+          "id": "systems",
+          "name": "Textron Systems",
+          "aliases": [
+            "aai",
+            "aerosonde",
+            "shadow"
+          ],
+          "p": 0.0102
+        },
+        {
+          "id": "eaviation",
+          "name": "Textron eAviation",
+          "aliases": [
+            "eaviation"
+          ],
+          "p": 0.0102
+        },
+        {
+          "id": "tru",
+          "name": "TRU Simulation",
+          "aliases": [
+            "tru simulation and training",
+            "tru"
+          ],
+          "p": 0.0051
+        },
+        {
+          "id": "scorpion",
+          "name": "Textron AirLand",
+          "aliases": [
+            "airland",
+            "scorpion"
+          ],
+          "p": 0.0051
+        }
+      ],
+      "review": "Current Textron aviation brands/units as of 2026. Hawker Beechcraft (acquired 2014) is an alias of Beechcraft; Aerosonde/Shadow under Textron Systems."
+    },
+    {
+      "id": "industry-tupolev-aircraft",
+      "text": "Name a Tupolev aircraft",
+      "kind": "aircraft",
+      "difficulty": 2,
+      "answers": [
+        {
+          "id": "tu144",
+          "name": "Tu-144",
+          "aliases": [
+            "tu144",
+            "concordski",
+            "charger"
+          ],
+          "p": 0.2006
+        },
+        {
+          "id": "tu154",
+          "name": "Tu-154",
+          "aliases": [
+            "tu154",
+            "careless"
+          ],
+          "p": 0.1505
+        },
+        {
+          "id": "tu95",
+          "name": "Tu-95",
+          "aliases": [
+            "tu95",
+            "bear",
+            "tu95ms"
+          ],
+          "p": 0.1204
+        },
+        {
+          "id": "tu160",
+          "name": "Tu-160",
+          "aliases": [
+            "tu160",
+            "blackjack",
+            "white swan"
+          ],
+          "p": 0.1204
+        },
+        {
+          "id": "tu134",
+          "name": "Tu-134",
+          "aliases": [
+            "tu134",
+            "crusty"
+          ],
+          "p": 0.0802
+        },
+        {
+          "id": "tu204",
+          "name": "Tu-204",
+          "aliases": [
+            "tu204",
+            "tu204sm"
+          ],
+          "p": 0.0602
+        },
+        {
+          "id": "tu214",
+          "name": "Tu-214",
+          "aliases": [
+            "tu214"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "tu104",
+          "name": "Tu-104",
+          "aliases": [
+            "tu104",
+            "camel"
+          ],
+          "p": 0.0502
+        },
+        {
+          "id": "tu114",
+          "name": "Tu-114",
+          "aliases": [
+            "tu114",
+            "cleat"
+          ],
+          "p": 0.0301
+        },
+        {
+          "id": "tu22m",
+          "name": "Tu-22M",
+          "aliases": [
+            "tu22m",
+            "backfire",
+            "tu22m3"
+          ],
+          "p": 0.0502
+        },
+        {
+          "id": "tu22",
+          "name": "Tu-22",
+          "aliases": [
+            "tu22",
+            "blinder"
+          ],
+          "p": 0.0201
+        },
+        {
+          "id": "tu16",
+          "name": "Tu-16",
+          "aliases": [
+            "tu16",
+            "badger"
+          ],
+          "p": 0.0301
+        },
+        {
+          "id": "tu4",
+          "name": "Tu-4",
+          "aliases": [
+            "tu4",
+            "bull"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "tu2",
+          "name": "Tu-2",
+          "aliases": [
+            "tu2",
+            "bat"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "tu14",
+          "name": "Tu-14",
+          "aliases": [
+            "tu14",
+            "bosun"
+          ],
+          "p": 0.001
+        },
+        {
+          "id": "tu128",
+          "name": "Tu-128",
+          "aliases": [
+            "tu128",
+            "fiddler"
+          ],
+          "p": 0.005
+        },
+        {
+          "id": "tu142",
+          "name": "Tu-142",
+          "aliases": [
+            "tu142"
+          ],
+          "p": 0.005
+        },
+        {
+          "id": "tu124",
+          "name": "Tu-124",
+          "aliases": [
+            "tu124",
+            "cookpot"
+          ],
+          "p": 0.005
+        },
+        {
+          "id": "tu334",
+          "name": "Tu-334",
+          "aliases": [
+            "tu334"
+          ],
+          "p": 0.005
+        },
+        {
+          "id": "tu110",
+          "name": "Tu-110",
+          "aliases": [
+            "tu110"
+          ],
+          "p": 0.001
+        },
+        {
+          "id": "tu116",
+          "name": "Tu-116",
+          "aliases": [
+            "tu116"
+          ],
+          "p": 0.001
+        },
+        {
+          "id": "tu126",
+          "name": "Tu-126",
+          "aliases": [
+            "tu126",
+            "moss"
+          ],
+          "p": 0.002
+        },
+        {
+          "id": "tu91",
+          "name": "Tu-91",
+          "aliases": [
+            "tu91",
+            "boot"
+          ],
+          "p": 0.001
+        },
+        {
+          "id": "tu70",
+          "name": "Tu-70",
+          "aliases": [
+            "tu70"
+          ],
+          "p": 0.001
+        },
+        {
+          "id": "tu155",
+          "name": "Tu-155",
+          "aliases": [
+            "tu155"
+          ],
+          "p": 0.002
+        },
+        {
+          "id": "tu141",
+          "name": "Tu-141",
+          "aliases": [
+            "tu141",
+            "strizh"
+          ],
+          "p": 0.001
+        },
+        {
+          "id": "tu143",
+          "name": "Tu-143",
+          "aliases": [
+            "tu143",
+            "reys"
+          ],
+          "p": 0.001
+        },
+        {
+          "id": "ant20",
+          "name": "ANT-20",
+          "aliases": [
+            "ant20",
+            "maxim gorky",
+            "maksim gorky"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "ant25",
+          "name": "ANT-25",
+          "aliases": [
+            "ant25"
+          ],
+          "p": 0.005
+        },
+        {
+          "id": "tb3",
+          "name": "TB-3",
+          "aliases": [
+            "tb3",
+            "ant6"
+          ],
+          "p": 0.005
+        },
+        {
+          "id": "tb1",
+          "name": "TB-1",
+          "aliases": [
+            "tb1",
+            "ant4"
+          ],
+          "p": 0.002
+        },
+        {
+          "id": "sb",
+          "name": "SB",
+          "aliases": [
+            "ant40",
+            "sb2"
+          ],
+          "p": 0.003
+        },
+        {
+          "id": "ant9",
+          "name": "ANT-9",
+          "aliases": [
+            "ant9"
+          ],
+          "p": 0.001
+        }
+      ],
+      "review": "Includes pre-war ANT designs. Tu-214 kept separate from Tu-204; Tu-142 separate from Tu-95."
     }
   ]
 }
