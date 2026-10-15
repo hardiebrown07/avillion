@@ -1,0 +1,6341 @@
+{
+ "domain": "routes",
+ "prompts": [
+  {
+   "id": "routes-london-new-york-airlines",
+   "text": "Name an airline flying nonstop London–New York",
+   "kind": "airline",
+   "difficulty": 1,
+   "answers": [
+    {
+     "id": "ba",
+     "name": "British Airways",
+     "aliases": [
+      "ba",
+      "british",
+      "speedbird"
+     ],
+     "p": 0.4
+    },
+    {
+     "id": "vs",
+     "name": "Virgin Atlantic",
+     "aliases": [
+      "virgin",
+      "vs",
+      "virgin atlantic airways"
+     ],
+     "p": 0.22
+    },
+    {
+     "id": "aa",
+     "name": "American Airlines",
+     "aliases": [
+      "american",
+      "aa"
+     ],
+     "p": 0.11
+    },
+    {
+     "id": "dl",
+     "name": "Delta Air Lines",
+     "aliases": [
+      "delta",
+      "dl",
+      "delta airlines"
+     ],
+     "p": 0.1
+    },
+    {
+     "id": "ua",
+     "name": "United Airlines",
+     "aliases": [
+      "united",
+      "ua"
+     ],
+     "p": 0.08
+    },
+    {
+     "id": "b6",
+     "name": "JetBlue",
+     "aliases": [
+      "jetblue airways",
+      "jet blue",
+      "b6"
+     ],
+     "p": 0.06
+    },
+    {
+     "id": "norse",
+     "name": "Norse Atlantic Airways",
+     "aliases": [
+      "norse",
+      "norse atlantic",
+      "norse atlantic uk",
+      "n0",
+      "z0"
+     ],
+     "p": 0.03
+    }
+   ],
+   "review": "As of 2025–26: BA, Virgin, American, Delta (JFK–Heathrow), United (Newark–Heathrow), JetBlue (JFK–Heathrow/Gatwick), Norse (Gatwick–JFK). Former operators (Pan Am, TWA, Continental, Kuwait Airways fifth-freedom, Norwegian) are not accepted."
+  },
+  {
+   "id": "routes-mainland-hawaii-airlines",
+   "text": "Name an airline flying US mainland–Hawaii nonstop",
+   "kind": "airline",
+   "difficulty": 1,
+   "answers": [
+    {
+     "id": "ha",
+     "name": "Hawaiian Airlines",
+     "aliases": [
+      "hawaiian",
+      "ha"
+     ],
+     "p": 0.35
+    },
+    {
+     "id": "ua",
+     "name": "United Airlines",
+     "aliases": [
+      "united",
+      "ua"
+     ],
+     "p": 0.15
+    },
+    {
+     "id": "wn",
+     "name": "Southwest Airlines",
+     "aliases": [
+      "southwest",
+      "wn"
+     ],
+     "p": 0.14
+    },
+    {
+     "id": "as",
+     "name": "Alaska Airlines",
+     "aliases": [
+      "alaska",
+      "as"
+     ],
+     "p": 0.12
+    },
+    {
+     "id": "aa",
+     "name": "American Airlines",
+     "aliases": [
+      "american",
+      "aa"
+     ],
+     "p": 0.12
+    },
+    {
+     "id": "dl",
+     "name": "Delta Air Lines",
+     "aliases": [
+      "delta",
+      "dl",
+      "delta airlines"
+     ],
+     "p": 0.12
+    }
+   ],
+   "review": "As of 2025. Hawaiian is now part of Alaska Air Group but still flies under its own name. Not accepted: Air Canada/WestJet (not US mainland), Sun Country (only a 2018 seasonal one-stop), Allegiant (ended)."
+  },
+  {
+   "id": "routes-us-japan-airlines",
+   "text": "Name an airline with nonstop US–Japan passenger flights",
+   "kind": "airline",
+   "difficulty": 1,
+   "answers": [
+    {
+     "id": "jl",
+     "name": "Japan Airlines",
+     "aliases": [
+      "jal",
+      "jl",
+      "japan air lines"
+     ],
+     "p": 0.25
+    },
+    {
+     "id": "nh",
+     "name": "All Nippon Airways",
+     "aliases": [
+      "ana",
+      "nh",
+      "all nippon"
+     ],
+     "p": 0.22
+    },
+    {
+     "id": "ua",
+     "name": "United Airlines",
+     "aliases": [
+      "united",
+      "ua"
+     ],
+     "p": 0.15
+    },
+    {
+     "id": "dl",
+     "name": "Delta Air Lines",
+     "aliases": [
+      "delta",
+      "dl",
+      "delta airlines"
+     ],
+     "p": 0.12
+    },
+    {
+     "id": "aa",
+     "name": "American Airlines",
+     "aliases": [
+      "american",
+      "aa"
+     ],
+     "p": 0.1
+    },
+    {
+     "id": "ha",
+     "name": "Hawaiian Airlines",
+     "aliases": [
+      "hawaiian",
+      "ha"
+     ],
+     "p": 0.06
+    },
+    {
+     "id": "zg",
+     "name": "Zipair",
+     "aliases": [
+      "zipair tokyo",
+      "zg"
+     ],
+     "p": 0.04
+    },
+    {
+     "id": "as",
+     "name": "Alaska Airlines",
+     "aliases": [
+      "alaska",
+      "as"
+     ],
+     "p": 0.03
+    },
+    {
+     "id": "sq",
+     "name": "Singapore Airlines",
+     "aliases": [
+      "singapore",
+      "sq",
+      "sia"
+     ],
+     "p": 0.03
+    }
+   ],
+   "review": "As of 2025, incl. Hawaii and Guam flights. Singapore Airlines counts via its Tokyo Narita–Los Angeles fifth-freedom leg. Seattle–Tokyo Narita launched May 2025 under the Alaska/Hawaiian group, so both Alaska and Hawaiian are accepted."
+  },
+  {
+   "id": "routes-us-canada-australia-airlines",
+   "text": "Name an airline flying nonstop US/Canada–Australia",
+   "kind": "airline",
+   "difficulty": 1,
+   "answers": [
+    {
+     "id": "qf",
+     "name": "Qantas",
+     "aliases": [
+      "qf",
+      "qantas airways"
+     ],
+     "p": 0.4
+    },
+    {
+     "id": "ua",
+     "name": "United Airlines",
+     "aliases": [
+      "united",
+      "ua"
+     ],
+     "p": 0.18
+    },
+    {
+     "id": "dl",
+     "name": "Delta Air Lines",
+     "aliases": [
+      "delta",
+      "dl",
+      "delta airlines"
+     ],
+     "p": 0.14
+    },
+    {
+     "id": "aa",
+     "name": "American Airlines",
+     "aliases": [
+      "american",
+      "aa"
+     ],
+     "p": 0.1
+    },
+    {
+     "id": "ac",
+     "name": "Air Canada",
+     "aliases": [
+      "ac"
+     ],
+     "p": 0.1
+    },
+    {
+     "id": "ha",
+     "name": "Hawaiian Airlines",
+     "aliases": [
+      "hawaiian",
+      "ha"
+     ],
+     "p": 0.08
+    }
+   ],
+   "review": "As of 2025–26. Jetstar ended its Honolulu flights in Oct 2025; Virgin Australia stopped flying to LA in 2020. LATAM (from Chile) and one-stop carriers (Air NZ, Fiji Airways) are not accepted."
+  },
+  {
+   "id": "routes-us-new-zealand-airlines",
+   "text": "Name an airline flying nonstop US–New Zealand",
+   "kind": "airline",
+   "difficulty": 2,
+   "answers": [
+    {
+     "id": "nz",
+     "name": "Air New Zealand",
+     "aliases": [
+      "air nz",
+      "airnz",
+      "nz"
+     ],
+     "p": 0.45
+    },
+    {
+     "id": "ua",
+     "name": "United Airlines",
+     "aliases": [
+      "united",
+      "ua"
+     ],
+     "p": 0.15
+    },
+    {
+     "id": "aa",
+     "name": "American Airlines",
+     "aliases": [
+      "american",
+      "aa"
+     ],
+     "p": 0.12
+    },
+    {
+     "id": "dl",
+     "name": "Delta Air Lines",
+     "aliases": [
+      "delta",
+      "dl",
+      "delta airlines"
+     ],
+     "p": 0.1
+    },
+    {
+     "id": "qf",
+     "name": "Qantas",
+     "aliases": [
+      "qf",
+      "qantas airways"
+     ],
+     "p": 0.1
+    },
+    {
+     "id": "ha",
+     "name": "Hawaiian Airlines",
+     "aliases": [
+      "hawaiian",
+      "ha"
+     ],
+     "p": 0.08
+    }
+   ],
+   "review": "As of 2025. Qantas via its New York JFK–Auckland flight; Hawaiian via Honolulu–Auckland. Several US-carrier routes are seasonal (northern winter)."
+  },
+  {
+   "id": "routes-europe-japan-airlines",
+   "text": "Name an airline flying nonstop between Europe and Japan",
+   "kind": "airline",
+   "difficulty": 1,
+   "answers": [
+    {
+     "id": "jl",
+     "name": "Japan Airlines",
+     "aliases": [
+      "jal",
+      "jl",
+      "japan air lines"
+     ],
+     "p": 0.1791
+    },
+    {
+     "id": "nh",
+     "name": "All Nippon Airways",
+     "aliases": [
+      "ana",
+      "nh",
+      "all nippon"
+     ],
+     "p": 0.1592
+    },
+    {
+     "id": "lh",
+     "name": "Lufthansa",
+     "aliases": [
+      "lh",
+      "deutsche lufthansa"
+     ],
+     "p": 0.1393
+    },
+    {
+     "id": "af",
+     "name": "Air France",
+     "aliases": [
+      "af"
+     ],
+     "p": 0.1194
+    },
+    {
+     "id": "ba",
+     "name": "British Airways",
+     "aliases": [
+      "ba",
+      "british",
+      "speedbird"
+     ],
+     "p": 0.1194
+    },
+    {
+     "id": "kl",
+     "name": "KLM",
+     "aliases": [
+      "kl",
+      "klm royal dutch airlines",
+      "royal dutch airlines"
+     ],
+     "p": 0.0796
+    },
+    {
+     "id": "ay",
+     "name": "Finnair",
+     "aliases": [
+      "ay"
+     ],
+     "p": 0.0597
+    },
+    {
+     "id": "tk",
+     "name": "Turkish Airlines",
+     "aliases": [
+      "turkish",
+      "tk",
+      "thy"
+     ],
+     "p": 0.0398
+    },
+    {
+     "id": "lx",
+     "name": "Swiss International Air Lines",
+     "aliases": [
+      "swiss",
+      "lx",
+      "swiss air lines"
+     ],
+     "p": 0.0299
+    },
+    {
+     "id": "os",
+     "name": "Austrian Airlines",
+     "aliases": [
+      "austrian",
+      "os"
+     ],
+     "p": 0.0149
+    },
+    {
+     "id": "az",
+     "name": "ITA Airways",
+     "aliases": [
+      "ita",
+      "az"
+     ],
+     "p": 0.0149
+    },
+    {
+     "id": "lo",
+     "name": "LOT Polish Airlines",
+     "aliases": [
+      "lot",
+      "lo",
+      "lot polish"
+     ],
+     "p": 0.0149
+    },
+    {
+     "id": "sk",
+     "name": "SAS",
+     "aliases": [
+      "scandinavian airlines",
+      "sk",
+      "scandinavian airlines system"
+     ],
+     "p": 0.0149
+    },
+    {
+     "id": "ib",
+     "name": "Iberia",
+     "aliases": [
+      "ib"
+     ],
+     "p": 0.0149
+    }
+   ],
+   "review": "As of 2025. Iberia resumed Madrid–Narita in Oct 2024. Turkish Airlines (Istanbul) accepted. Aeroflot no longer serves Japan; Virgin Atlantic left Tokyo in 2015."
+  },
+  {
+   "id": "routes-tahiti-airlines",
+   "text": "Name an airline flying to Tahiti (Papeete)",
+   "kind": "airline",
+   "difficulty": 2,
+   "answers": [
+    {
+     "id": "tn",
+     "name": "Air Tahiti Nui",
+     "aliases": [
+      "tn",
+      "airtahitinui"
+     ],
+     "p": 0.396
+    },
+    {
+     "id": "af",
+     "name": "Air France",
+     "aliases": [
+      "af"
+     ],
+     "p": 0.198
+    },
+    {
+     "id": "ua",
+     "name": "United Airlines",
+     "aliases": [
+      "united",
+      "ua"
+     ],
+     "p": 0.099
+    },
+    {
+     "id": "dl",
+     "name": "Delta Air Lines",
+     "aliases": [
+      "delta",
+      "dl",
+      "delta airlines"
+     ],
+     "p": 0.0594
+    },
+    {
+     "id": "bf",
+     "name": "French bee",
+     "aliases": [
+      "frenchbee",
+      "bf",
+      "french blue"
+     ],
+     "p": 0.0594
+    },
+    {
+     "id": "ha",
+     "name": "Hawaiian Airlines",
+     "aliases": [
+      "hawaiian",
+      "ha"
+     ],
+     "p": 0.0594
+    },
+    {
+     "id": "nz",
+     "name": "Air New Zealand",
+     "aliases": [
+      "air nz",
+      "airnz",
+      "nz"
+     ],
+     "p": 0.0594
+    },
+    {
+     "id": "la",
+     "name": "LATAM",
+     "aliases": [
+      "latam airlines",
+      "lan",
+      "lan chile",
+      "la"
+     ],
+     "p": 0.0297
+    },
+    {
+     "id": "vt",
+     "name": "Air Tahiti",
+     "aliases": [
+      "vt"
+     ],
+     "p": 0.0198
+    },
+    {
+     "id": "sb",
+     "name": "Aircalin",
+     "aliases": [
+      "air calin",
+      "air caledonie international",
+      "sb"
+     ],
+     "p": 0.0099
+    },
+    {
+     "id": "gz",
+     "name": "Air Rarotonga",
+     "aliases": [
+      "gz"
+     ],
+     "p": 0.0099
+    }
+   ],
+   "review": "As of 2025. LATAM via Santiago–Easter Island–Papeete; Air Tahiti (domestic network plus Papeete–Rarotonga) and Air Rarotonga (Rarotonga–Papeete). Please verify Delta (LAX–Papeete) and Aircalin (Nouméa–Papeete) still operate."
+  },
+  {
+   "id": "routes-germany-us-airlines",
+   "text": "Name an airline flying nonstop between Germany and the US",
+   "kind": "airline",
+   "difficulty": 2,
+   "answers": [
+    {
+     "id": "lh",
+     "name": "Lufthansa",
+     "aliases": [
+      "lh",
+      "deutsche lufthansa"
+     ],
+     "p": 0.45
+    },
+    {
+     "id": "ua",
+     "name": "United Airlines",
+     "aliases": [
+      "united",
+      "ua"
+     ],
+     "p": 0.15
+    },
+    {
+     "id": "dl",
+     "name": "Delta Air Lines",
+     "aliases": [
+      "delta",
+      "dl",
+      "delta airlines"
+     ],
+     "p": 0.12
+    },
+    {
+     "id": "aa",
+     "name": "American Airlines",
+     "aliases": [
+      "american",
+      "aa"
+     ],
+     "p": 0.1
+    },
+    {
+     "id": "de",
+     "name": "Condor",
+     "aliases": [
+      "de",
+      "condor flugdienst"
+     ],
+     "p": 0.1
+    },
+    {
+     "id": "4y",
+     "name": "Discover Airlines",
+     "aliases": [
+      "discover",
+      "eurowings discover",
+      "4y"
+     ],
+     "p": 0.04
+    },
+    {
+     "id": "sq",
+     "name": "Singapore Airlines",
+     "aliases": [
+      "singapore",
+      "sq",
+      "sia"
+     ],
+     "p": 0.04
+    }
+   ],
+   "review": "As of 2025. Singapore Airlines via its Frankfurt–New York JFK fifth-freedom flight. Discover = ex-Eurowings Discover."
+  },
+  {
+   "id": "routes-france-us-airlines",
+   "text": "Name an airline flying nonstop between France and the US",
+   "kind": "airline",
+   "difficulty": 2,
+   "answers": [
+    {
+     "id": "af",
+     "name": "Air France",
+     "aliases": [
+      "af"
+     ],
+     "p": 0.45
+    },
+    {
+     "id": "dl",
+     "name": "Delta Air Lines",
+     "aliases": [
+      "delta",
+      "dl",
+      "delta airlines"
+     ],
+     "p": 0.15
+    },
+    {
+     "id": "ua",
+     "name": "United Airlines",
+     "aliases": [
+      "united",
+      "ua"
+     ],
+     "p": 0.1
+    },
+    {
+     "id": "aa",
+     "name": "American Airlines",
+     "aliases": [
+      "american",
+      "aa"
+     ],
+     "p": 0.09
+    },
+    {
+     "id": "b6",
+     "name": "JetBlue",
+     "aliases": [
+      "jetblue airways",
+      "jet blue",
+      "b6"
+     ],
+     "p": 0.07
+    },
+    {
+     "id": "b0",
+     "name": "La Compagnie",
+     "aliases": [
+      "lacompagnie",
+      "b0"
+     ],
+     "p": 0.05
+    },
+    {
+     "id": "bf",
+     "name": "French bee",
+     "aliases": [
+      "frenchbee",
+      "bf",
+      "french blue"
+     ],
+     "p": 0.05
+    },
+    {
+     "id": "tn",
+     "name": "Air Tahiti Nui",
+     "aliases": [
+      "tn",
+      "airtahitinui"
+     ],
+     "p": 0.04
+    }
+   ],
+   "review": "As of 2025. La Compagnie (Orly/Nice–Newark), French bee (Orly–San Francisco etc.), Air Tahiti Nui (Paris–Los Angeles leg of its Papeete service). Norse's 2023 Paris flights ended."
+  },
+  {
+   "id": "routes-brazil-us-airlines",
+   "text": "Name an airline flying nonstop between Brazil and the US",
+   "kind": "airline",
+   "difficulty": 2,
+   "answers": [
+    {
+     "id": "latam",
+     "name": "LATAM",
+     "aliases": [
+      "latam airlines",
+      "latam brasil",
+      "tam",
+      "jj",
+      "la"
+     ],
+     "p": 0.3
+    },
+    {
+     "id": "aa",
+     "name": "American Airlines",
+     "aliases": [
+      "american",
+      "aa"
+     ],
+     "p": 0.2
+    },
+    {
+     "id": "ua",
+     "name": "United Airlines",
+     "aliases": [
+      "united",
+      "ua"
+     ],
+     "p": 0.12
+    },
+    {
+     "id": "dl",
+     "name": "Delta Air Lines",
+     "aliases": [
+      "delta",
+      "dl",
+      "delta airlines"
+     ],
+     "p": 0.12
+    },
+    {
+     "id": "azul",
+     "name": "Azul",
+     "aliases": [
+      "azul brazilian airlines",
+      "azul linhas aereas",
+      "ad"
+     ],
+     "p": 0.13
+    },
+    {
+     "id": "gol",
+     "name": "GOL",
+     "aliases": [
+      "gol linhas aereas",
+      "g3"
+     ],
+     "p": 0.13
+    }
+   ],
+   "review": "As of 2025. TAM (now LATAM Brasil) is aliased to LATAM."
+  },
+  {
+   "id": "routes-taiwan-north-america-airlines",
+   "text": "Name an airline flying nonstop Taiwan–US/Canada",
+   "kind": "airline",
+   "difficulty": 2,
+   "answers": [
+    {
+     "id": "br",
+     "name": "EVA Air",
+     "aliases": [
+      "eva",
+      "br",
+      "evaair"
+     ],
+     "p": 0.35
+    },
+    {
+     "id": "ci",
+     "name": "China Airlines",
+     "aliases": [
+      "ci",
+      "china air"
+     ],
+     "p": 0.25
+    },
+    {
+     "id": "jx",
+     "name": "Starlux Airlines",
+     "aliases": [
+      "starlux",
+      "jx"
+     ],
+     "p": 0.15
+    },
+    {
+     "id": "ua",
+     "name": "United Airlines",
+     "aliases": [
+      "united",
+      "ua"
+     ],
+     "p": 0.12
+    },
+    {
+     "id": "dl",
+     "name": "Delta Air Lines",
+     "aliases": [
+      "delta",
+      "dl",
+      "delta airlines"
+     ],
+     "p": 0.08
+    },
+    {
+     "id": "ac",
+     "name": "Air Canada",
+     "aliases": [
+      "ac"
+     ],
+     "p": 0.05
+    }
+   ],
+   "review": "As of 2025: EVA, China Airlines, Starlux, United (SFO–Taipei), Delta (Seattle–Taipei from June 2024). Air Canada Vancouver–Taipei included but should be verified."
+  },
+  {
+   "id": "routes-tokyo-sapporo-airlines",
+   "text": "Name an airline flying Tokyo–Sapporo (New Chitose)",
+   "kind": "airline",
+   "difficulty": 3,
+   "answers": [
+    {
+     "id": "jl",
+     "name": "Japan Airlines",
+     "aliases": [
+      "jal",
+      "jl",
+      "japan air lines"
+     ],
+     "p": 0.3
+    },
+    {
+     "id": "nh",
+     "name": "All Nippon Airways",
+     "aliases": [
+      "ana",
+      "nh",
+      "all nippon"
+     ],
+     "p": 0.3
+    },
+    {
+     "id": "hd",
+     "name": "Air Do",
+     "aliases": [
+      "airdo",
+      "hd",
+      "hokkaido international airlines"
+     ],
+     "p": 0.1
+    },
+    {
+     "id": "bc",
+     "name": "Skymark Airlines",
+     "aliases": [
+      "skymark",
+      "bc"
+     ],
+     "p": 0.1
+    },
+    {
+     "id": "mm",
+     "name": "Peach Aviation",
+     "aliases": [
+      "peach",
+      "mm"
+     ],
+     "p": 0.09
+    },
+    {
+     "id": "gk",
+     "name": "Jetstar Japan",
+     "aliases": [
+      "jetstar",
+      "gk"
+     ],
+     "p": 0.08
+    },
+    {
+     "id": "ij",
+     "name": "Spring Japan",
+     "aliases": [
+      "spring airlines japan",
+      "spring",
+      "ij"
+     ],
+     "p": 0.03
+    }
+   ],
+   "review": "World's #2 busiest route in 2024 (OAG). Haneda: JAL, ANA, Air Do, Skymark; Narita: Peach, Jetstar Japan, Spring Japan (plus some JAL)."
+  },
+  {
+   "id": "routes-seoul-jeju-airlines",
+   "text": "Name an airline flying Seoul Gimpo–Jeju",
+   "kind": "airline",
+   "difficulty": 3,
+   "answers": [
+    {
+     "id": "ke",
+     "name": "Korean Air",
+     "aliases": [
+      "korean",
+      "ke",
+      "korean air lines"
+     ],
+     "p": 0.25
+    },
+    {
+     "id": "7c",
+     "name": "Jeju Air",
+     "aliases": [
+      "7c"
+     ],
+     "p": 0.2
+    },
+    {
+     "id": "oz",
+     "name": "Asiana Airlines",
+     "aliases": [
+      "asiana",
+      "oz"
+     ],
+     "p": 0.18
+    },
+    {
+     "id": "lj",
+     "name": "Jin Air",
+     "aliases": [
+      "lj"
+     ],
+     "p": 0.12
+    },
+    {
+     "id": "tw",
+     "name": "T'way Air",
+     "aliases": [
+      "tway",
+      "t way",
+      "tw"
+     ],
+     "p": 0.1
+    },
+    {
+     "id": "bx",
+     "name": "Air Busan",
+     "aliases": [
+      "bx"
+     ],
+     "p": 0.08
+    },
+    {
+     "id": "ze",
+     "name": "Eastar Jet",
+     "aliases": [
+      "eastar",
+      "ze"
+     ],
+     "p": 0.07
+    }
+   ],
+   "review": "World's busiest route (OAG 2024 and 2025); OAG says seven carriers fly it. Air Seoul and Parata Air not included — verify."
+  },
+  {
+   "id": "routes-hong-kong-taipei-airlines",
+   "text": "Name an airline flying Hong Kong–Taipei nonstop",
+   "kind": "airline",
+   "difficulty": 3,
+   "answers": [
+    {
+     "id": "cx",
+     "name": "Cathay Pacific",
+     "aliases": [
+      "cathay",
+      "cx"
+     ],
+     "p": 0.35
+    },
+    {
+     "id": "br",
+     "name": "EVA Air",
+     "aliases": [
+      "eva",
+      "br",
+      "evaair"
+     ],
+     "p": 0.18
+    },
+    {
+     "id": "ci",
+     "name": "China Airlines",
+     "aliases": [
+      "ci",
+      "china air"
+     ],
+     "p": 0.18
+    },
+    {
+     "id": "uo",
+     "name": "HK Express",
+     "aliases": [
+      "hkexpress",
+      "hong kong express",
+      "uo"
+     ],
+     "p": 0.09
+    },
+    {
+     "id": "jx",
+     "name": "Starlux Airlines",
+     "aliases": [
+      "starlux",
+      "jx"
+     ],
+     "p": 0.08
+    },
+    {
+     "id": "hx",
+     "name": "Hong Kong Airlines",
+     "aliases": [
+      "hx"
+     ],
+     "p": 0.07
+    },
+    {
+     "id": "hb",
+     "name": "Greater Bay Airlines",
+     "aliases": [
+      "greater bay",
+      "hb"
+     ],
+     "p": 0.05
+    }
+   ],
+   "review": "World's busiest international route in 2024 (OAG). Some aggregators also list China Eastern/Singapore/Xiamen (probably codeshares) — excluded; verify."
+  },
+  {
+   "id": "routes-a380-heathrow-airlines",
+   "text": "Name an airline flying the Airbus A380 into Heathrow",
+   "kind": "airline",
+   "difficulty": 1,
+   "answers": [
+    {
+     "id": "ek",
+     "name": "Emirates",
+     "aliases": [
+      "ek",
+      "fly emirates"
+     ],
+     "p": 0.35
+    },
+    {
+     "id": "ba",
+     "name": "British Airways",
+     "aliases": [
+      "ba",
+      "british",
+      "speedbird"
+     ],
+     "p": 0.3
+    },
+    {
+     "id": "qf",
+     "name": "Qantas",
+     "aliases": [
+      "qf",
+      "qantas airways"
+     ],
+     "p": 0.12
+    },
+    {
+     "id": "sq",
+     "name": "Singapore Airlines",
+     "aliases": [
+      "singapore",
+      "sq",
+      "sia"
+     ],
+     "p": 0.1
+    },
+    {
+     "id": "qr",
+     "name": "Qatar Airways",
+     "aliases": [
+      "qatar",
+      "qr"
+     ],
+     "p": 0.08
+    },
+    {
+     "id": "ey",
+     "name": "Etihad Airways",
+     "aliases": [
+      "etihad",
+      "ey"
+     ],
+     "p": 0.05
+    }
+   ],
+   "review": "As of 2025 (aircraft assignments can change by season). Former Heathrow A380 operators (Malaysia, Thai, Korean, Lufthansa specials) not accepted."
+  },
+  {
+   "id": "routes-gulf-airlines-uk",
+   "text": "Name a Gulf (GCC) airline flying to the UK",
+   "kind": "airline",
+   "difficulty": 1,
+   "answers": [
+    {
+     "id": "ek",
+     "name": "Emirates",
+     "aliases": [
+      "ek",
+      "fly emirates"
+     ],
+     "p": 0.4
+    },
+    {
+     "id": "qr",
+     "name": "Qatar Airways",
+     "aliases": [
+      "qatar",
+      "qr"
+     ],
+     "p": 0.25
+    },
+    {
+     "id": "ey",
+     "name": "Etihad Airways",
+     "aliases": [
+      "etihad",
+      "ey"
+     ],
+     "p": 0.18
+    },
+    {
+     "id": "sv",
+     "name": "Saudia",
+     "aliases": [
+      "saudi arabian airlines",
+      "saudi airlines",
+      "saudi",
+      "sv"
+     ],
+     "p": 0.05
+    },
+    {
+     "id": "gf",
+     "name": "Gulf Air",
+     "aliases": [
+      "gf"
+     ],
+     "p": 0.05
+    },
+    {
+     "id": "wy",
+     "name": "Oman Air",
+     "aliases": [
+      "wy"
+     ],
+     "p": 0.03
+    },
+    {
+     "id": "ku",
+     "name": "Kuwait Airways",
+     "aliases": [
+      "kuwait",
+      "ku"
+     ],
+     "p": 0.02
+    },
+    {
+     "id": "rx",
+     "name": "Riyadh Air",
+     "aliases": [
+      "rx"
+     ],
+     "p": 0.02
+    }
+   ],
+   "review": "As of 2026. Riyadh Air ran staff/invite flights to Heathrow from Oct 2025 and public flights from June 2026. flydubai, Air Arabia and flynas don't serve the UK (verify)."
+  },
+  {
+   "id": "routes-transatlantic-jv-airlines",
+   "text": "Name an airline in a transatlantic joint venture",
+   "kind": "airline",
+   "difficulty": 1,
+   "answers": [
+    {
+     "id": "ba",
+     "name": "British Airways",
+     "aliases": [
+      "ba",
+      "british",
+      "speedbird"
+     ],
+     "p": 0.1499
+    },
+    {
+     "id": "dl",
+     "name": "Delta Air Lines",
+     "aliases": [
+      "delta",
+      "dl",
+      "delta airlines"
+     ],
+     "p": 0.1399
+    },
+    {
+     "id": "aa",
+     "name": "American Airlines",
+     "aliases": [
+      "american",
+      "aa"
+     ],
+     "p": 0.1199
+    },
+    {
+     "id": "af",
+     "name": "Air France",
+     "aliases": [
+      "af"
+     ],
+     "p": 0.0999
+    },
+    {
+     "id": "ua",
+     "name": "United Airlines",
+     "aliases": [
+      "united",
+      "ua"
+     ],
+     "p": 0.0999
+    },
+    {
+     "id": "lh",
+     "name": "Lufthansa",
+     "aliases": [
+      "lh",
+      "deutsche lufthansa"
+     ],
+     "p": 0.0999
+    },
+    {
+     "id": "vs",
+     "name": "Virgin Atlantic",
+     "aliases": [
+      "virgin",
+      "vs",
+      "virgin atlantic airways"
+     ],
+     "p": 0.0799
+    },
+    {
+     "id": "kl",
+     "name": "KLM",
+     "aliases": [
+      "kl",
+      "klm royal dutch airlines",
+      "royal dutch airlines"
+     ],
+     "p": 0.0699
+    },
+    {
+     "id": "ac",
+     "name": "Air Canada",
+     "aliases": [
+      "ac"
+     ],
+     "p": 0.05
+    },
+    {
+     "id": "ib",
+     "name": "Iberia",
+     "aliases": [
+      "ib"
+     ],
+     "p": 0.03
+    },
+    {
+     "id": "ei",
+     "name": "Aer Lingus",
+     "aliases": [
+      "ei"
+     ],
+     "p": 0.02
+    },
+    {
+     "id": "ay",
+     "name": "Finnair",
+     "aliases": [
+      "ay"
+     ],
+     "p": 0.015
+    },
+    {
+     "id": "lx",
+     "name": "Swiss International Air Lines",
+     "aliases": [
+      "swiss",
+      "lx",
+      "swiss air lines"
+     ],
+     "p": 0.01
+    },
+    {
+     "id": "os",
+     "name": "Austrian Airlines",
+     "aliases": [
+      "austrian",
+      "os"
+     ],
+     "p": 0.006
+    },
+    {
+     "id": "sn",
+     "name": "Brussels Airlines",
+     "aliases": [
+      "brussels",
+      "sn"
+     ],
+     "p": 0.005
+    },
+    {
+     "id": "az",
+     "name": "ITA Airways",
+     "aliases": [
+      "ita",
+      "az",
+      "alitalia"
+     ],
+     "p": 0.003
+    },
+    {
+     "id": "ew",
+     "name": "Eurowings",
+     "aliases": [
+      "ew"
+     ],
+     "p": 0.002
+    }
+   ],
+   "review": "Atlantic Joint Business (American, BA, Iberia, Finnair, Aer Lingus); Delta–Air France-KLM–Virgin Atlantic JV; A++ (United, Air Canada, Lufthansa, Swiss, Austrian, Brussels, Eurowings). ITA accepted (ex-Delta JV, now joining A++; Alitalia aliased). SAS (SkyTeam since 2024) not included — verify."
+  },
+  {
+   "id": "routes-transpacific-jv-airlines",
+   "text": "Name a non-US airline in a transpacific JV with a US one",
+   "kind": "airline",
+   "difficulty": 2,
+   "answers": [
+    {
+     "id": "jl",
+     "name": "Japan Airlines",
+     "aliases": [
+      "jal",
+      "jl",
+      "japan air lines"
+     ],
+     "p": 0.25
+    },
+    {
+     "id": "nh",
+     "name": "All Nippon Airways",
+     "aliases": [
+      "ana",
+      "nh",
+      "all nippon"
+     ],
+     "p": 0.22
+    },
+    {
+     "id": "ke",
+     "name": "Korean Air",
+     "aliases": [
+      "korean",
+      "ke",
+      "korean air lines"
+     ],
+     "p": 0.18
+    },
+    {
+     "id": "qf",
+     "name": "Qantas",
+     "aliases": [
+      "qf",
+      "qantas airways"
+     ],
+     "p": 0.18
+    },
+    {
+     "id": "nz",
+     "name": "Air New Zealand",
+     "aliases": [
+      "air nz",
+      "airnz",
+      "nz"
+     ],
+     "p": 0.09
+    },
+    {
+     "id": "va",
+     "name": "Virgin Australia",
+     "aliases": [
+      "va",
+      "virgin blue"
+     ],
+     "p": 0.08
+    }
+   ],
+   "review": "JAL–American, ANA–United, Korean Air–Delta, Qantas–American, Air NZ–United, Virgin Australia–Delta. Verify Virgin Australia–Delta JV approval status."
+  },
+  {
+   "id": "routes-honolulu-foreign-airlines",
+   "text": "Name a non-US airline flying to Honolulu",
+   "kind": "airline",
+   "difficulty": 2,
+   "answers": [
+    {
+     "id": "jl",
+     "name": "Japan Airlines",
+     "aliases": [
+      "jal",
+      "jl",
+      "japan air lines"
+     ],
+     "p": 0.18
+    },
+    {
+     "id": "nh",
+     "name": "All Nippon Airways",
+     "aliases": [
+      "ana",
+      "nh",
+      "all nippon"
+     ],
+     "p": 0.15
+    },
+    {
+     "id": "ac",
+     "name": "Air Canada",
+     "aliases": [
+      "ac"
+     ],
+     "p": 0.12
+    },
+    {
+     "id": "ws",
+     "name": "WestJet",
+     "aliases": [
+      "ws"
+     ],
+     "p": 0.1
+    },
+    {
+     "id": "qf",
+     "name": "Qantas",
+     "aliases": [
+      "qf",
+      "qantas airways"
+     ],
+     "p": 0.1
+    },
+    {
+     "id": "ke",
+     "name": "Korean Air",
+     "aliases": [
+      "korean",
+      "ke",
+      "korean air lines"
+     ],
+     "p": 0.08
+    },
+    {
+     "id": "nz",
+     "name": "Air New Zealand",
+     "aliases": [
+      "air nz",
+      "airnz",
+      "nz"
+     ],
+     "p": 0.07
+    },
+    {
+     "id": "zg",
+     "name": "Zipair",
+     "aliases": [
+      "zipair tokyo",
+      "zg"
+     ],
+     "p": 0.04
+    },
+    {
+     "id": "oz",
+     "name": "Asiana Airlines",
+     "aliases": [
+      "asiana",
+      "oz"
+     ],
+     "p": 0.04
+    },
+    {
+     "id": "pr",
+     "name": "Philippine Airlines",
+     "aliases": [
+      "pal",
+      "pr"
+     ],
+     "p": 0.04
+    },
+    {
+     "id": "fj",
+     "name": "Fiji Airways",
+     "aliases": [
+      "fj",
+      "air pacific"
+     ],
+     "p": 0.04
+    },
+    {
+     "id": "yp",
+     "name": "Air Premia",
+     "aliases": [
+      "yp"
+     ],
+     "p": 0.02
+    },
+    {
+     "id": "ci",
+     "name": "China Airlines",
+     "aliases": [
+      "ci",
+      "china air"
+     ],
+     "p": 0.02
+    }
+   ],
+   "review": "As of 2025–26. Jetstar left Hawaii in Oct 2025. Jin Air (Incheon–Honolulu from 2015) not confirmed for 2025 — excluded; China Airlines (Taipei–Honolulu) included but unverified."
+  },
+  {
+   "id": "routes-emirates-us-cities",
+   "text": "Name a US city Emirates flies to",
+   "kind": "city",
+   "difficulty": 1,
+   "answers": [
+    {
+     "id": "nyc",
+     "name": "New York",
+     "aliases": [
+      "new york city",
+      "nyc",
+      "jfk",
+      "john f kennedy",
+      "kennedy"
+     ],
+     "p": 0.25
+    },
+    {
+     "id": "lax",
+     "name": "Los Angeles",
+     "aliases": [
+      "la",
+      "lax"
+     ],
+     "p": 0.15
+    },
+    {
+     "id": "chi",
+     "name": "Chicago",
+     "aliases": [
+      "ord",
+      "ohare",
+      "chicago ohare"
+     ],
+     "p": 0.08
+    },
+    {
+     "id": "sfo",
+     "name": "San Francisco",
+     "aliases": [
+      "sf",
+      "sfo",
+      "san fran"
+     ],
+     "p": 0.07
+    },
+    {
+     "id": "mia",
+     "name": "Miami",
+     "aliases": [
+      "mia"
+     ],
+     "p": 0.07
+    },
+    {
+     "id": "bos",
+     "name": "Boston",
+     "aliases": [
+      "bos",
+      "logan"
+     ],
+     "p": 0.06
+    },
+    {
+     "id": "was",
+     "name": "Washington",
+     "aliases": [
+      "washington dc",
+      "dc",
+      "iad",
+      "dulles",
+      "washington dulles"
+     ],
+     "p": 0.06
+    },
+    {
+     "id": "iah",
+     "name": "Houston",
+     "aliases": [
+      "iah",
+      "houston intercontinental"
+     ],
+     "p": 0.06
+    },
+    {
+     "id": "dfw",
+     "name": "Dallas",
+     "aliases": [
+      "dfw",
+      "dallas fort worth",
+      "fort worth"
+     ],
+     "p": 0.06
+    },
+    {
+     "id": "sea",
+     "name": "Seattle",
+     "aliases": [
+      "sea",
+      "seattle tacoma",
+      "seatac"
+     ],
+     "p": 0.05
+    },
+    {
+     "id": "mco",
+     "name": "Orlando",
+     "aliases": [
+      "mco"
+     ],
+     "p": 0.05
+    },
+    {
+     "id": "ewr",
+     "name": "Newark",
+     "aliases": [
+      "ewr",
+      "newark liberty"
+     ],
+     "p": 0.04
+    }
+   ],
+   "review": "Emirates' 12 US gateways as of 2025–26 (JFK incl. via Milan; Newark via Athens). Atlanta, Fort Lauderdale, Philadelphia not served."
+  },
+  {
+   "id": "routes-emirates-uk-cities",
+   "text": "Name a UK city Emirates flies to",
+   "kind": "city",
+   "difficulty": 1,
+   "answers": [
+    {
+     "id": "lon",
+     "name": "London",
+     "aliases": [
+      "heathrow",
+      "lhr",
+      "gatwick",
+      "lgw",
+      "stansted",
+      "stn"
+     ],
+     "p": 0.55
+    },
+    {
+     "id": "man",
+     "name": "Manchester",
+     "aliases": [
+      "man"
+     ],
+     "p": 0.18
+    },
+    {
+     "id": "bhx",
+     "name": "Birmingham",
+     "aliases": [
+      "bhx"
+     ],
+     "p": 0.09
+    },
+    {
+     "id": "gla",
+     "name": "Glasgow",
+     "aliases": [
+      "gla"
+     ],
+     "p": 0.08
+    },
+    {
+     "id": "edi",
+     "name": "Edinburgh",
+     "aliases": [
+      "edi"
+     ],
+     "p": 0.06
+    },
+    {
+     "id": "ncl",
+     "name": "Newcastle",
+     "aliases": [
+      "ncl",
+      "newcastle upon tyne"
+     ],
+     "p": 0.04
+    }
+   ],
+   "review": "As of 2025: London (Heathrow, Gatwick, Stansted), Manchester, Birmingham, Newcastle, Glasgow, Edinburgh (resumed Nov 2024). Bristol, Belfast, Cardiff not served."
+  },
+  {
+   "id": "routes-emirates-australasia-cities",
+   "text": "Name an Australian or NZ city Emirates flies to",
+   "kind": "city",
+   "difficulty": 1,
+   "answers": [
+    {
+     "id": "syd",
+     "name": "Sydney",
+     "aliases": [
+      "syd"
+     ],
+     "p": 0.3
+    },
+    {
+     "id": "mel",
+     "name": "Melbourne",
+     "aliases": [
+      "mel"
+     ],
+     "p": 0.22
+    },
+    {
+     "id": "bne",
+     "name": "Brisbane",
+     "aliases": [
+      "bne"
+     ],
+     "p": 0.12
+    },
+    {
+     "id": "per",
+     "name": "Perth",
+     "aliases": [
+      "per"
+     ],
+     "p": 0.12
+    },
+    {
+     "id": "akl",
+     "name": "Auckland",
+     "aliases": [
+      "akl"
+     ],
+     "p": 0.12
+    },
+    {
+     "id": "adl",
+     "name": "Adelaide",
+     "aliases": [
+      "adl"
+     ],
+     "p": 0.07
+    },
+    {
+     "id": "chc",
+     "name": "Christchurch",
+     "aliases": [
+      "chc"
+     ],
+     "p": 0.05
+    }
+   ],
+   "review": "As of 2025; Christchurch via Sydney (EK412/413). Canberra, Gold Coast, Darwin, Wellington not served."
+  },
+  {
+   "id": "routes-qatar-us-cities",
+   "text": "Name a US city Qatar Airways flies to",
+   "kind": "city",
+   "difficulty": 1,
+   "answers": [
+    {
+     "id": "nyc",
+     "name": "New York",
+     "aliases": [
+      "new york city",
+      "nyc",
+      "jfk",
+      "john f kennedy",
+      "kennedy"
+     ],
+     "p": 0.2551
+    },
+    {
+     "id": "lax",
+     "name": "Los Angeles",
+     "aliases": [
+      "la",
+      "lax"
+     ],
+     "p": 0.1224
+    },
+    {
+     "id": "chi",
+     "name": "Chicago",
+     "aliases": [
+      "ord",
+      "ohare",
+      "chicago ohare"
+     ],
+     "p": 0.102
+    },
+    {
+     "id": "was",
+     "name": "Washington",
+     "aliases": [
+      "washington dc",
+      "dc",
+      "iad",
+      "dulles",
+      "washington dulles"
+     ],
+     "p": 0.0816
+    },
+    {
+     "id": "iah",
+     "name": "Houston",
+     "aliases": [
+      "iah",
+      "houston intercontinental"
+     ],
+     "p": 0.0714
+    },
+    {
+     "id": "dfw",
+     "name": "Dallas",
+     "aliases": [
+      "dfw",
+      "dallas fort worth",
+      "fort worth"
+     ],
+     "p": 0.0714
+    },
+    {
+     "id": "mia",
+     "name": "Miami",
+     "aliases": [
+      "mia"
+     ],
+     "p": 0.0714
+    },
+    {
+     "id": "bos",
+     "name": "Boston",
+     "aliases": [
+      "bos",
+      "logan"
+     ],
+     "p": 0.0612
+    },
+    {
+     "id": "phl",
+     "name": "Philadelphia",
+     "aliases": [
+      "phl",
+      "philly"
+     ],
+     "p": 0.0612
+    },
+    {
+     "id": "sfo",
+     "name": "San Francisco",
+     "aliases": [
+      "sf",
+      "sfo",
+      "san fran"
+     ],
+     "p": 0.0612
+    },
+    {
+     "id": "sea",
+     "name": "Seattle",
+     "aliases": [
+      "sea",
+      "seattle tacoma",
+      "seatac"
+     ],
+     "p": 0.0408
+    }
+   ],
+   "review": "11 US cities per Qatar's 2025 network. Atlanta (served after 2021) is not in the 2025 list — excluded; verify."
+  },
+  {
+   "id": "routes-singapore-airlines-us-airports",
+   "text": "Name a US airport Singapore Airlines flies to",
+   "kind": "airport",
+   "difficulty": 1,
+   "answers": [
+    {
+     "id": "jfk",
+     "name": "New York JFK",
+     "aliases": [
+      "jfk",
+      "new york",
+      "john f kennedy",
+      "kennedy",
+      "nyc"
+     ],
+     "p": 0.3
+    },
+    {
+     "id": "lax",
+     "name": "Los Angeles International",
+     "aliases": [
+      "lax",
+      "los angeles",
+      "la"
+     ],
+     "p": 0.22
+    },
+    {
+     "id": "sfo",
+     "name": "San Francisco International",
+     "aliases": [
+      "sfo",
+      "san francisco",
+      "sf"
+     ],
+     "p": 0.18
+    },
+    {
+     "id": "ewr",
+     "name": "Newark Liberty",
+     "aliases": [
+      "ewr",
+      "newark"
+     ],
+     "p": 0.12
+    },
+    {
+     "id": "sea",
+     "name": "Seattle-Tacoma",
+     "aliases": [
+      "sea",
+      "seattle",
+      "seatac"
+     ],
+     "p": 0.1
+    },
+    {
+     "id": "iah",
+     "name": "Houston Intercontinental",
+     "aliases": [
+      "iah",
+      "houston",
+      "george bush intercontinental"
+     ],
+     "p": 0.08
+    }
+   ],
+   "review": "As of 2025: JFK (nonstop and via Frankfurt), Newark, LAX (nonstop and via Tokyo), SFO, Seattle, Houston (via Manchester)."
+  },
+  {
+   "id": "routes-air-nz-us-canada-cities",
+   "text": "Name a US or Canadian city Air New Zealand flies to",
+   "kind": "city",
+   "difficulty": 1,
+   "answers": [
+    {
+     "id": "lax",
+     "name": "Los Angeles",
+     "aliases": [
+      "la",
+      "lax"
+     ],
+     "p": 0.35
+    },
+    {
+     "id": "sfo",
+     "name": "San Francisco",
+     "aliases": [
+      "sf",
+      "sfo",
+      "san fran"
+     ],
+     "p": 0.2
+    },
+    {
+     "id": "yvr",
+     "name": "Vancouver",
+     "aliases": [
+      "yvr"
+     ],
+     "p": 0.12
+    },
+    {
+     "id": "hnl",
+     "name": "Honolulu",
+     "aliases": [
+      "hnl",
+      "oahu"
+     ],
+     "p": 0.1
+    },
+    {
+     "id": "iah",
+     "name": "Houston",
+     "aliases": [
+      "iah",
+      "houston intercontinental"
+     ],
+     "p": 0.1
+    },
+    {
+     "id": "nyc",
+     "name": "New York",
+     "aliases": [
+      "new york city",
+      "nyc",
+      "jfk",
+      "john f kennedy",
+      "kennedy"
+     ],
+     "p": 0.1
+    },
+    {
+     "id": "chi",
+     "name": "Chicago",
+     "aliases": [
+      "ord",
+      "ohare",
+      "chicago ohare"
+     ],
+     "p": 0.03
+    }
+   ],
+   "review": "As of 2025–26. Chicago O'Hare was suspended from 2024 (engine shortages) — accepted but verify whether it has resumed."
+  },
+  {
+   "id": "routes-air-nz-pacific-islands",
+   "text": "Name a Pacific island destination Air New Zealand serves",
+   "kind": "place",
+   "difficulty": 2,
+   "answers": [
+    {
+     "id": "fiji",
+     "name": "Fiji (Nadi)",
+     "aliases": [
+      "fiji",
+      "nadi",
+      "nan",
+      "viti levu"
+     ],
+     "p": 0.25
+    },
+    {
+     "id": "rar",
+     "name": "Rarotonga",
+     "aliases": [
+      "cook islands",
+      "rar"
+     ],
+     "p": 0.22
+    },
+    {
+     "id": "samoa",
+     "name": "Samoa (Apia)",
+     "aliases": [
+      "samoa",
+      "apia",
+      "apw",
+      "upolu"
+     ],
+     "p": 0.12
+    },
+    {
+     "id": "tonga",
+     "name": "Tonga (Nuku'alofa)",
+     "aliases": [
+      "tonga",
+      "nukualofa",
+      "tongatapu",
+      "tbu"
+     ],
+     "p": 0.1
+    },
+    {
+     "id": "tahiti",
+     "name": "Tahiti (Papeete)",
+     "aliases": [
+      "tahiti",
+      "papeete",
+      "ppt",
+      "french polynesia"
+     ],
+     "p": 0.1
+    },
+    {
+     "id": "hawaii",
+     "name": "Hawaii (Honolulu)",
+     "aliases": [
+      "hawaii",
+      "honolulu",
+      "hnl",
+      "oahu"
+     ],
+     "p": 0.1
+    },
+    {
+     "id": "noumea",
+     "name": "New Caledonia (Nouméa)",
+     "aliases": [
+      "new caledonia",
+      "noumea",
+      "nou"
+     ],
+     "p": 0.06
+    },
+    {
+     "id": "niue",
+     "name": "Niue",
+     "aliases": [
+      "iue"
+     ],
+     "p": 0.05
+    }
+   ],
+   "review": "Per Air NZ's 2025 'Where we fly': Rarotonga, Nadi, Niue, Apia, Nuku'alofa, Nouméa, Papeete, plus Honolulu. Port Vila (Vanuatu) and Norfolk Island not confirmed — excluded; verify."
+  },
+  {
+   "id": "routes-americas-australia-cities",
+   "text": "Name a city in the Americas with nonstops to Australia",
+   "kind": "city",
+   "difficulty": 1,
+   "answers": [
+    {
+     "id": "lax",
+     "name": "Los Angeles",
+     "aliases": [
+      "la",
+      "lax"
+     ],
+     "p": 0.4
+    },
+    {
+     "id": "sfo",
+     "name": "San Francisco",
+     "aliases": [
+      "sf",
+      "sfo",
+      "san fran"
+     ],
+     "p": 0.15
+    },
+    {
+     "id": "dfw",
+     "name": "Dallas",
+     "aliases": [
+      "dfw",
+      "dallas fort worth",
+      "fort worth"
+     ],
+     "p": 0.12
+    },
+    {
+     "id": "hnl",
+     "name": "Honolulu",
+     "aliases": [
+      "hnl",
+      "oahu"
+     ],
+     "p": 0.1
+    },
+    {
+     "id": "yvr",
+     "name": "Vancouver",
+     "aliases": [
+      "yvr"
+     ],
+     "p": 0.08
+    },
+    {
+     "id": "iah",
+     "name": "Houston",
+     "aliases": [
+      "iah",
+      "houston intercontinental"
+     ],
+     "p": 0.08
+    },
+    {
+     "id": "scl",
+     "name": "Santiago",
+     "aliases": [
+      "scl",
+      "santiago de chile"
+     ],
+     "p": 0.07
+    }
+   ],
+   "review": "As of 2025–26: LAX (Qantas, Delta, United, American), SFO (Qantas, United), DFW (Qantas, American), Houston (United–Sydney), Honolulu (Qantas, Hawaiian), Vancouver (Air Canada), Santiago (LATAM, Qantas). New York/Chicago not nonstop."
+  },
+  {
+   "id": "routes-eva-air-north-america-cities",
+   "text": "Name a North American city EVA Air flies to",
+   "kind": "city",
+   "difficulty": 2,
+   "answers": [
+    {
+     "id": "lax",
+     "name": "Los Angeles",
+     "aliases": [
+      "la",
+      "lax"
+     ],
+     "p": 0.22
+    },
+    {
+     "id": "sfo",
+     "name": "San Francisco",
+     "aliases": [
+      "sf",
+      "sfo",
+      "san fran"
+     ],
+     "p": 0.16
+    },
+    {
+     "id": "nyc",
+     "name": "New York",
+     "aliases": [
+      "new york city",
+      "nyc",
+      "jfk",
+      "john f kennedy",
+      "kennedy"
+     ],
+     "p": 0.16
+    },
+    {
+     "id": "sea",
+     "name": "Seattle",
+     "aliases": [
+      "sea",
+      "seattle tacoma",
+      "seatac"
+     ],
+     "p": 0.09
+    },
+    {
+     "id": "yvr",
+     "name": "Vancouver",
+     "aliases": [
+      "yvr"
+     ],
+     "p": 0.09
+    },
+    {
+     "id": "yyz",
+     "name": "Toronto",
+     "aliases": [
+      "yyz",
+      "pearson"
+     ],
+     "p": 0.08
+    },
+    {
+     "id": "chi",
+     "name": "Chicago",
+     "aliases": [
+      "ord",
+      "ohare",
+      "chicago ohare"
+     ],
+     "p": 0.08
+    },
+    {
+     "id": "iah",
+     "name": "Houston",
+     "aliases": [
+      "iah",
+      "houston intercontinental"
+     ],
+     "p": 0.06
+    },
+    {
+     "id": "dfw",
+     "name": "Dallas",
+     "aliases": [
+      "dfw",
+      "dallas fort worth",
+      "fort worth"
+     ],
+     "p": 0.03
+    },
+    {
+     "id": "was",
+     "name": "Washington",
+     "aliases": [
+      "washington dc",
+      "dc",
+      "iad",
+      "dulles",
+      "washington dulles"
+     ],
+     "p": 0.03
+    }
+   ],
+   "review": "As of 2025–26: Dallas/Fort Worth launched Oct 2025; Washington Dulles announced from June 2026 (accepted)."
+  },
+  {
+   "id": "routes-cathay-north-america-cities",
+   "text": "Name a North American city Cathay Pacific flies to",
+   "kind": "city",
+   "difficulty": 2,
+   "answers": [
+    {
+     "id": "lax",
+     "name": "Los Angeles",
+     "aliases": [
+      "la",
+      "lax"
+     ],
+     "p": 0.2
+    },
+    {
+     "id": "nyc",
+     "name": "New York",
+     "aliases": [
+      "new york city",
+      "nyc",
+      "jfk",
+      "john f kennedy",
+      "kennedy"
+     ],
+     "p": 0.18
+    },
+    {
+     "id": "sfo",
+     "name": "San Francisco",
+     "aliases": [
+      "sf",
+      "sfo",
+      "san fran"
+     ],
+     "p": 0.16
+    },
+    {
+     "id": "yvr",
+     "name": "Vancouver",
+     "aliases": [
+      "yvr"
+     ],
+     "p": 0.14
+    },
+    {
+     "id": "yyz",
+     "name": "Toronto",
+     "aliases": [
+      "yyz",
+      "pearson"
+     ],
+     "p": 0.1
+    },
+    {
+     "id": "chi",
+     "name": "Chicago",
+     "aliases": [
+      "ord",
+      "ohare",
+      "chicago ohare"
+     ],
+     "p": 0.07
+    },
+    {
+     "id": "bos",
+     "name": "Boston",
+     "aliases": [
+      "bos",
+      "logan"
+     ],
+     "p": 0.06
+    },
+    {
+     "id": "dfw",
+     "name": "Dallas",
+     "aliases": [
+      "dfw",
+      "dallas fort worth",
+      "fort worth"
+     ],
+     "p": 0.05
+    },
+    {
+     "id": "sea",
+     "name": "Seattle",
+     "aliases": [
+      "sea",
+      "seattle tacoma",
+      "seatac"
+     ],
+     "p": 0.04
+    }
+   ],
+   "review": "As of 2026: Dallas/Fort Worth from Apr 2025, Seattle resumed Mar 2026. Washington and Newark no longer served."
+  },
+  {
+   "id": "routes-air-tahiti-nui-cities",
+   "text": "Name a city Air Tahiti Nui flies to",
+   "kind": "city",
+   "difficulty": 2,
+   "answers": [
+    {
+     "id": "ppt",
+     "name": "Papeete",
+     "aliases": [
+      "tahiti",
+      "ppt"
+     ],
+     "p": 0.3
+    },
+    {
+     "id": "lax",
+     "name": "Los Angeles",
+     "aliases": [
+      "la",
+      "lax"
+     ],
+     "p": 0.25
+    },
+    {
+     "id": "par",
+     "name": "Paris",
+     "aliases": [
+      "cdg",
+      "charles de gaulle"
+     ],
+     "p": 0.2
+    },
+    {
+     "id": "tyo",
+     "name": "Tokyo",
+     "aliases": [
+      "narita",
+      "nrt"
+     ],
+     "p": 0.08
+    },
+    {
+     "id": "akl",
+     "name": "Auckland",
+     "aliases": [
+      "akl"
+     ],
+     "p": 0.08
+    },
+    {
+     "id": "sea",
+     "name": "Seattle",
+     "aliases": [
+      "sea",
+      "seattle tacoma",
+      "seatac"
+     ],
+     "p": 0.06
+    },
+    {
+     "id": "syd",
+     "name": "Sydney",
+     "aliases": [
+      "syd"
+     ],
+     "p": 0.03
+    }
+   ],
+   "review": "As of 2025–26: Papeete hub, Los Angeles, Paris (via LA or Seattle), Tokyo Narita, Auckland, Seattle. Sydney nonstop announced (from 14 Dec; year 2025/2026 unclear) — accepted; verify."
+  },
+  {
+   "id": "routes-us-preclearance-airports",
+   "text": "Name an airport with US Customs preclearance",
+   "kind": "airport",
+   "difficulty": 1,
+   "answers": [
+    {
+     "id": "yyz",
+     "name": "Toronto Pearson",
+     "aliases": [
+      "toronto",
+      "yyz",
+      "pearson"
+     ],
+     "p": 0.2178
+    },
+    {
+     "id": "dub",
+     "name": "Dublin",
+     "aliases": [
+      "dub"
+     ],
+     "p": 0.1386
+    },
+    {
+     "id": "yvr",
+     "name": "Vancouver",
+     "aliases": [
+      "yvr"
+     ],
+     "p": 0.1386
+    },
+    {
+     "id": "yul",
+     "name": "Montreal",
+     "aliases": [
+      "yul",
+      "montreal trudeau",
+      "trudeau"
+     ],
+     "p": 0.1188
+    },
+    {
+     "id": "yyc",
+     "name": "Calgary",
+     "aliases": [
+      "yyc"
+     ],
+     "p": 0.0693
+    },
+    {
+     "id": "snn",
+     "name": "Shannon",
+     "aliases": [
+      "snn"
+     ],
+     "p": 0.0693
+    },
+    {
+     "id": "auh",
+     "name": "Abu Dhabi",
+     "aliases": [
+      "auh",
+      "zayed international"
+     ],
+     "p": 0.0495
+    },
+    {
+     "id": "nas",
+     "name": "Nassau",
+     "aliases": [
+      "nas",
+      "lynden pindling",
+      "bahamas"
+     ],
+     "p": 0.0396
+    },
+    {
+     "id": "yow",
+     "name": "Ottawa",
+     "aliases": [
+      "yow"
+     ],
+     "p": 0.0297
+    },
+    {
+     "id": "yeg",
+     "name": "Edmonton",
+     "aliases": [
+      "yeg"
+     ],
+     "p": 0.0297
+    },
+    {
+     "id": "aua",
+     "name": "Aruba",
+     "aliases": [
+      "aua",
+      "queen beatrix",
+      "oranjestad"
+     ],
+     "p": 0.0198
+    },
+    {
+     "id": "bda",
+     "name": "Bermuda",
+     "aliases": [
+      "bda",
+      "lf wade"
+     ],
+     "p": 0.0198
+    },
+    {
+     "id": "ywg",
+     "name": "Winnipeg",
+     "aliases": [
+      "ywg"
+     ],
+     "p": 0.0198
+    },
+    {
+     "id": "yhz",
+     "name": "Halifax",
+     "aliases": [
+      "yhz"
+     ],
+     "p": 0.0198
+    },
+    {
+     "id": "yyj",
+     "name": "Victoria",
+     "aliases": [
+      "yyj"
+     ],
+     "p": 0.0099
+    },
+    {
+     "id": "ytz",
+     "name": "Toronto Billy Bishop",
+     "aliases": [
+      "billy bishop",
+      "ytz",
+      "toronto city",
+      "toronto island"
+     ],
+     "p": 0.0099
+    }
+   ],
+   "review": "CBP's 15 preclearance airports (2025) plus Toronto Billy Bishop (opened Mar 2026). Freeport (Bahamas) appeared on older lists — excluded; verify."
+  },
+  {
+   "id": "routes-east-asia-us-countries",
+   "text": "Name an East or Southeast Asian country with US nonstops",
+   "kind": "country",
+   "difficulty": 1,
+   "answers": [
+    {
+     "id": "jp",
+     "name": "Japan",
+     "aliases": [
+      "nippon"
+     ],
+     "p": 0.3
+    },
+    {
+     "id": "kr",
+     "name": "South Korea",
+     "aliases": [
+      "korea",
+      "republic of korea"
+     ],
+     "p": 0.18
+    },
+    {
+     "id": "cn",
+     "name": "China",
+     "aliases": [
+      "mainland china",
+      "prc"
+     ],
+     "p": 0.18
+    },
+    {
+     "id": "tw",
+     "name": "Taiwan",
+     "aliases": [
+      "roc",
+      "republic of china"
+     ],
+     "p": 0.08
+    },
+    {
+     "id": "ph",
+     "name": "Philippines",
+     "aliases": [
+      "the philippines"
+     ],
+     "p": 0.08
+    },
+    {
+     "id": "sg",
+     "name": "Singapore",
+     "aliases": [],
+     "p": 0.08
+    },
+    {
+     "id": "hk",
+     "name": "Hong Kong",
+     "aliases": [
+      "hong kong sar"
+     ],
+     "p": 0.06
+    },
+    {
+     "id": "vn",
+     "name": "Vietnam",
+     "aliases": [
+      "viet nam"
+     ],
+     "p": 0.04
+    }
+   ],
+   "review": "As of 2025, incl. flights to Hawaii and Guam. Thailand, Malaysia, Indonesia have no US nonstops. Vietnam via Vietnam Airlines Ho Chi Minh City–San Francisco; Hong Kong (SAR) accepted."
+  },
+  {
+   "id": "routes-europe-us-countries",
+   "text": "Name a European country with nonstop flights to the US",
+   "kind": "country",
+   "difficulty": 1,
+   "answers": [
+    {
+     "id": "uk",
+     "name": "United Kingdom",
+     "aliases": [
+      "uk",
+      "britain",
+      "great britain",
+      "england",
+      "scotland"
+     ],
+     "p": 0.2498
+    },
+    {
+     "id": "fr",
+     "name": "France",
+     "aliases": [],
+     "p": 0.1199
+    },
+    {
+     "id": "de",
+     "name": "Germany",
+     "aliases": [],
+     "p": 0.0999
+    },
+    {
+     "id": "ie",
+     "name": "Ireland",
+     "aliases": [
+      "eire"
+     ],
+     "p": 0.0899
+    },
+    {
+     "id": "it",
+     "name": "Italy",
+     "aliases": [],
+     "p": 0.0799
+    },
+    {
+     "id": "es",
+     "name": "Spain",
+     "aliases": [],
+     "p": 0.0599
+    },
+    {
+     "id": "nl",
+     "name": "Netherlands",
+     "aliases": [
+      "holland",
+      "the netherlands"
+     ],
+     "p": 0.05
+    },
+    {
+     "id": "ch",
+     "name": "Switzerland",
+     "aliases": [],
+     "p": 0.03
+    },
+    {
+     "id": "is",
+     "name": "Iceland",
+     "aliases": [],
+     "p": 0.03
+    },
+    {
+     "id": "pt",
+     "name": "Portugal",
+     "aliases": [],
+     "p": 0.03
+    },
+    {
+     "id": "gr",
+     "name": "Greece",
+     "aliases": [],
+     "p": 0.03
+    },
+    {
+     "id": "tr",
+     "name": "Turkey",
+     "aliases": [
+      "turkiye"
+     ],
+     "p": 0.02
+    },
+    {
+     "id": "be",
+     "name": "Belgium",
+     "aliases": [],
+     "p": 0.015
+    },
+    {
+     "id": "dk",
+     "name": "Denmark",
+     "aliases": [],
+     "p": 0.015
+    },
+    {
+     "id": "se",
+     "name": "Sweden",
+     "aliases": [],
+     "p": 0.015
+    },
+    {
+     "id": "no",
+     "name": "Norway",
+     "aliases": [],
+     "p": 0.012
+    },
+    {
+     "id": "fi",
+     "name": "Finland",
+     "aliases": [],
+     "p": 0.012
+    },
+    {
+     "id": "at",
+     "name": "Austria",
+     "aliases": [],
+     "p": 0.012
+    },
+    {
+     "id": "pl",
+     "name": "Poland",
+     "aliases": [],
+     "p": 0.012
+    },
+    {
+     "id": "cz",
+     "name": "Czech Republic",
+     "aliases": [
+      "czechia"
+     ],
+     "p": 0.006
+    },
+    {
+     "id": "hr",
+     "name": "Croatia",
+     "aliases": [],
+     "p": 0.005
+    },
+    {
+     "id": "hu",
+     "name": "Hungary",
+     "aliases": [],
+     "p": 0.004
+    },
+    {
+     "id": "rs",
+     "name": "Serbia",
+     "aliases": [],
+     "p": 0.003
+    }
+   ],
+   "review": "As of 2025, incl. seasonal routes (Czechia, Hungary, Croatia). Turkey accepted. No current US nonstops from Luxembourg, Malta, Romania, Bulgaria, the Baltics, Albania (verify), Russia or Ukraine."
+  },
+  {
+   "id": "routes-middle-east-us-countries",
+   "text": "Name a Middle East country with nonstop flights to the US",
+   "kind": "country",
+   "difficulty": 2,
+   "answers": [
+    {
+     "id": "ae",
+     "name": "United Arab Emirates",
+     "aliases": [
+      "uae",
+      "emirates"
+     ],
+     "p": 0.3
+    },
+    {
+     "id": "qa",
+     "name": "Qatar",
+     "aliases": [],
+     "p": 0.22
+    },
+    {
+     "id": "il",
+     "name": "Israel",
+     "aliases": [],
+     "p": 0.15
+    },
+    {
+     "id": "sa",
+     "name": "Saudi Arabia",
+     "aliases": [
+      "saudi",
+      "ksa"
+     ],
+     "p": 0.1
+    },
+    {
+     "id": "tr",
+     "name": "Turkey",
+     "aliases": [
+      "turkiye"
+     ],
+     "p": 0.08
+    },
+    {
+     "id": "eg",
+     "name": "Egypt",
+     "aliases": [],
+     "p": 0.05
+    },
+    {
+     "id": "jo",
+     "name": "Jordan",
+     "aliases": [],
+     "p": 0.05
+    },
+    {
+     "id": "kw",
+     "name": "Kuwait",
+     "aliases": [],
+     "p": 0.05
+    }
+   ],
+   "review": "As of 2025: Emirates/Etihad, Qatar Airways, El Al and US carriers, Saudia, Turkish, EgyptAir, Royal Jordanian, Kuwait Airways (JFK). Turkey and Egypt accepted as commonly counted in the Middle East. Bahrain, Oman, Lebanon have none."
+  },
+  {
+   "id": "routes-africa-us-countries",
+   "text": "Name an African country with nonstop flights to the US",
+   "kind": "country",
+   "difficulty": 2,
+   "answers": [
+    {
+     "id": "za",
+     "name": "South Africa",
+     "aliases": [],
+     "p": 0.25
+    },
+    {
+     "id": "eg",
+     "name": "Egypt",
+     "aliases": [],
+     "p": 0.18
+    },
+    {
+     "id": "ma",
+     "name": "Morocco",
+     "aliases": [],
+     "p": 0.15
+    },
+    {
+     "id": "ng",
+     "name": "Nigeria",
+     "aliases": [],
+     "p": 0.12
+    },
+    {
+     "id": "et",
+     "name": "Ethiopia",
+     "aliases": [],
+     "p": 0.1
+    },
+    {
+     "id": "ke",
+     "name": "Kenya",
+     "aliases": [],
+     "p": 0.08
+    },
+    {
+     "id": "gh",
+     "name": "Ghana",
+     "aliases": [],
+     "p": 0.07
+    },
+    {
+     "id": "sn",
+     "name": "Senegal",
+     "aliases": [],
+     "p": 0.04
+    },
+    {
+     "id": "tg",
+     "name": "Togo",
+     "aliases": [],
+     "p": 0.01
+    }
+   ],
+   "review": "As of 2025. Togo via Ethiopian's Lomé–Newark/Atlanta tag flights. Cape Verde (Cabo Verde Airlines–Boston) not confirmed — excluded; verify."
+  },
+  {
+   "id": "routes-south-america-us-countries",
+   "text": "Name a South American country with nonstop US flights",
+   "kind": "country",
+   "difficulty": 2,
+   "answers": [
+    {
+     "id": "br",
+     "name": "Brazil",
+     "aliases": [
+      "brasil"
+     ],
+     "p": 0.25
+    },
+    {
+     "id": "co",
+     "name": "Colombia",
+     "aliases": [],
+     "p": 0.18
+    },
+    {
+     "id": "ar",
+     "name": "Argentina",
+     "aliases": [],
+     "p": 0.15
+    },
+    {
+     "id": "pe",
+     "name": "Peru",
+     "aliases": [],
+     "p": 0.1
+    },
+    {
+     "id": "cl",
+     "name": "Chile",
+     "aliases": [],
+     "p": 0.1
+    },
+    {
+     "id": "ec",
+     "name": "Ecuador",
+     "aliases": [],
+     "p": 0.08
+    },
+    {
+     "id": "uy",
+     "name": "Uruguay",
+     "aliases": [],
+     "p": 0.04
+    },
+    {
+     "id": "gy",
+     "name": "Guyana",
+     "aliases": [],
+     "p": 0.04
+    },
+    {
+     "id": "bo",
+     "name": "Bolivia",
+     "aliases": [],
+     "p": 0.03
+    },
+    {
+     "id": "sr",
+     "name": "Suriname",
+     "aliases": [
+      "surinam"
+     ],
+     "p": 0.03
+    }
+   ],
+   "review": "As of 2025. Venezuela: US flights suspended since 2019. Paraguay: no current nonstop known — excluded; verify. French Guiana is not a country."
+  },
+  {
+   "id": "routes-busiest-domestic-2024-cities",
+   "text": "Name a city on one of 2024's 10 busiest domestic routes",
+   "kind": "city",
+   "difficulty": 1,
+   "answers": [
+    {
+     "id": "tyo",
+     "name": "Tokyo",
+     "aliases": [
+      "haneda",
+      "hnd"
+     ],
+     "p": 0.2
+    },
+    {
+     "id": "syd",
+     "name": "Sydney",
+     "aliases": [
+      "syd"
+     ],
+     "p": 0.12
+    },
+    {
+     "id": "mel",
+     "name": "Melbourne",
+     "aliases": [
+      "mel"
+     ],
+     "p": 0.1
+    },
+    {
+     "id": "sel",
+     "name": "Seoul",
+     "aliases": [
+      "gimpo",
+      "gmp"
+     ],
+     "p": 0.09
+    },
+    {
+     "id": "del",
+     "name": "Delhi",
+     "aliases": [
+      "new delhi",
+      "del"
+     ],
+     "p": 0.06
+    },
+    {
+     "id": "bom",
+     "name": "Mumbai",
+     "aliases": [
+      "bombay",
+      "bom"
+     ],
+     "p": 0.06
+    },
+    {
+     "id": "bjs",
+     "name": "Beijing",
+     "aliases": [
+      "peking",
+      "pek"
+     ],
+     "p": 0.06
+    },
+    {
+     "id": "sha",
+     "name": "Shanghai",
+     "aliases": [
+      "hongqiao",
+      "sha"
+     ],
+     "p": 0.06
+    },
+    {
+     "id": "cju",
+     "name": "Jeju",
+     "aliases": [
+      "jeju island",
+      "cju",
+      "cheju"
+     ],
+     "p": 0.04
+    },
+    {
+     "id": "spk",
+     "name": "Sapporo",
+     "aliases": [
+      "new chitose",
+      "chitose",
+      "cts"
+     ],
+     "p": 0.04
+    },
+    {
+     "id": "fuk",
+     "name": "Fukuoka",
+     "aliases": [
+      "fuk"
+     ],
+     "p": 0.03
+    },
+    {
+     "id": "han",
+     "name": "Hanoi",
+     "aliases": [
+      "han",
+      "noi bai"
+     ],
+     "p": 0.03
+    },
+    {
+     "id": "sgn",
+     "name": "Ho Chi Minh City",
+     "aliases": [
+      "saigon",
+      "hcmc",
+      "sgn",
+      "tan son nhat"
+     ],
+     "p": 0.03
+    },
+    {
+     "id": "oka",
+     "name": "Okinawa",
+     "aliases": [
+      "naha",
+      "oka"
+     ],
+     "p": 0.02
+    },
+    {
+     "id": "jed",
+     "name": "Jeddah",
+     "aliases": [
+      "jed",
+      "jiddah"
+     ],
+     "p": 0.02
+    },
+    {
+     "id": "ruh",
+     "name": "Riyadh",
+     "aliases": [
+      "ruh"
+     ],
+     "p": 0.02
+    },
+    {
+     "id": "can",
+     "name": "Guangzhou",
+     "aliases": [
+      "canton",
+      "can"
+     ],
+     "p": 0.02
+    }
+   ],
+   "review": "OAG 2024 top-10 domestic routes by seats: Jeju–Gimpo, Sapporo–Haneda, Fukuoka–Haneda, Hanoi–HCMC, Melbourne–Sydney, Jeddah–Riyadh, Haneda–Okinawa, Mumbai–Delhi, Beijing–Shanghai Hongqiao, Guangzhou–Shanghai Hongqiao. Sources differ slightly on order; #10 worth verifying."
+  },
+  {
+   "id": "routes-busiest-international-2024-cities",
+   "text": "Name a city on 2024's 10 busiest international routes",
+   "kind": "city",
+   "difficulty": 1,
+   "answers": [
+    {
+     "id": "lon",
+     "name": "London",
+     "aliases": [
+      "heathrow",
+      "lhr"
+     ],
+     "p": 0.12
+    },
+    {
+     "id": "nyc",
+     "name": "New York",
+     "aliases": [
+      "jfk",
+      "nyc",
+      "new york city"
+     ],
+     "p": 0.12
+    },
+    {
+     "id": "sin",
+     "name": "Singapore",
+     "aliases": [
+      "changi",
+      "sin"
+     ],
+     "p": 0.1
+    },
+    {
+     "id": "hkg",
+     "name": "Hong Kong",
+     "aliases": [
+      "hkg"
+     ],
+     "p": 0.09
+    },
+    {
+     "id": "tyo",
+     "name": "Tokyo",
+     "aliases": [
+      "narita",
+      "nrt"
+     ],
+     "p": 0.08
+    },
+    {
+     "id": "dxb",
+     "name": "Dubai",
+     "aliases": [
+      "dxb"
+     ],
+     "p": 0.08
+    },
+    {
+     "id": "bkk",
+     "name": "Bangkok",
+     "aliases": [
+      "bkk",
+      "suvarnabhumi"
+     ],
+     "p": 0.07
+    },
+    {
+     "id": "sel",
+     "name": "Seoul",
+     "aliases": [
+      "incheon",
+      "icn"
+     ],
+     "p": 0.06
+    },
+    {
+     "id": "kul",
+     "name": "Kuala Lumpur",
+     "aliases": [
+      "kl",
+      "kul"
+     ],
+     "p": 0.06
+    },
+    {
+     "id": "tpe",
+     "name": "Taipei",
+     "aliases": [
+      "taoyuan",
+      "tpe"
+     ],
+     "p": 0.05
+    },
+    {
+     "id": "osa",
+     "name": "Osaka",
+     "aliases": [
+      "kansai",
+      "kix"
+     ],
+     "p": 0.04
+    },
+    {
+     "id": "jkt",
+     "name": "Jakarta",
+     "aliases": [
+      "cgk",
+      "soekarno hatta"
+     ],
+     "p": 0.04
+    },
+    {
+     "id": "cai",
+     "name": "Cairo",
+     "aliases": [
+      "cai"
+     ],
+     "p": 0.03
+    },
+    {
+     "id": "jed",
+     "name": "Jeddah",
+     "aliases": [
+      "jed",
+      "jiddah"
+     ],
+     "p": 0.03
+    },
+    {
+     "id": "ruh",
+     "name": "Riyadh",
+     "aliases": [
+      "ruh"
+     ],
+     "p": 0.03
+    }
+   ],
+   "review": "OAG 2024 by seats: HKG–TPE, CAI–JED, ICN–NRT, KUL–SIN, ICN–KIX, DXB–RUH, BKK–HKG, CGK–SIN, BKK–SIN, JFK–LHR."
+  },
+  {
+   "id": "routes-busiest-us-2024-cities",
+   "text": "Name a city on 2024's 10 busiest US domestic routes",
+   "kind": "city",
+   "difficulty": 1,
+   "answers": [
+    {
+     "id": "nyc",
+     "name": "New York",
+     "aliases": [
+      "nyc",
+      "new york city",
+      "jfk",
+      "laguardia",
+      "lga"
+     ],
+     "p": 0.1633
+    },
+    {
+     "id": "lax",
+     "name": "Los Angeles",
+     "aliases": [
+      "la",
+      "lax"
+     ],
+     "p": 0.1429
+    },
+    {
+     "id": "atl",
+     "name": "Atlanta",
+     "aliases": [
+      "atl"
+     ],
+     "p": 0.102
+    },
+    {
+     "id": "chi",
+     "name": "Chicago",
+     "aliases": [
+      "ord",
+      "ohare"
+     ],
+     "p": 0.102
+    },
+    {
+     "id": "sfo",
+     "name": "San Francisco",
+     "aliases": [
+      "sf",
+      "sfo"
+     ],
+     "p": 0.0918
+    },
+    {
+     "id": "las",
+     "name": "Las Vegas",
+     "aliases": [
+      "vegas",
+      "las"
+     ],
+     "p": 0.0816
+    },
+    {
+     "id": "mco",
+     "name": "Orlando",
+     "aliases": [
+      "mco"
+     ],
+     "p": 0.0816
+    },
+    {
+     "id": "den",
+     "name": "Denver",
+     "aliases": [
+      "den"
+     ],
+     "p": 0.0612
+    },
+    {
+     "id": "hnl",
+     "name": "Honolulu",
+     "aliases": [
+      "hnl",
+      "oahu"
+     ],
+     "p": 0.0612
+    },
+    {
+     "id": "phx",
+     "name": "Phoenix",
+     "aliases": [
+      "phx"
+     ],
+     "p": 0.051
+    },
+    {
+     "id": "ogg",
+     "name": "Kahului",
+     "aliases": [
+      "maui",
+      "ogg"
+     ],
+     "p": 0.0306
+    },
+    {
+     "id": "fll",
+     "name": "Fort Lauderdale",
+     "aliases": [
+      "fll"
+     ],
+     "p": 0.0306
+    }
+   ],
+   "review": "OAG 2024 by seats: ATL–MCO, HNL–OGG, LAS–LAX, DEN–PHX, LAX–SFO, JFK–LAX, LGA–ORD, ATL–FLL, ATL–LGA, DEN–LAS (ranks 6–10 from press summaries)."
+  },
+  {
+   "id": "routes-europe-busiest-international-2024",
+   "text": "Name a city on Europe's 5 busiest international routes 2024",
+   "kind": "city",
+   "difficulty": 2,
+   "answers": [
+    {
+     "id": "lon",
+     "name": "London",
+     "aliases": [
+      "heathrow",
+      "lhr"
+     ],
+     "p": 0.3
+    },
+    {
+     "id": "nyc",
+     "name": "New York",
+     "aliases": [
+      "jfk",
+      "nyc",
+      "new york city"
+     ],
+     "p": 0.15
+    },
+    {
+     "id": "dxb",
+     "name": "Dubai",
+     "aliases": [
+      "dxb"
+     ],
+     "p": 0.12
+    },
+    {
+     "id": "mad",
+     "name": "Madrid",
+     "aliases": [
+      "mad",
+      "barajas"
+     ],
+     "p": 0.12
+    },
+    {
+     "id": "rom",
+     "name": "Rome",
+     "aliases": [
+      "fiumicino",
+      "fco"
+     ],
+     "p": 0.12
+    },
+    {
+     "id": "dub",
+     "name": "Dublin",
+     "aliases": [
+      "dub"
+     ],
+     "p": 0.1
+    },
+    {
+     "id": "lis",
+     "name": "Lisbon",
+     "aliases": [
+      "lisboa",
+      "lis"
+     ],
+     "p": 0.09
+    }
+   ],
+   "review": "OAG 2024 (Europe, international, seats): LHR–JFK, LHR–DXB, FCO–MAD, LHR–DUB, LIS–MAD."
+  },
+  {
+   "id": "routes-europe-busiest-domestic-2024",
+   "text": "Name a city on Europe's 4 busiest domestic routes, 2024",
+   "kind": "city",
+   "difficulty": 2,
+   "answers": [
+    {
+     "id": "bcn",
+     "name": "Barcelona",
+     "aliases": [
+      "bcn"
+     ],
+     "p": 0.2
+    },
+    {
+     "id": "mad",
+     "name": "Madrid",
+     "aliases": [
+      "mad",
+      "barajas"
+     ],
+     "p": 0.18
+    },
+    {
+     "id": "pmi",
+     "name": "Palma",
+     "aliases": [
+      "palma de mallorca",
+      "mallorca",
+      "majorca",
+      "pmi"
+     ],
+     "p": 0.15
+    },
+    {
+     "id": "ist",
+     "name": "Istanbul",
+     "aliases": [
+      "sabiha gokcen",
+      "saw"
+     ],
+     "p": 0.15
+    },
+    {
+     "id": "osl",
+     "name": "Oslo",
+     "aliases": [
+      "osl",
+      "gardermoen"
+     ],
+     "p": 0.12
+    },
+    {
+     "id": "ayt",
+     "name": "Antalya",
+     "aliases": [
+      "ayt"
+     ],
+     "p": 0.1
+    },
+    {
+     "id": "trd",
+     "name": "Trondheim",
+     "aliases": [
+      "trd",
+      "vaernes"
+     ],
+     "p": 0.1
+    }
+   ],
+   "review": "OAG 2024: Barcelona–Palma, Antalya–Istanbul Sabiha Gökçen, Madrid–Palma, Oslo–Trondheim. Ranks 5+ not verified, so the prompt stops at 4."
+  },
+  {
+   "id": "routes-longest-flight-record-cities",
+   "text": "Name a city on a 'world's longest flight' route since 2014",
+   "kind": "city",
+   "difficulty": 1,
+   "answers": [
+    {
+     "id": "sin",
+     "name": "Singapore",
+     "aliases": [
+      "sin",
+      "changi"
+     ],
+     "p": 0.28
+    },
+    {
+     "id": "nyc",
+     "name": "New York",
+     "aliases": [
+      "jfk",
+      "nyc",
+      "new york city"
+     ],
+     "p": 0.2
+    },
+    {
+     "id": "akl",
+     "name": "Auckland",
+     "aliases": [
+      "akl"
+     ],
+     "p": 0.1
+    },
+    {
+     "id": "ewr",
+     "name": "Newark",
+     "aliases": [
+      "ewr",
+      "newark liberty"
+     ],
+     "p": 0.1
+    },
+    {
+     "id": "syd",
+     "name": "Sydney",
+     "aliases": [
+      "syd"
+     ],
+     "p": 0.08
+    },
+    {
+     "id": "dfw",
+     "name": "Dallas",
+     "aliases": [
+      "dfw",
+      "dallas fort worth",
+      "fort worth"
+     ],
+     "p": 0.08
+    },
+    {
+     "id": "doh",
+     "name": "Doha",
+     "aliases": [
+      "doh"
+     ],
+     "p": 0.08
+    },
+    {
+     "id": "dxb",
+     "name": "Dubai",
+     "aliases": [
+      "dxb"
+     ],
+     "p": 0.08
+    }
+   ],
+   "review": "Record holders by distance: Sydney–Dallas (Qantas A380, 2014), Dubai–Auckland (Emirates, 2016), Doha–Auckland (Qatar, 2017), Singapore–Newark (SQ, 2018), Singapore–New York JFK (SQ, 2020–). Perth–London was never the longest."
+  },
+  {
+   "id": "routes-qantas-8000-mile-cities",
+   "text": "Name a city on a Qantas nonstop of 8,000+ miles",
+   "kind": "city",
+   "difficulty": 1,
+   "answers": [
+    {
+     "id": "lon",
+     "name": "London",
+     "aliases": [
+      "heathrow",
+      "lhr"
+     ],
+     "p": 0.18
+    },
+    {
+     "id": "per",
+     "name": "Perth",
+     "aliases": [
+      "per"
+     ],
+     "p": 0.14
+    },
+    {
+     "id": "dfw",
+     "name": "Dallas",
+     "aliases": [
+      "dfw",
+      "dallas fort worth",
+      "fort worth"
+     ],
+     "p": 0.14
+    },
+    {
+     "id": "syd",
+     "name": "Sydney",
+     "aliases": [
+      "syd"
+     ],
+     "p": 0.14
+    },
+    {
+     "id": "nyc",
+     "name": "New York",
+     "aliases": [
+      "jfk",
+      "nyc",
+      "new york city"
+     ],
+     "p": 0.12
+    },
+    {
+     "id": "mel",
+     "name": "Melbourne",
+     "aliases": [
+      "mel"
+     ],
+     "p": 0.1
+    },
+    {
+     "id": "akl",
+     "name": "Auckland",
+     "aliases": [
+      "akl"
+     ],
+     "p": 0.07
+    },
+    {
+     "id": "par",
+     "name": "Paris",
+     "aliases": [
+      "cdg",
+      "charles de gaulle"
+     ],
+     "p": 0.07
+    },
+    {
+     "id": "rom",
+     "name": "Rome",
+     "aliases": [
+      "fiumicino",
+      "fco"
+     ],
+     "p": 0.04
+    }
+   ],
+   "review": "As of 2025: Perth–London (~9,010 mi), Melbourne–Dallas (~8,990), Perth–Paris (~8,860), Auckland–New York (~8,830), Sydney–Dallas (~8,580), Perth–Rome (~8,250, seasonal). Melbourne–LA (~7,930) falls short."
+  },
+  {
+   "id": "routes-over-14000km-cities",
+   "text": "Name a city on a nonstop route over 14,000 km (2025)",
+   "kind": "city",
+   "difficulty": 2,
+   "answers": [
+    {
+     "id": "sin",
+     "name": "Singapore",
+     "aliases": [
+      "sin",
+      "changi"
+     ],
+     "p": 0.22
+    },
+    {
+     "id": "nyc",
+     "name": "New York",
+     "aliases": [
+      "jfk",
+      "nyc",
+      "new york city"
+     ],
+     "p": 0.15
+    },
+    {
+     "id": "per",
+     "name": "Perth",
+     "aliases": [
+      "per"
+     ],
+     "p": 0.1
+    },
+    {
+     "id": "lon",
+     "name": "London",
+     "aliases": [
+      "heathrow",
+      "lhr"
+     ],
+     "p": 0.1
+    },
+    {
+     "id": "akl",
+     "name": "Auckland",
+     "aliases": [
+      "akl"
+     ],
+     "p": 0.07
+    },
+    {
+     "id": "dfw",
+     "name": "Dallas",
+     "aliases": [
+      "dfw",
+      "dallas fort worth",
+      "fort worth"
+     ],
+     "p": 0.07
+    },
+    {
+     "id": "mel",
+     "name": "Melbourne",
+     "aliases": [
+      "mel"
+     ],
+     "p": 0.06
+    },
+    {
+     "id": "dxb",
+     "name": "Dubai",
+     "aliases": [
+      "dxb"
+     ],
+     "p": 0.05
+    },
+    {
+     "id": "lax",
+     "name": "Los Angeles",
+     "aliases": [
+      "la",
+      "lax"
+     ],
+     "p": 0.05
+    },
+    {
+     "id": "ewr",
+     "name": "Newark",
+     "aliases": [
+      "ewr",
+      "newark liberty"
+     ],
+     "p": 0.04
+    },
+    {
+     "id": "doh",
+     "name": "Doha",
+     "aliases": [
+      "doh"
+     ],
+     "p": 0.04
+    },
+    {
+     "id": "par",
+     "name": "Paris",
+     "aliases": [
+      "cdg",
+      "charles de gaulle"
+     ],
+     "p": 0.03
+    },
+    {
+     "id": "szx",
+     "name": "Shenzhen",
+     "aliases": [
+      "szx"
+     ],
+     "p": 0.01
+    },
+    {
+     "id": "mex",
+     "name": "Mexico City",
+     "aliases": [
+      "mex",
+      "cdmx",
+      "ciudad de mexico"
+     ],
+     "p": 0.01
+    }
+   ],
+   "review": "Great-circle >14,000 km as of 2025: SIN–JFK, SIN–EWR, DOH–AKL, PER–LHR, DFW–MEL, PER–CDG, AKL–JFK, DXB–AKL, SZX–MEX, SIN–LAX. Just under: Bengaluru–SFO (~13,990), Houston–Sydney, Dallas–Sydney. Verify Qatar's Doha–Auckland is still nonstop and China Southern's Shenzhen–Mexico City still runs."
+  },
+  {
+   "id": "routes-over-14000km-airlines",
+   "text": "Name an airline with a nonstop route over 14,000 km (2025)",
+   "kind": "airline",
+   "difficulty": 2,
+   "answers": [
+    {
+     "id": "sq",
+     "name": "Singapore Airlines",
+     "aliases": [
+      "singapore",
+      "sq",
+      "sia"
+     ],
+     "p": 0.35
+    },
+    {
+     "id": "qf",
+     "name": "Qantas",
+     "aliases": [
+      "qf",
+      "qantas airways"
+     ],
+     "p": 0.3
+    },
+    {
+     "id": "ek",
+     "name": "Emirates",
+     "aliases": [
+      "ek",
+      "fly emirates"
+     ],
+     "p": 0.12
+    },
+    {
+     "id": "qr",
+     "name": "Qatar Airways",
+     "aliases": [
+      "qatar",
+      "qr"
+     ],
+     "p": 0.1
+    },
+    {
+     "id": "nz",
+     "name": "Air New Zealand",
+     "aliases": [
+      "air nz",
+      "airnz",
+      "nz"
+     ],
+     "p": 0.09
+    },
+    {
+     "id": "cz",
+     "name": "China Southern Airlines",
+     "aliases": [
+      "china southern",
+      "cz"
+     ],
+     "p": 0.04
+    }
+   ],
+   "review": "Operators of the >14,000 km routes listed in the matching city prompt (SQ: SIN–JFK/EWR/LAX; Qantas: PER–LHR/CDG, DFW–MEL, AKL–JFK; Emirates: DXB–AKL; Qatar: DOH–AKL; Air NZ: AKL–JFK; China Southern: SZX–MEX). United's Houston–Sydney (~13,830 km) falls short."
+  },
+  {
+   "id": "routes-pan-am-rtw-1947",
+   "text": "Name a stop on Pan Am's 1947 round-the-world flight",
+   "kind": "city",
+   "difficulty": 1,
+   "answers": [
+    {
+     "id": "lon",
+     "name": "London",
+     "aliases": [],
+     "p": 0.1414
+    },
+    {
+     "id": "tyo",
+     "name": "Tokyo",
+     "aliases": [],
+     "p": 0.1212
+    },
+    {
+     "id": "hnl",
+     "name": "Honolulu",
+     "aliases": [
+      "hawaii"
+     ],
+     "p": 0.101
+    },
+    {
+     "id": "sfo",
+     "name": "San Francisco",
+     "aliases": [
+      "sf"
+     ],
+     "p": 0.0909
+    },
+    {
+     "id": "nyc",
+     "name": "New York",
+     "aliases": [
+      "new york city",
+      "nyc",
+      "laguardia"
+     ],
+     "p": 0.0808
+    },
+    {
+     "id": "bkk",
+     "name": "Bangkok",
+     "aliases": [],
+     "p": 0.0606
+    },
+    {
+     "id": "ist",
+     "name": "Istanbul",
+     "aliases": [
+      "constantinople"
+     ],
+     "p": 0.0505
+    },
+    {
+     "id": "mnl",
+     "name": "Manila",
+     "aliases": [],
+     "p": 0.0505
+    },
+    {
+     "id": "sha",
+     "name": "Shanghai",
+     "aliases": [],
+     "p": 0.0505
+    },
+    {
+     "id": "ccu",
+     "name": "Calcutta",
+     "aliases": [
+      "kolkata"
+     ],
+     "p": 0.0404
+    },
+    {
+     "id": "khi",
+     "name": "Karachi",
+     "aliases": [],
+     "p": 0.0404
+    },
+    {
+     "id": "snn",
+     "name": "Shannon",
+     "aliases": [],
+     "p": 0.0303
+    },
+    {
+     "id": "yqx",
+     "name": "Gander",
+     "aliases": [
+      "newfoundland"
+     ],
+     "p": 0.0303
+    },
+    {
+     "id": "gum",
+     "name": "Guam",
+     "aliases": [],
+     "p": 0.0303
+    },
+    {
+     "id": "chi",
+     "name": "Chicago",
+     "aliases": [],
+     "p": 0.0303
+    },
+    {
+     "id": "wake",
+     "name": "Wake Island",
+     "aliases": [
+      "wake"
+     ],
+     "p": 0.0202
+    },
+    {
+     "id": "mdy",
+     "name": "Midway",
+     "aliases": [
+      "midway atoll",
+      "midway island"
+     ],
+     "p": 0.0202
+    },
+    {
+     "id": "dhahran",
+     "name": "Dhahran",
+     "aliases": [
+      "saudi arabia"
+     ],
+     "p": 0.0101
+    }
+   ],
+   "review": "Clipper America, 17–30 June 1947: LaGuardia–Gander–Shannon–London–Istanbul–Dhahran–Karachi–Calcutta–Bangkok–Manila–Shanghai–Tokyo–Guam–Wake–Midway–Honolulu–San Francisco–Chicago–New York."
+  },
+  {
+   "id": "routes-kangaroo-route-1947",
+   "text": "Name a stop on Qantas's 1947 Kangaroo Route",
+   "kind": "city",
+   "difficulty": 1,
+   "answers": [
+    {
+     "id": "lon",
+     "name": "London",
+     "aliases": [],
+     "p": 0.18
+    },
+    {
+     "id": "sin",
+     "name": "Singapore",
+     "aliases": [],
+     "p": 0.18
+    },
+    {
+     "id": "syd",
+     "name": "Sydney",
+     "aliases": [],
+     "p": 0.14
+    },
+    {
+     "id": "drw",
+     "name": "Darwin",
+     "aliases": [],
+     "p": 0.12
+    },
+    {
+     "id": "cai",
+     "name": "Cairo",
+     "aliases": [],
+     "p": 0.1
+    },
+    {
+     "id": "khi",
+     "name": "Karachi",
+     "aliases": [],
+     "p": 0.08
+    },
+    {
+     "id": "ccu",
+     "name": "Calcutta",
+     "aliases": [
+      "kolkata"
+     ],
+     "p": 0.08
+    },
+    {
+     "id": "tip",
+     "name": "Tripoli",
+     "aliases": [
+      "castel benito",
+      "libya"
+     ],
+     "p": 0.06
+    },
+    {
+     "id": "rom",
+     "name": "Rome",
+     "aliases": [],
+     "p": 0.06
+    }
+   ],
+   "review": "First Constellation service, 1 Dec 1947: Sydney–Darwin–Singapore–Calcutta–Karachi–Cairo–Tripoli (Castel Benito)–London. Rome appears in one source's stop list (Business Traveller 2017) — included; verify."
+  },
+  {
+   "id": "routes-imperial-airways-1929-india",
+   "text": "Name a stop on Imperial Airways' 1929 London–Karachi route",
+   "kind": "city",
+   "difficulty": 1,
+   "answers": [
+    {
+     "id": "lon",
+     "name": "London",
+     "aliases": [
+      "croydon"
+     ],
+     "p": 0.1237
+    },
+    {
+     "id": "khi",
+     "name": "Karachi",
+     "aliases": [],
+     "p": 0.1031
+    },
+    {
+     "id": "bgw",
+     "name": "Baghdad",
+     "aliases": [],
+     "p": 0.1031
+    },
+    {
+     "id": "rom",
+     "name": "Rome",
+     "aliases": [],
+     "p": 0.0825
+    },
+    {
+     "id": "ath",
+     "name": "Athens",
+     "aliases": [],
+     "p": 0.0825
+    },
+    {
+     "id": "par",
+     "name": "Paris",
+     "aliases": [],
+     "p": 0.0825
+    },
+    {
+     "id": "alx",
+     "name": "Alexandria",
+     "aliases": [],
+     "p": 0.0722
+    },
+    {
+     "id": "bsr",
+     "name": "Basra",
+     "aliases": [
+      "basrah"
+     ],
+     "p": 0.0619
+    },
+    {
+     "id": "nap",
+     "name": "Naples",
+     "aliases": [],
+     "p": 0.0412
+    },
+    {
+     "id": "goa",
+     "name": "Genoa",
+     "aliases": [],
+     "p": 0.0309
+    },
+    {
+     "id": "cfu",
+     "name": "Corfu",
+     "aliases": [],
+     "p": 0.0309
+    },
+    {
+     "id": "gza",
+     "name": "Gaza",
+     "aliases": [],
+     "p": 0.0309
+    },
+    {
+     "id": "bsl",
+     "name": "Basle",
+     "aliases": [
+      "basel"
+     ],
+     "p": 0.0309
+    },
+    {
+     "id": "suda",
+     "name": "Suda Bay",
+     "aliases": [
+      "crete",
+      "souda bay"
+     ],
+     "p": 0.0309
+    },
+    {
+     "id": "tob",
+     "name": "Tobruk",
+     "aliases": [],
+     "p": 0.0206
+    },
+    {
+     "id": "bus",
+     "name": "Bushire",
+     "aliases": [
+      "bushehr"
+     ],
+     "p": 0.0206
+    },
+    {
+     "id": "jsk",
+     "name": "Jask",
+     "aliases": [],
+     "p": 0.0155
+    },
+    {
+     "id": "gwd",
+     "name": "Gwadar",
+     "aliases": [],
+     "p": 0.0155
+    },
+    {
+     "id": "rut",
+     "name": "Rutbah Wells",
+     "aliases": [
+      "rutbah",
+      "ar rutbah"
+     ],
+     "p": 0.0103
+    },
+    {
+     "id": "lgh",
+     "name": "Lingeh",
+     "aliases": [
+      "lengeh",
+      "bandar lengeh"
+     ],
+     "p": 0.0103
+    }
+   ],
+   "review": "Inaugural service from 30 Mar 1929: Croydon–Paris–Basle by air, rail to Genoa, Short Calcutta flying boats Genoa–Rome–Naples–Corfu–Athens–Suda Bay–Tobruk–Alexandria, DH.66 Hercules Gaza–Rutbah Wells–Baghdad–Basra–Bushire–Lingeh–Jask–Gwadar–Karachi. The Nov 1929 reroute via Cologne/Vienna/Budapest/Belgrade is not accepted."
+  },
+  {
+   "id": "routes-alaska-airlines-in-state",
+   "text": "Name an Alaskan town or city Alaska Airlines serves",
+   "kind": "city",
+   "difficulty": 1,
+   "answers": [
+    {
+     "id": "anc",
+     "name": "Anchorage",
+     "aliases": [
+      "anc"
+     ],
+     "p": 0.2985
+    },
+    {
+     "id": "fai",
+     "name": "Fairbanks",
+     "aliases": [
+      "fai"
+     ],
+     "p": 0.1493
+    },
+    {
+     "id": "jnu",
+     "name": "Juneau",
+     "aliases": [
+      "jnu"
+     ],
+     "p": 0.1493
+    },
+    {
+     "id": "ktn",
+     "name": "Ketchikan",
+     "aliases": [
+      "ktn"
+     ],
+     "p": 0.0796
+    },
+    {
+     "id": "sit",
+     "name": "Sitka",
+     "aliases": [
+      "sit"
+     ],
+     "p": 0.0498
+    },
+    {
+     "id": "ome",
+     "name": "Nome",
+     "aliases": [
+      "ome"
+     ],
+     "p": 0.0398
+    },
+    {
+     "id": "adq",
+     "name": "Kodiak",
+     "aliases": [
+      "adq"
+     ],
+     "p": 0.0398
+    },
+    {
+     "id": "brw",
+     "name": "Utqiagvik",
+     "aliases": [
+      "barrow",
+      "brw",
+      "utqiavik"
+     ],
+     "p": 0.0299
+    },
+    {
+     "id": "bet",
+     "name": "Bethel",
+     "aliases": [
+      "bet"
+     ],
+     "p": 0.0299
+    },
+    {
+     "id": "otz",
+     "name": "Kotzebue",
+     "aliases": [
+      "otz"
+     ],
+     "p": 0.0199
+    },
+    {
+     "id": "scc",
+     "name": "Deadhorse",
+     "aliases": [
+      "prudhoe bay",
+      "scc"
+     ],
+     "p": 0.0199
+    },
+    {
+     "id": "psg",
+     "name": "Petersburg",
+     "aliases": [
+      "psg"
+     ],
+     "p": 0.0149
+    },
+    {
+     "id": "wrg",
+     "name": "Wrangell",
+     "aliases": [
+      "wrg"
+     ],
+     "p": 0.0149
+    },
+    {
+     "id": "cdv",
+     "name": "Cordova",
+     "aliases": [
+      "cdv"
+     ],
+     "p": 0.0149
+    },
+    {
+     "id": "yak",
+     "name": "Yakutat",
+     "aliases": [
+      "yak"
+     ],
+     "p": 0.01
+    },
+    {
+     "id": "dlg",
+     "name": "Dillingham",
+     "aliases": [
+      "dlg"
+     ],
+     "p": 0.01
+    },
+    {
+     "id": "akn",
+     "name": "King Salmon",
+     "aliases": [
+      "akn"
+     ],
+     "p": 0.01
+    },
+    {
+     "id": "adk",
+     "name": "Adak",
+     "aliases": [
+      "adk"
+     ],
+     "p": 0.01
+    },
+    {
+     "id": "gst",
+     "name": "Gustavus",
+     "aliases": [
+      "glacier bay",
+      "gst"
+     ],
+     "p": 0.01
+    }
+   ],
+   "review": "As of 2025 (King Salmon and Gustavus seasonal). Unalaska/Dutch Harbor, Valdez, Kenai, Homer are served by other carriers, not Alaska Airlines."
+  },
+  {
+   "id": "routes-hawaiian-islands",
+   "text": "Name a Hawaiian island with scheduled airline service",
+   "kind": "island",
+   "difficulty": 1,
+   "answers": [
+    {
+     "id": "maui",
+     "name": "Maui",
+     "aliases": [
+      "kahului",
+      "ogg",
+      "kapalua",
+      "hana"
+     ],
+     "p": 0.3
+    },
+    {
+     "id": "oahu",
+     "name": "Oahu",
+     "aliases": [
+      "honolulu",
+      "hnl"
+     ],
+     "p": 0.28
+    },
+    {
+     "id": "big",
+     "name": "Hawaii (Big Island)",
+     "aliases": [
+      "big island",
+      "hawaii",
+      "hawaii island",
+      "kona",
+      "hilo",
+      "koa",
+      "ito"
+     ],
+     "p": 0.18
+    },
+    {
+     "id": "kauai",
+     "name": "Kauai",
+     "aliases": [
+      "lihue",
+      "lih"
+     ],
+     "p": 0.16
+    },
+    {
+     "id": "molokai",
+     "name": "Molokai",
+     "aliases": [
+      "mkk",
+      "kalaupapa",
+      "hoolehua"
+     ],
+     "p": 0.04
+    },
+    {
+     "id": "lanai",
+     "name": "Lanai",
+     "aliases": [
+      "lny",
+      "lanai city"
+     ],
+     "p": 0.04
+    }
+   ],
+   "review": "Niihau and Kahoolawe have no scheduled service; Molokai and Lanai are served by commuter carriers (Mokulele)."
+  },
+  {
+   "id": "routes-united-island-hopper",
+   "text": "Name a stop on United's Island Hopper route",
+   "kind": "place",
+   "difficulty": 2,
+   "answers": [
+    {
+     "id": "hnl",
+     "name": "Honolulu",
+     "aliases": [
+      "hnl",
+      "oahu",
+      "hawaii"
+     ],
+     "p": 0.3
+    },
+    {
+     "id": "gum",
+     "name": "Guam",
+     "aliases": [
+      "gum",
+      "hagatna"
+     ],
+     "p": 0.3
+    },
+    {
+     "id": "maj",
+     "name": "Majuro",
+     "aliases": [
+      "maj",
+      "marshall islands"
+     ],
+     "p": 0.12
+    },
+    {
+     "id": "pni",
+     "name": "Pohnpei",
+     "aliases": [
+      "pni",
+      "ponape",
+      "kolonia"
+     ],
+     "p": 0.08
+    },
+    {
+     "id": "tkk",
+     "name": "Chuuk",
+     "aliases": [
+      "tkk",
+      "truk",
+      "weno"
+     ],
+     "p": 0.08
+    },
+    {
+     "id": "kwa",
+     "name": "Kwajalein",
+     "aliases": [
+      "kwa",
+      "kwaj"
+     ],
+     "p": 0.06
+    },
+    {
+     "id": "ksa",
+     "name": "Kosrae",
+     "aliases": [
+      "ksa",
+      "kusaie"
+     ],
+     "p": 0.06
+    }
+   ],
+   "review": "Honolulu–Majuro–Kwajalein–Kosrae–Pohnpei–Chuuk–Guam (some rotations skip stops; Kwajalein is restricted to authorised passengers)."
+  },
+  {
+   "id": "routes-society-islands-air-tahiti",
+   "text": "Name a Society Island Air Tahiti flies to",
+   "kind": "island",
+   "difficulty": 2,
+   "answers": [
+    {
+     "id": "bob",
+     "name": "Bora Bora",
+     "aliases": [
+      "bob",
+      "borabora"
+     ],
+     "p": 0.35
+    },
+    {
+     "id": "tahiti",
+     "name": "Tahiti",
+     "aliases": [
+      "papeete",
+      "ppt"
+     ],
+     "p": 0.3
+    },
+    {
+     "id": "moorea",
+     "name": "Moorea",
+     "aliases": [
+      "moz"
+     ],
+     "p": 0.2
+    },
+    {
+     "id": "raiatea",
+     "name": "Raiatea",
+     "aliases": [
+      "uturoa",
+      "rfp"
+     ],
+     "p": 0.06
+    },
+    {
+     "id": "huahine",
+     "name": "Huahine",
+     "aliases": [
+      "huh"
+     ],
+     "p": 0.05
+    },
+    {
+     "id": "maupiti",
+     "name": "Maupiti",
+     "aliases": [
+      "mau"
+     ],
+     "p": 0.04
+    }
+   ],
+   "review": "Society Islands with Air Tahiti service. Tetiaroa (private airstrip for The Brando) and Tupai excluded."
+  },
+  {
+   "id": "routes-freedoms-of-the-air",
+   "text": "Name a freedom of the air (1st to 9th)",
+   "kind": "term",
+   "difficulty": 2,
+   "answers": [
+    {
+     "id": "f5",
+     "name": "Fifth freedom",
+     "aliases": [
+      "5th freedom",
+      "5th",
+      "fifth",
+      "freedom 5",
+      "beyond rights",
+      "fifth freedom rights"
+     ],
+     "p": 0.3608
+    },
+    {
+     "id": "f1",
+     "name": "First freedom",
+     "aliases": [
+      "1st freedom",
+      "1st",
+      "first",
+      "freedom 1",
+      "overflight",
+      "right to overfly"
+     ],
+     "p": 0.1546
+    },
+    {
+     "id": "f2",
+     "name": "Second freedom",
+     "aliases": [
+      "2nd freedom",
+      "2nd",
+      "second",
+      "freedom 2",
+      "technical stop",
+      "refuelling stop",
+      "refueling stop"
+     ],
+     "p": 0.0825
+    },
+    {
+     "id": "f6",
+     "name": "Sixth freedom",
+     "aliases": [
+      "6th freedom",
+      "6th",
+      "sixth",
+      "freedom 6"
+     ],
+     "p": 0.0825
+    },
+    {
+     "id": "f3",
+     "name": "Third freedom",
+     "aliases": [
+      "3rd freedom",
+      "3rd",
+      "third",
+      "freedom 3"
+     ],
+     "p": 0.0722
+    },
+    {
+     "id": "f7",
+     "name": "Seventh freedom",
+     "aliases": [
+      "7th freedom",
+      "7th",
+      "seventh",
+      "freedom 7"
+     ],
+     "p": 0.0722
+    },
+    {
+     "id": "f4",
+     "name": "Fourth freedom",
+     "aliases": [
+      "4th freedom",
+      "4th",
+      "fourth",
+      "freedom 4"
+     ],
+     "p": 0.0619
+    },
+    {
+     "id": "f9",
+     "name": "Ninth freedom",
+     "aliases": [
+      "9th freedom",
+      "9th",
+      "ninth",
+      "freedom 9",
+      "cabotage",
+      "stand alone cabotage",
+      "full cabotage"
+     ],
+     "p": 0.0619
+    },
+    {
+     "id": "f8",
+     "name": "Eighth freedom",
+     "aliases": [
+      "8th freedom",
+      "8th",
+      "eighth",
+      "freedom 8",
+      "consecutive cabotage",
+      "fill up cabotage"
+     ],
+     "p": 0.0515
+    }
+   ],
+   "review": "Plain 'cabotage' is mapped to the ninth (stand-alone) freedom; 'consecutive cabotage' to the eighth."
+  },
+  {
+   "id": "routes-sas-polar-routes-1950s",
+   "text": "Name a stop on SAS's 1950s polar routes",
+   "kind": "city",
+   "difficulty": 2,
+   "answers": [
+    {
+     "id": "cph",
+     "name": "Copenhagen",
+     "aliases": [
+      "cph",
+      "kastrup"
+     ],
+     "p": 0.25
+    },
+    {
+     "id": "anc",
+     "name": "Anchorage",
+     "aliases": [
+      "anc"
+     ],
+     "p": 0.25
+    },
+    {
+     "id": "lax",
+     "name": "Los Angeles",
+     "aliases": [
+      "la",
+      "lax"
+     ],
+     "p": 0.15
+    },
+    {
+     "id": "tyo",
+     "name": "Tokyo",
+     "aliases": [
+      "haneda"
+     ],
+     "p": 0.15
+    },
+    {
+     "id": "sfj",
+     "name": "Søndre Strømfjord",
+     "aliases": [
+      "sondre stromfjord",
+      "sondrestrom",
+      "kangerlussuaq",
+      "sfj",
+      "greenland"
+     ],
+     "p": 0.12
+    },
+    {
+     "id": "ywg",
+     "name": "Winnipeg",
+     "aliases": [
+      "ywg"
+     ],
+     "p": 0.08
+    }
+   ],
+   "review": "Copenhagen–Søndre Strømfjord–Winnipeg–Los Angeles (DC-6B, Nov 1954); Copenhagen–Anchorage–Tokyo (DC-7C, Feb 1957). Some accounts of the 1957 service add a Hamburg stop — not included; verify."
+  },
+  {
+   "id": "routes-tat-1929-air-rail",
+   "text": "Name a stop on TAT's 1929 air-rail coast-to-coast route",
+   "kind": "city",
+   "difficulty": 2,
+   "answers": [
+    {
+     "id": "nyc",
+     "name": "New York",
+     "aliases": [
+      "new york city",
+      "nyc"
+     ],
+     "p": 0.14
+    },
+    {
+     "id": "lax",
+     "name": "Los Angeles",
+     "aliases": [
+      "la",
+      "glendale"
+     ],
+     "p": 0.14
+    },
+    {
+     "id": "stl",
+     "name": "St. Louis",
+     "aliases": [
+      "saint louis",
+      "st louis"
+     ],
+     "p": 0.12
+    },
+    {
+     "id": "mkc",
+     "name": "Kansas City",
+     "aliases": [],
+     "p": 0.12
+    },
+    {
+     "id": "abq",
+     "name": "Albuquerque",
+     "aliases": [],
+     "p": 0.1
+    },
+    {
+     "id": "cmh",
+     "name": "Columbus",
+     "aliases": [
+      "port columbus"
+     ],
+     "p": 0.08
+    },
+    {
+     "id": "ind",
+     "name": "Indianapolis",
+     "aliases": [],
+     "p": 0.08
+    },
+    {
+     "id": "ict",
+     "name": "Wichita",
+     "aliases": [],
+     "p": 0.06
+    },
+    {
+     "id": "waynoka",
+     "name": "Waynoka",
+     "aliases": [],
+     "p": 0.04
+    },
+    {
+     "id": "clovis",
+     "name": "Clovis",
+     "aliases": [],
+     "p": 0.04
+    },
+    {
+     "id": "winslow",
+     "name": "Winslow",
+     "aliases": [],
+     "p": 0.04
+    },
+    {
+     "id": "kingman",
+     "name": "Kingman",
+     "aliases": [],
+     "p": 0.04
+    }
+   ],
+   "review": "Transcontinental Air Transport, July 1929: rail New York–Columbus; Ford Trimotor Columbus–Indianapolis–St Louis–Kansas City–Wichita–Waynoka; rail Waynoka–Clovis; air Clovis–Albuquerque–Winslow–Kingman–Los Angeles (Glendale). Search confirmed Columbus/Wichita/Waynoka/Clovis and 'nine landings'; the remaining stops are from memory — verify."
+  },
+  {
+   "id": "routes-macrobertson-1934-controls",
+   "text": "Name a compulsory point on the 1934 MacRobertson route",
+   "kind": "city",
+   "difficulty": 2,
+   "answers": [
+    {
+     "id": "mel",
+     "name": "Melbourne",
+     "aliases": [
+      "flemington"
+     ],
+     "p": 0.2
+    },
+    {
+     "id": "sin",
+     "name": "Singapore",
+     "aliases": [],
+     "p": 0.18
+    },
+    {
+     "id": "drw",
+     "name": "Darwin",
+     "aliases": [],
+     "p": 0.15
+    },
+    {
+     "id": "bgw",
+     "name": "Baghdad",
+     "aliases": [],
+     "p": 0.15
+    },
+    {
+     "id": "ixd",
+     "name": "Allahabad",
+     "aliases": [
+      "prayagraj"
+     ],
+     "p": 0.12
+    },
+    {
+     "id": "mildenhall",
+     "name": "Mildenhall",
+     "aliases": [
+      "raf mildenhall"
+     ],
+     "p": 0.1
+    },
+    {
+     "id": "charleville",
+     "name": "Charleville",
+     "aliases": [],
+     "p": 0.1
+    }
+   ],
+   "review": "Start RAF Mildenhall, finish Flemington (Melbourne); compulsory stops Baghdad, Allahabad, Singapore, Darwin, Charleville. Optional refuelling points not accepted."
+  },
+  {
+   "id": "routes-china-clipper-1935",
+   "text": "Name a stop on the China Clipper's 1935 first flight",
+   "kind": "place",
+   "difficulty": 2,
+   "answers": [
+    {
+     "id": "hnl",
+     "name": "Honolulu",
+     "aliases": [
+      "pearl harbor",
+      "hawaii",
+      "oahu"
+     ],
+     "p": 0.25
+    },
+    {
+     "id": "mnl",
+     "name": "Manila",
+     "aliases": [],
+     "p": 0.22
+    },
+    {
+     "id": "sfo",
+     "name": "San Francisco",
+     "aliases": [
+      "alameda",
+      "sf",
+      "san francisco bay"
+     ],
+     "p": 0.18
+    },
+    {
+     "id": "gum",
+     "name": "Guam",
+     "aliases": [],
+     "p": 0.15
+    },
+    {
+     "id": "wake",
+     "name": "Wake Island",
+     "aliases": [
+      "wake"
+     ],
+     "p": 0.1
+    },
+    {
+     "id": "midway",
+     "name": "Midway",
+     "aliases": [
+      "midway atoll",
+      "midway island"
+     ],
+     "p": 0.1
+    }
+   ],
+   "review": "22–29 Nov 1935 airmail flight Alameda–Honolulu–Midway–Wake–Guam–Manila. Macau/Hong Kong (added 1937) not accepted."
+  },
+  {
+   "id": "routes-comet-1952-first-jet",
+   "text": "Name a stop on the first jet airliner service (1952)",
+   "kind": "city",
+   "difficulty": 2,
+   "answers": [
+    {
+     "id": "lon",
+     "name": "London",
+     "aliases": [],
+     "p": 0.22
+    },
+    {
+     "id": "jnb",
+     "name": "Johannesburg",
+     "aliases": [
+      "joburg",
+      "jo'burg"
+     ],
+     "p": 0.2
+    },
+    {
+     "id": "rom",
+     "name": "Rome",
+     "aliases": [],
+     "p": 0.18
+    },
+    {
+     "id": "bey",
+     "name": "Beirut",
+     "aliases": [],
+     "p": 0.12
+    },
+    {
+     "id": "krt",
+     "name": "Khartoum",
+     "aliases": [],
+     "p": 0.12
+    },
+    {
+     "id": "ebb",
+     "name": "Entebbe",
+     "aliases": [
+      "kampala"
+     ],
+     "p": 0.09
+    },
+    {
+     "id": "lvi",
+     "name": "Livingstone",
+     "aliases": [],
+     "p": 0.07
+    }
+   ],
+   "review": "BOAC Comet 1 G-ALYP, 2–3 May 1952: London–Rome–Beirut–Khartoum–Entebbe–Livingstone–Johannesburg."
+  },
+  {
+   "id": "routes-pan-am-auckland-clipper",
+   "text": "Name a stop on Pan Am's 1937–41 Clipper route to Auckland",
+   "kind": "place",
+   "difficulty": 2,
+   "answers": [
+    {
+     "id": "hnl",
+     "name": "Honolulu",
+     "aliases": [
+      "hawaii",
+      "oahu"
+     ],
+     "p": 0.25
+    },
+    {
+     "id": "akl",
+     "name": "Auckland",
+     "aliases": [
+      "new zealand"
+     ],
+     "p": 0.22
+    },
+    {
+     "id": "sfo",
+     "name": "San Francisco",
+     "aliases": [
+      "sf",
+      "alameda",
+      "treasure island"
+     ],
+     "p": 0.15
+    },
+    {
+     "id": "ppg",
+     "name": "Pago Pago",
+     "aliases": [
+      "american samoa",
+      "samoa",
+      "tutuila"
+     ],
+     "p": 0.1
+    },
+    {
+     "id": "suv",
+     "name": "Suva",
+     "aliases": [
+      "fiji"
+     ],
+     "p": 0.08
+    },
+    {
+     "id": "nou",
+     "name": "Nouméa",
+     "aliases": [
+      "new caledonia"
+     ],
+     "p": 0.08
+    },
+    {
+     "id": "canton",
+     "name": "Canton Island",
+     "aliases": [
+      "canton",
+      "kanton"
+     ],
+     "p": 0.05
+    },
+    {
+     "id": "kingman",
+     "name": "Kingman Reef",
+     "aliases": [
+      "kingman"
+     ],
+     "p": 0.04
+    },
+    {
+     "id": "lax",
+     "name": "Los Angeles",
+     "aliases": [
+      "la"
+     ],
+     "p": 0.03
+    }
+   ],
+   "review": "1937–38 Sikorsky S-42 (Samoan Clipper) via Kingman Reef and Pago Pago; 1940 Boeing 314 service San Francisco–Los Angeles–Honolulu–Canton Island–Nouméa–Auckland; Suva replaced Nouméa in late 1941."
+  },
+  {
+   "id": "routes-orkney-inter-isles",
+   "text": "Name an Orkney island with scheduled Loganair flights",
+   "kind": "island",
+   "difficulty": 3,
+   "answers": [
+    {
+     "id": "westray",
+     "name": "Westray",
+     "aliases": [
+      "wry"
+     ],
+     "p": 0.25
+    },
+    {
+     "id": "papa",
+     "name": "Papa Westray",
+     "aliases": [
+      "papay",
+      "ppw"
+     ],
+     "p": 0.25
+    },
+    {
+     "id": "mainland",
+     "name": "Mainland",
+     "aliases": [
+      "kirkwall",
+      "orkney mainland",
+      "koi"
+     ],
+     "p": 0.25
+    },
+    {
+     "id": "sanday",
+     "name": "Sanday",
+     "aliases": [
+      "ndy"
+     ],
+     "p": 0.08
+    },
+    {
+     "id": "stronsay",
+     "name": "Stronsay",
+     "aliases": [
+      "soy"
+     ],
+     "p": 0.07
+    },
+    {
+     "id": "eday",
+     "name": "Eday",
+     "aliases": [
+      "eoi"
+     ],
+     "p": 0.05
+    },
+    {
+     "id": "nronaldsay",
+     "name": "North Ronaldsay",
+     "aliases": [
+      "nrl"
+     ],
+     "p": 0.05
+    }
+   ],
+   "review": "Kirkwall-based inter-isles network, incl. Westray–Papa Westray, the world's shortest scheduled flight."
+  },
+  {
+   "id": "routes-alaska-milk-run",
+   "text": "Name a stop on Alaska Airlines' 'Milk Run' flights",
+   "kind": "city",
+   "difficulty": 3,
+   "answers": [
+    {
+     "id": "jnu",
+     "name": "Juneau",
+     "aliases": [
+      "jnu"
+     ],
+     "p": 0.2041
+    },
+    {
+     "id": "ktn",
+     "name": "Ketchikan",
+     "aliases": [
+      "ktn"
+     ],
+     "p": 0.1531
+    },
+    {
+     "id": "anc",
+     "name": "Anchorage",
+     "aliases": [
+      "anc"
+     ],
+     "p": 0.1531
+    },
+    {
+     "id": "sea",
+     "name": "Seattle",
+     "aliases": [
+      "sea",
+      "seattle tacoma",
+      "seatac"
+     ],
+     "p": 0.1224
+    },
+    {
+     "id": "sit",
+     "name": "Sitka",
+     "aliases": [
+      "sit"
+     ],
+     "p": 0.102
+    },
+    {
+     "id": "wrg",
+     "name": "Wrangell",
+     "aliases": [
+      "wrg"
+     ],
+     "p": 0.0714
+    },
+    {
+     "id": "psg",
+     "name": "Petersburg",
+     "aliases": [
+      "psg"
+     ],
+     "p": 0.0714
+    },
+    {
+     "id": "cdv",
+     "name": "Cordova",
+     "aliases": [
+      "cdv"
+     ],
+     "p": 0.051
+    },
+    {
+     "id": "yak",
+     "name": "Yakutat",
+     "aliases": [
+      "yak"
+     ],
+     "p": 0.051
+    },
+    {
+     "id": "fai",
+     "name": "Fairbanks",
+     "aliases": [
+      "fai"
+     ],
+     "p": 0.0204
+    }
+   ],
+   "review": "Flights 61/62/64/65/66/67 between Seattle and Anchorage via Ketchikan, Wrangell, Petersburg, Sitka, Juneau, Yakutat, Cordova. Alaska's own blog shows one rotation starting in Fairbanks — included."
+  },
+  {
+   "id": "routes-cook-islands-air-rarotonga",
+   "text": "Name a Cook Island Air Rarotonga flies to",
+   "kind": "island",
+   "difficulty": 3,
+   "answers": [
+    {
+     "id": "rar",
+     "name": "Rarotonga",
+     "aliases": [
+      "rar",
+      "avarua"
+     ],
+     "p": 0.35
+    },
+    {
+     "id": "ait",
+     "name": "Aitutaki",
+     "aliases": [
+      "ait"
+     ],
+     "p": 0.35
+    },
+    {
+     "id": "atiu",
+     "name": "Atiu",
+     "aliases": [
+      "aiu"
+     ],
+     "p": 0.08
+    },
+    {
+     "id": "mangaia",
+     "name": "Mangaia",
+     "aliases": [
+      "mgs"
+     ],
+     "p": 0.06
+    },
+    {
+     "id": "mauke",
+     "name": "Mauke",
+     "aliases": [
+      "mux"
+     ],
+     "p": 0.05
+    },
+    {
+     "id": "mitiaro",
+     "name": "Mitiaro",
+     "aliases": [
+      "moi"
+     ],
+     "p": 0.04
+    },
+    {
+     "id": "manihiki",
+     "name": "Manihiki",
+     "aliases": [
+      "mhx"
+     ],
+     "p": 0.03
+    },
+    {
+     "id": "penrhyn",
+     "name": "Penrhyn",
+     "aliases": [
+      "tongareva",
+      "pye"
+     ],
+     "p": 0.02
+    },
+    {
+     "id": "pukapuka",
+     "name": "Pukapuka",
+     "aliases": [
+      "pzk"
+     ],
+     "p": 0.02
+    }
+   ],
+   "review": "Southern Group islands have regular service; Northern Group (Manihiki, Penrhyn, Pukapuka) flights are infrequent/charter-style — included."
+  },
+  {
+   "id": "routes-tonga-domestic-islands",
+   "text": "Name a Tongan island with scheduled flights",
+   "kind": "island",
+   "difficulty": 3,
+   "answers": [
+    {
+     "id": "tbu",
+     "name": "Tongatapu",
+     "aliases": [
+      "nukualofa",
+      "tbu",
+      "fuaamotu"
+     ],
+     "p": 0.45
+    },
+    {
+     "id": "vav",
+     "name": "Vava'u",
+     "aliases": [
+      "vavau",
+      "neiafu",
+      "vav"
+     ],
+     "p": 0.25
+    },
+    {
+     "id": "hpa",
+     "name": "Lifuka (Ha'apai)",
+     "aliases": [
+      "haapai",
+      "lifuka",
+      "hpa"
+     ],
+     "p": 0.12
+    },
+    {
+     "id": "eua",
+     "name": "'Eua",
+     "aliases": [
+      "eua",
+      "eua island"
+     ],
+     "p": 0.1
+    },
+    {
+     "id": "ntt",
+     "name": "Niuatoputapu",
+     "aliases": [
+      "ntt"
+     ],
+     "p": 0.04
+    },
+    {
+     "id": "nfo",
+     "name": "Niuafo'ou",
+     "aliases": [
+      "niuafoou",
+      "tin can island",
+      "nfo"
+     ],
+     "p": 0.04
+    }
+   ],
+   "review": "Tonga's six airports, served by Lulutai Airlines. Flights to the Niuas are infrequent — verify current service."
+  },
+  {
+   "id": "routes-pan-am-1939-transatlantic",
+   "text": "Name a stop on Pan Am's first 1939 transatlantic Clippers",
+   "kind": "place",
+   "difficulty": 3,
+   "answers": [
+    {
+     "id": "nyc",
+     "name": "New York",
+     "aliases": [
+      "port washington",
+      "long island",
+      "new york city"
+     ],
+     "p": 0.18
+    },
+    {
+     "id": "lis",
+     "name": "Lisbon",
+     "aliases": [
+      "lisboa"
+     ],
+     "p": 0.18
+    },
+    {
+     "id": "hor",
+     "name": "Horta",
+     "aliases": [
+      "azores",
+      "faial"
+     ],
+     "p": 0.14
+    },
+    {
+     "id": "sou",
+     "name": "Southampton",
+     "aliases": [],
+     "p": 0.12
+    },
+    {
+     "id": "mrs",
+     "name": "Marseille",
+     "aliases": [
+      "marseilles"
+     ],
+     "p": 0.12
+    },
+    {
+     "id": "foynes",
+     "name": "Foynes",
+     "aliases": [],
+     "p": 0.12
+    },
+    {
+     "id": "botwood",
+     "name": "Botwood",
+     "aliases": [
+      "newfoundland"
+     ],
+     "p": 0.08
+    },
+    {
+     "id": "shediac",
+     "name": "Shediac",
+     "aliases": [
+      "new brunswick"
+     ],
+     "p": 0.06
+    }
+   ],
+   "review": "Southern route (Dixie Clipper, 28 Jun 1939): Port Washington–Horta–Lisbon–Marseille. Northern route (Yankee Clipper, Jul 1939): Port Washington–Shediac–Botwood–Foynes–Southampton. Later winter stops (Bermuda, Baltimore) not accepted."
+  },
+  {
+   "id": "routes-wright-amendment-states",
+   "text": "Name a state Love Field could serve under Wright rules",
+   "kind": "state",
+   "difficulty": 3,
+   "answers": [
+    {
+     "id": "tx",
+     "name": "Texas",
+     "aliases": [],
+     "p": 0.25
+    },
+    {
+     "id": "ok",
+     "name": "Oklahoma",
+     "aliases": [],
+     "p": 0.15
+    },
+    {
+     "id": "la",
+     "name": "Louisiana",
+     "aliases": [],
+     "p": 0.15
+    },
+    {
+     "id": "ar",
+     "name": "Arkansas",
+     "aliases": [],
+     "p": 0.1
+    },
+    {
+     "id": "nm",
+     "name": "New Mexico",
+     "aliases": [],
+     "p": 0.1
+    },
+    {
+     "id": "ks",
+     "name": "Kansas",
+     "aliases": [],
+     "p": 0.07
+    },
+    {
+     "id": "mo",
+     "name": "Missouri",
+     "aliases": [],
+     "p": 0.07
+    },
+    {
+     "id": "ms",
+     "name": "Mississippi",
+     "aliases": [],
+     "p": 0.06
+    },
+    {
+     "id": "al",
+     "name": "Alabama",
+     "aliases": [],
+     "p": 0.05
+    }
+   ],
+   "review": "Wright Amendment (1979): Texas plus Louisiana, Arkansas, Oklahoma, New Mexico; Shelby Amendment (1997) added Alabama, Kansas, Mississippi; 2005 added Missouri. Repealed Oct 2014."
+  },
+  {
+   "id": "routes-wallaby-route-1952",
+   "text": "Name a stop on Qantas's Wallaby Route (1952)",
+   "kind": "place",
+   "difficulty": 3,
+   "answers": [
+    {
+     "id": "syd",
+     "name": "Sydney",
+     "aliases": [],
+     "p": 0.2
+    },
+    {
+     "id": "jnb",
+     "name": "Johannesburg",
+     "aliases": [
+      "joburg",
+      "jo'burg"
+     ],
+     "p": 0.2
+    },
+    {
+     "id": "per",
+     "name": "Perth",
+     "aliases": [],
+     "p": 0.2
+    },
+    {
+     "id": "mru",
+     "name": "Mauritius",
+     "aliases": [
+      "plaisance"
+     ],
+     "p": 0.15
+    },
+    {
+     "id": "cocos",
+     "name": "Cocos (Keeling) Islands",
+     "aliases": [
+      "cocos islands",
+      "cocos",
+      "keeling islands",
+      "cocos keeling"
+     ],
+     "p": 0.15
+    },
+    {
+     "id": "mel",
+     "name": "Melbourne",
+     "aliases": [],
+     "p": 0.05
+    },
+    {
+     "id": "run",
+     "name": "Réunion",
+     "aliases": [],
+     "p": 0.05
+    }
+   ],
+   "review": "Qantas Constellation Sydney–Johannesburg from 1 Sep 1952 via Perth, Cocos (Keeling) Islands and Mauritius; eastbound added Réunion. Melbourne was a stop on the 1948 survey flight — included; verify."
+  },
+  {
+   "id": "routes-north-atlantic-oceanic-areas",
+   "text": "Name a North Atlantic oceanic control area",
+   "kind": "airspace",
+   "difficulty": 3,
+   "answers": [
+    {
+     "id": "shanwick",
+     "name": "Shanwick",
+     "aliases": [
+      "shanwick oceanic",
+      "shannon prestwick",
+      "prestwick"
+     ],
+     "p": 0.35
+    },
+    {
+     "id": "gander",
+     "name": "Gander Oceanic",
+     "aliases": [
+      "gander"
+     ],
+     "p": 0.35
+    },
+    {
+     "id": "reykjavik",
+     "name": "Reykjavik",
+     "aliases": [
+      "reykjavik oceanic",
+      "iceland",
+      "reykjavik control"
+     ],
+     "p": 0.1
+    },
+    {
+     "id": "santamaria",
+     "name": "Santa Maria",
+     "aliases": [
+      "santa maria oceanic",
+      "azores"
+     ],
+     "p": 0.08
+    },
+    {
+     "id": "newyork",
+     "name": "New York Oceanic",
+     "aliases": [
+      "new york",
+      "new york oceanic east"
+     ],
+     "p": 0.08
+    },
+    {
+     "id": "bodo",
+     "name": "Bodø Oceanic",
+     "aliases": [
+      "bodo",
+      "bodø"
+     ],
+     "p": 0.04
+    }
+   ],
+   "review": "The six ICAO North Atlantic (NAT) oceanic control areas."
+  },
+  {
+   "id": "routes-us-artcc-centers",
+   "text": "Name a US Air Route Traffic Control Center (ARTCC)",
+   "kind": "center",
+   "difficulty": 3,
+   "answers": [
+    {
+     "id": "zny",
+     "name": "New York",
+     "aliases": [
+      "zny",
+      "new york center",
+      "ronkonkoma"
+     ],
+     "p": 0.0985
+    },
+    {
+     "id": "zau",
+     "name": "Chicago",
+     "aliases": [
+      "zau",
+      "chicago center",
+      "aurora"
+     ],
+     "p": 0.0887
+    },
+    {
+     "id": "zla",
+     "name": "Los Angeles",
+     "aliases": [
+      "zla",
+      "la center",
+      "palmdale"
+     ],
+     "p": 0.0788
+    },
+    {
+     "id": "ztl",
+     "name": "Atlanta",
+     "aliases": [
+      "ztl",
+      "atlanta center",
+      "hampton"
+     ],
+     "p": 0.0788
+    },
+    {
+     "id": "zdc",
+     "name": "Washington",
+     "aliases": [
+      "zdc",
+      "washington center",
+      "leesburg"
+     ],
+     "p": 0.069
+    },
+    {
+     "id": "zbw",
+     "name": "Boston",
+     "aliases": [
+      "zbw",
+      "boston center",
+      "nashua"
+     ],
+     "p": 0.0591
+    },
+    {
+     "id": "zma",
+     "name": "Miami",
+     "aliases": [
+      "zma",
+      "miami center"
+     ],
+     "p": 0.0591
+    },
+    {
+     "id": "zdv",
+     "name": "Denver",
+     "aliases": [
+      "zdv",
+      "denver center",
+      "longmont"
+     ],
+     "p": 0.0493
+    },
+    {
+     "id": "zfw",
+     "name": "Fort Worth",
+     "aliases": [
+      "zfw",
+      "fort worth center"
+     ],
+     "p": 0.0493
+    },
+    {
+     "id": "zhu",
+     "name": "Houston",
+     "aliases": [
+      "zhu",
+      "houston center"
+     ],
+     "p": 0.0493
+    },
+    {
+     "id": "zoa",
+     "name": "Oakland",
+     "aliases": [
+      "zoa",
+      "oakland center",
+      "fremont"
+     ],
+     "p": 0.0394
+    },
+    {
+     "id": "zse",
+     "name": "Seattle",
+     "aliases": [
+      "zse",
+      "seattle center",
+      "auburn"
+     ],
+     "p": 0.0394
+    },
+    {
+     "id": "zjx",
+     "name": "Jacksonville",
+     "aliases": [
+      "zjx",
+      "jacksonville center",
+      "hilliard"
+     ],
+     "p": 0.0296
+    },
+    {
+     "id": "zme",
+     "name": "Memphis",
+     "aliases": [
+      "zme",
+      "memphis center"
+     ],
+     "p": 0.0296
+    },
+    {
+     "id": "zid",
+     "name": "Indianapolis",
+     "aliases": [
+      "zid",
+      "indianapolis center",
+      "indy center"
+     ],
+     "p": 0.0296
+    },
+    {
+     "id": "zob",
+     "name": "Cleveland",
+     "aliases": [
+      "zob",
+      "cleveland center",
+      "oberlin"
+     ],
+     "p": 0.0296
+    },
+    {
+     "id": "zkc",
+     "name": "Kansas City",
+     "aliases": [
+      "zkc",
+      "kansas city center",
+      "olathe"
+     ],
+     "p": 0.0296
+    },
+    {
+     "id": "zmp",
+     "name": "Minneapolis",
+     "aliases": [
+      "zmp",
+      "minneapolis center",
+      "farmington"
+     ],
+     "p": 0.0296
+    },
+    {
+     "id": "zlc",
+     "name": "Salt Lake City",
+     "aliases": [
+      "zlc",
+      "salt lake center",
+      "salt lake"
+     ],
+     "p": 0.0197
+    },
+    {
+     "id": "zab",
+     "name": "Albuquerque",
+     "aliases": [
+      "zab",
+      "albuquerque center"
+     ],
+     "p": 0.0197
+    },
+    {
+     "id": "zan",
+     "name": "Anchorage",
+     "aliases": [
+      "zan",
+      "anchorage center"
+     ],
+     "p": 0.0148
+    },
+    {
+     "id": "zhn",
+     "name": "Honolulu",
+     "aliases": [
+      "zhn",
+      "honolulu control facility",
+      "honolulu center"
+     ],
+     "p": 0.0099
+    }
+   ],
+   "review": "20 CONUS ARTCCs plus Anchorage and Honolulu (Honolulu Control Facility). Guam and San Juan are CERAPs, not ARTCCs — not accepted."
+  },
+  {
+   "id": "routes-canada-area-control-centres",
+   "text": "Name a NAV CANADA area control centre",
+   "kind": "center",
+   "difficulty": 3,
+   "answers": [
+    {
+     "id": "yyz",
+     "name": "Toronto",
+     "aliases": [
+      "toronto centre",
+      "toronto acc"
+     ],
+     "p": 0.22
+    },
+    {
+     "id": "yul",
+     "name": "Montreal",
+     "aliases": [
+      "montreal centre",
+      "montreal acc"
+     ],
+     "p": 0.18
+    },
+    {
+     "id": "yvr",
+     "name": "Vancouver",
+     "aliases": [
+      "vancouver centre",
+      "vancouver acc"
+     ],
+     "p": 0.18
+    },
+    {
+     "id": "yqx",
+     "name": "Gander",
+     "aliases": [
+      "gander centre",
+      "gander acc"
+     ],
+     "p": 0.15
+    },
+    {
+     "id": "ywg",
+     "name": "Winnipeg",
+     "aliases": [
+      "winnipeg centre",
+      "winnipeg acc"
+     ],
+     "p": 0.1
+    },
+    {
+     "id": "yeg",
+     "name": "Edmonton",
+     "aliases": [
+      "edmonton centre",
+      "edmonton acc"
+     ],
+     "p": 0.1
+    },
+    {
+     "id": "yqm",
+     "name": "Moncton",
+     "aliases": [
+      "moncton centre",
+      "moncton acc"
+     ],
+     "p": 0.07
+    }
+   ],
+   "review": "NAV CANADA's seven ACCs: Gander, Moncton, Montreal, Toronto, Winnipeg, Edmonton, Vancouver."
+  },
+  {
+   "id": "routes-berlin-airlift-airfields",
+   "text": "Name an airfield used for Berlin Airlift flights",
+   "kind": "airfield",
+   "difficulty": 3,
+   "answers": [
+    {
+     "id": "thf",
+     "name": "Tempelhof",
+     "aliases": [
+      "berlin",
+      "berlin tempelhof"
+     ],
+     "p": 0.35
+    },
+    {
+     "id": "rhm",
+     "name": "Rhein-Main",
+     "aliases": [
+      "frankfurt",
+      "rhein main air base"
+     ],
+     "p": 0.15
+    },
+    {
+     "id": "wie",
+     "name": "Wiesbaden",
+     "aliases": [
+      "wiesbaden erbenheim",
+      "erbenheim"
+     ],
+     "p": 0.1
+    },
+    {
+     "id": "gatow",
+     "name": "Gatow",
+     "aliases": [
+      "raf gatow",
+      "berlin gatow"
+     ],
+     "p": 0.1
+    },
+    {
+     "id": "txl",
+     "name": "Tegel",
+     "aliases": [
+      "berlin tegel"
+     ],
+     "p": 0.1
+    },
+    {
+     "id": "celle",
+     "name": "Celle",
+     "aliases": [
+      "raf celle"
+     ],
+     "p": 0.04
+    },
+    {
+     "id": "fassberg",
+     "name": "Fassberg",
+     "aliases": [
+      "faßberg",
+      "raf fassberg"
+     ],
+     "p": 0.04
+    },
+    {
+     "id": "wunstorf",
+     "name": "Wunstorf",
+     "aliases": [
+      "raf wunstorf"
+     ],
+     "p": 0.04
+    },
+    {
+     "id": "havel",
+     "name": "Havel lake",
+     "aliases": [
+      "havel",
+      "havelsee"
+     ],
+     "p": 0.02
+    },
+    {
+     "id": "lubeck",
+     "name": "Lübeck",
+     "aliases": [
+      "lubeck",
+      "luebeck",
+      "blankensee"
+     ],
+     "p": 0.02
+    },
+    {
+     "id": "ham",
+     "name": "Fuhlsbüttel",
+     "aliases": [
+      "hamburg",
+      "fuhlsbuttel",
+      "fuhlsbuettel"
+     ],
+     "p": 0.02
+    },
+    {
+     "id": "schleswig",
+     "name": "Schleswigland",
+     "aliases": [
+      "schleswig"
+     ],
+     "p": 0.01
+    },
+    {
+     "id": "fink",
+     "name": "Finkenwerder",
+     "aliases": [
+      "hamburg finkenwerder"
+     ],
+     "p": 0.01
+    }
+   ],
+   "review": "1948–49. US zone: Rhein-Main, Wiesbaden; British zone: Wunstorf, Fassberg, Celle, Lübeck, Schleswigland, Fuhlsbüttel, Finkenwerder (flying boats to Havel lake); Berlin: Tempelhof, Gatow, Tegel. Maintenance bases (Burtonwood, Oberpfaffenhofen) excluded."
+  }
+ ]
+}
