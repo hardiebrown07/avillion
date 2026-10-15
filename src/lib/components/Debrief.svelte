@@ -240,7 +240,7 @@
 				<div class="relative flex items-center justify-between gap-2">
 					<div class="flex min-w-0 items-center gap-2">
 						<span class="rounded px-1.5 py-0.5 font-label-sm text-label-sm {apex ? 'bg-tertiary-fixed-dim font-bold text-on-tertiary-fixed' : 'bg-surface-container-high text-primary'}">{String(i + 1).padStart(2, '0')}</span>
-						<span class="truncate font-label-sm text-label-sm uppercase {apex ? 'font-bold text-tertiary' : 'text-on-surface-variant'}">{r.text.replace(/^Name (a|an|any) /i, '')}</span>
+						<span class="line-clamp-2 font-label-sm text-label-sm uppercase {apex ? 'font-bold text-tertiary' : 'text-on-surface-variant'}">{r.text.replace(/^Name (a|an|any|one of the|the) /i, '')}</span>
 					</div>
 					<span class="flex-shrink-0 rounded px-2 py-0.5 font-label-sm text-label-sm font-bold uppercase tracking-wider {r.answer ? chip[r.tone ?? 'common'] : 'bg-error-container text-on-error-container'}">
 						{r.answer ? (apex ? '★ ' : '') + r.label : 'NO CONTACT'}

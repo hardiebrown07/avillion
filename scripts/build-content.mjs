@@ -57,8 +57,12 @@ for (const f of files) {
 }
 
 const prompts = {};
+const seenText = new Map();
 const addPrompt = (p) => {
 	if (prompts[p.id]) throw new Error(`duplicate prompt id ${p.id}`);
+	const key = p.text.toLowerCase().replace(/[^a-z0-9]/g, '');
+	if (seenText.has(key)) throw new Error(`"${p.text}" is asked by both ${seenText.get(key)} and ${p.id}`);
+	seenText.set(key, p.id);
 	prompts[p.id] = {
 		text: p.text,
 		kind: p.kind,
