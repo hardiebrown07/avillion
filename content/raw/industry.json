@@ -13583,6 +13583,4920 @@
         }
       ],
       "review": "Includes pre-war ANT designs. Tu-214 kept separate from Tu-204; Tu-142 separate from Tu-95."
+    },
+    {
+      "id": "industry-pilatus-aircraft",
+      "text": "Name a Pilatus aircraft",
+      "kind": "aircraft",
+      "difficulty": 2,
+      "answers": [
+        {
+          "id": "pc12",
+          "name": "PC-12",
+          "aliases": [
+            "pc12",
+            "pc12 ngx",
+            "pc12 ng",
+            "u28",
+            "u28a"
+          ],
+          "p": 0.3688
+        },
+        {
+          "id": "pc24",
+          "name": "PC-24",
+          "aliases": [
+            "pc24",
+            "super versatile jet"
+          ],
+          "p": 0.2107
+        },
+        {
+          "id": "pc6",
+          "name": "PC-6 Porter",
+          "aliases": [
+            "pc6",
+            "porter",
+            "turbo porter"
+          ],
+          "p": 0.1264
+        },
+        {
+          "id": "pc7",
+          "name": "PC-7",
+          "aliases": [
+            "pc7",
+            "pc7 mkii",
+            "pc7 mk ii"
+          ],
+          "p": 0.0843
+        },
+        {
+          "id": "pc9",
+          "name": "PC-9",
+          "aliases": [
+            "pc9",
+            "pc9m"
+          ],
+          "p": 0.0738
+        },
+        {
+          "id": "pc21",
+          "name": "PC-21",
+          "aliases": [
+            "pc21"
+          ],
+          "p": 0.1054
+        },
+        {
+          "id": "pc8",
+          "name": "PC-8 Twin Porter",
+          "aliases": [
+            "pc8",
+            "twin porter"
+          ],
+          "p": 0.0021
+        },
+        {
+          "id": "b4",
+          "name": "B4",
+          "aliases": [
+            "pc11",
+            "b4 pc11"
+          ],
+          "p": 0.0053
+        },
+        {
+          "id": "p2",
+          "name": "P-2",
+          "aliases": [
+            "p2"
+          ],
+          "p": 0.0053
+        },
+        {
+          "id": "p3",
+          "name": "P-3",
+          "aliases": [
+            "p3"
+          ],
+          "p": 0.0053
+        },
+        {
+          "id": "p4",
+          "name": "P-4",
+          "aliases": [
+            "p4"
+          ],
+          "p": 0.0011
+        },
+        {
+          "id": "sb2",
+          "name": "SB-2 Pelican",
+          "aliases": [
+            "sb2",
+            "pelican"
+          ],
+          "p": 0.0011
+        },
+        {
+          "id": "islander",
+          "name": "Britten-Norman Islander",
+          "aliases": [
+            "islander",
+            "bn2",
+            "pilatus britten norman",
+            "trislander",
+            "defender"
+          ],
+          "p": 0.0105
+        }
+      ],
+      "review": "Britten-Norman Islander included (built as Pilatus Britten-Norman 1979-1998) - check. B4 glider = PC-11."
+    },
+    {
+      "id": "industry-cessna-twin",
+      "text": "Name a Cessna twin (piston or turboprop) model",
+      "kind": "aircraft",
+      "difficulty": 2,
+      "answers": [
+        {
+          "id": "c310",
+          "name": "Cessna 310",
+          "aliases": [
+            "310",
+            "c310",
+            "u3",
+            "blue canoe",
+            "l27",
+            "t310"
+          ],
+          "p": 0.2841
+        },
+        {
+          "id": "c337",
+          "name": "Cessna 337 Skymaster",
+          "aliases": [
+            "337",
+            "336",
+            "c337",
+            "c336",
+            "skymaster",
+            "o2",
+            "o2 skymaster",
+            "push pull",
+            "mixmaster",
+            "super skymaster"
+          ],
+          "p": 0.1705
+        },
+        {
+          "id": "c340",
+          "name": "Cessna 340",
+          "aliases": [
+            "340",
+            "c340",
+            "340a"
+          ],
+          "p": 0.0795
+        },
+        {
+          "id": "c414",
+          "name": "Cessna 414 Chancellor",
+          "aliases": [
+            "414",
+            "c414",
+            "chancellor",
+            "414a"
+          ],
+          "p": 0.0795
+        },
+        {
+          "id": "c421",
+          "name": "Cessna 421 Golden Eagle",
+          "aliases": [
+            "421",
+            "c421",
+            "golden eagle",
+            "421c"
+          ],
+          "p": 0.0909
+        },
+        {
+          "id": "c402",
+          "name": "Cessna 402",
+          "aliases": [
+            "402",
+            "c402",
+            "utiliner",
+            "businessliner"
+          ],
+          "p": 0.0568
+        },
+        {
+          "id": "c401",
+          "name": "Cessna 401",
+          "aliases": [
+            "401",
+            "c401"
+          ],
+          "p": 0.0227
+        },
+        {
+          "id": "c404",
+          "name": "Cessna 404 Titan",
+          "aliases": [
+            "404",
+            "c404",
+            "titan",
+            "c28"
+          ],
+          "p": 0.0341
+        },
+        {
+          "id": "c411",
+          "name": "Cessna 411",
+          "aliases": [
+            "411",
+            "c411"
+          ],
+          "p": 0.0114
+        },
+        {
+          "id": "c320",
+          "name": "Cessna 320 Skyknight",
+          "aliases": [
+            "320",
+            "c320",
+            "skyknight"
+          ],
+          "p": 0.0114
+        },
+        {
+          "id": "c335",
+          "name": "Cessna 335",
+          "aliases": [
+            "335",
+            "c335"
+          ],
+          "p": 0.0057
+        },
+        {
+          "id": "c303",
+          "name": "Cessna 303 Crusader",
+          "aliases": [
+            "303",
+            "c303",
+            "crusader",
+            "t303"
+          ],
+          "p": 0.0114
+        },
+        {
+          "id": "c425",
+          "name": "Cessna 425 Conquest I",
+          "aliases": [
+            "425",
+            "conquest i",
+            "conquest 1",
+            "corsair",
+            "c425"
+          ],
+          "p": 0.0227
+        },
+        {
+          "id": "c441",
+          "name": "Cessna 441 Conquest II",
+          "aliases": [
+            "441",
+            "conquest ii",
+            "conquest 2",
+            "conquest",
+            "c441"
+          ],
+          "p": 0.0341
+        },
+        {
+          "id": "c408",
+          "name": "Cessna 408 SkyCourier",
+          "aliases": [
+            "408",
+            "skycourier",
+            "sky courier"
+          ],
+          "p": 0.0568
+        },
+        {
+          "id": "t50",
+          "name": "Cessna T-50 Bobcat",
+          "aliases": [
+            "t50",
+            "bobcat",
+            "crane",
+            "uc78",
+            "at17",
+            "bamboo bomber"
+          ],
+          "p": 0.0227
+        },
+        {
+          "id": "f406",
+          "name": "F406 Caravan II",
+          "aliases": [
+            "406",
+            "f406",
+            "caravan ii",
+            "reims caravan ii"
+          ],
+          "p": 0.0057
+        }
+      ],
+      "review": "Citation jets and the T-37 excluded by the text. F406 Caravan II (Reims-built Cessna design) included. Bare \"conquest\" maps to the 441."
+    },
+    {
+      "id": "industry-ilyushin-aircraft",
+      "text": "Name an Ilyushin aircraft",
+      "kind": "aircraft",
+      "difficulty": 2,
+      "answers": [
+        {
+          "id": "il76",
+          "name": "Il-76",
+          "aliases": [
+            "il76",
+            "candid",
+            "il76md",
+            "il76td"
+          ],
+          "p": 0.2665
+        },
+        {
+          "id": "il62",
+          "name": "Il-62",
+          "aliases": [
+            "il62",
+            "classic"
+          ],
+          "p": 0.1279
+        },
+        {
+          "id": "il96",
+          "name": "Il-96",
+          "aliases": [
+            "il96",
+            "il96 300",
+            "il96 400"
+          ],
+          "p": 0.1279
+        },
+        {
+          "id": "il86",
+          "name": "Il-86",
+          "aliases": [
+            "il86",
+            "camber"
+          ],
+          "p": 0.0853
+        },
+        {
+          "id": "il2",
+          "name": "Il-2 Shturmovik",
+          "aliases": [
+            "il2",
+            "shturmovik",
+            "sturmovik",
+            "flying tank",
+            "black death"
+          ],
+          "p": 0.1599
+        },
+        {
+          "id": "il18",
+          "name": "Il-18",
+          "aliases": [
+            "il18",
+            "coot"
+          ],
+          "p": 0.064
+        },
+        {
+          "id": "il14",
+          "name": "Il-14",
+          "aliases": [
+            "il14",
+            "crate"
+          ],
+          "p": 0.0213
+        },
+        {
+          "id": "il12",
+          "name": "Il-12",
+          "aliases": [
+            "il12",
+            "coach"
+          ],
+          "p": 0.0107
+        },
+        {
+          "id": "il28",
+          "name": "Il-28",
+          "aliases": [
+            "il28",
+            "beagle"
+          ],
+          "p": 0.032
+        },
+        {
+          "id": "il38",
+          "name": "Il-38",
+          "aliases": [
+            "il38",
+            "may"
+          ],
+          "p": 0.0213
+        },
+        {
+          "id": "il78",
+          "name": "Il-78",
+          "aliases": [
+            "il78",
+            "midas"
+          ],
+          "p": 0.0213
+        },
+        {
+          "id": "il114",
+          "name": "Il-114",
+          "aliases": [
+            "il114"
+          ],
+          "p": 0.0213
+        },
+        {
+          "id": "il10",
+          "name": "Il-10",
+          "aliases": [
+            "il10",
+            "beast"
+          ],
+          "p": 0.0107
+        },
+        {
+          "id": "il4",
+          "name": "Il-4",
+          "aliases": [
+            "il4",
+            "db3"
+          ],
+          "p": 0.0053
+        },
+        {
+          "id": "il20",
+          "name": "Il-20",
+          "aliases": [
+            "il20"
+          ],
+          "p": 0.0053
+        },
+        {
+          "id": "il22",
+          "name": "Il-22",
+          "aliases": [
+            "il22"
+          ],
+          "p": 0.0021
+        },
+        {
+          "id": "il80",
+          "name": "Il-80",
+          "aliases": [
+            "il80",
+            "maxdome"
+          ],
+          "p": 0.0032
+        },
+        {
+          "id": "il82",
+          "name": "Il-82",
+          "aliases": [
+            "il82"
+          ],
+          "p": 0.0011
+        },
+        {
+          "id": "il103",
+          "name": "Il-103",
+          "aliases": [
+            "il103"
+          ],
+          "p": 0.0021
+        },
+        {
+          "id": "il112",
+          "name": "Il-112",
+          "aliases": [
+            "il112"
+          ],
+          "p": 0.0053
+        },
+        {
+          "id": "il40",
+          "name": "Il-40",
+          "aliases": [
+            "il40",
+            "brawny"
+          ],
+          "p": 0.0021
+        },
+        {
+          "id": "il54",
+          "name": "Il-54",
+          "aliases": [
+            "il54"
+          ],
+          "p": 0.0011
+        },
+        {
+          "id": "il46",
+          "name": "Il-46",
+          "aliases": [
+            "il46"
+          ],
+          "p": 0.0011
+        },
+        {
+          "id": "il102",
+          "name": "Il-102",
+          "aliases": [
+            "il102"
+          ],
+          "p": 0.0011
+        }
+      ],
+      "review": "Il-20 designation covers both the 1948 attack prototype and the Il-18-based ELINT aircraft; one answer. A-50 excluded (Beriev)."
+    },
+    {
+      "id": "industry-saab-aircraft",
+      "text": "Name a Saab aircraft",
+      "kind": "aircraft",
+      "difficulty": 2,
+      "answers": [
+        {
+          "id": "gripen",
+          "name": "JAS 39 Gripen",
+          "aliases": [
+            "gripen",
+            "jas39",
+            "39",
+            "gripen e",
+            "gripen ng"
+          ],
+          "p": 0.325
+        },
+        {
+          "id": "viggen",
+          "name": "37 Viggen",
+          "aliases": [
+            "viggen",
+            "37",
+            "aj37",
+            "ja37"
+          ],
+          "p": 0.1625
+        },
+        {
+          "id": "draken",
+          "name": "35 Draken",
+          "aliases": [
+            "draken",
+            "35",
+            "j35"
+          ],
+          "p": 0.13
+        },
+        {
+          "id": "lansen",
+          "name": "32 Lansen",
+          "aliases": [
+            "lansen",
+            "32",
+            "a32",
+            "j32"
+          ],
+          "p": 0.0433
+        },
+        {
+          "id": "tunnan",
+          "name": "29 Tunnan",
+          "aliases": [
+            "tunnan",
+            "29",
+            "j29",
+            "flying barrel"
+          ],
+          "p": 0.0542
+        },
+        {
+          "id": "s340",
+          "name": "Saab 340",
+          "aliases": [
+            "340",
+            "sf340",
+            "saab fairchild 340"
+          ],
+          "p": 0.0867
+        },
+        {
+          "id": "s2000",
+          "name": "Saab 2000",
+          "aliases": [
+            "2000"
+          ],
+          "p": 0.0542
+        },
+        {
+          "id": "s105",
+          "name": "Saab 105",
+          "aliases": [
+            "105",
+            "sk60"
+          ],
+          "p": 0.0325
+        },
+        {
+          "id": "safir",
+          "name": "Saab 91 Safir",
+          "aliases": [
+            "safir",
+            "91"
+          ],
+          "p": 0.0217
+        },
+        {
+          "id": "scandia",
+          "name": "Saab 90 Scandia",
+          "aliases": [
+            "scandia",
+            "90"
+          ],
+          "p": 0.0108
+        },
+        {
+          "id": "s21",
+          "name": "Saab 21",
+          "aliases": [
+            "21",
+            "j21",
+            "21r",
+            "j21r"
+          ],
+          "p": 0.0217
+        },
+        {
+          "id": "s17",
+          "name": "Saab 17",
+          "aliases": [
+            "17",
+            "b17"
+          ],
+          "p": 0.0054
+        },
+        {
+          "id": "s18",
+          "name": "Saab 18",
+          "aliases": [
+            "18",
+            "b18"
+          ],
+          "p": 0.0054
+        },
+        {
+          "id": "mfi15",
+          "name": "MFI-15 Safari",
+          "aliases": [
+            "mfi15",
+            "safari",
+            "supporter",
+            "mfi17",
+            "t17"
+          ],
+          "p": 0.0108
+        },
+        {
+          "id": "globaleye",
+          "name": "GlobalEye",
+          "aliases": [],
+          "p": 0.0217
+        },
+        {
+          "id": "s210",
+          "name": "Saab 210",
+          "aliases": [
+            "210",
+            "lill draken"
+          ],
+          "p": 0.0011
+        },
+        {
+          "id": "skeldar",
+          "name": "Skeldar",
+          "aliases": [],
+          "p": 0.0022
+        },
+        {
+          "id": "t7",
+          "name": "T-7 Red Hawk",
+          "aliases": [
+            "t7",
+            "red hawk",
+            "t7a"
+          ],
+          "p": 0.0108
+        }
+      ],
+      "review": "Bare type numbers (35, 37, 39 etc.) accepted as aliases. Boeing-Saab T-7 Red Hawk included at low weight (co-developed, Saab builds aft section) - check."
+    },
+    {
+      "id": "industry-supermarine-aircraft",
+      "text": "Name a Supermarine aircraft",
+      "kind": "aircraft",
+      "difficulty": 2,
+      "answers": [
+        {
+          "id": "spitfire",
+          "name": "Spitfire",
+          "aliases": [
+            "spit"
+          ],
+          "p": 0.6048
+        },
+        {
+          "id": "seafire",
+          "name": "Seafire",
+          "aliases": [],
+          "p": 0.0672
+        },
+        {
+          "id": "walrus",
+          "name": "Walrus",
+          "aliases": [
+            "shagbat"
+          ],
+          "p": 0.0806
+        },
+        {
+          "id": "s6b",
+          "name": "S.6B",
+          "aliases": [
+            "s6b",
+            "s6"
+          ],
+          "p": 0.0806
+        },
+        {
+          "id": "s5",
+          "name": "S.5",
+          "aliases": [
+            "s5"
+          ],
+          "p": 0.0269
+        },
+        {
+          "id": "s4",
+          "name": "S.4",
+          "aliases": [
+            "s4"
+          ],
+          "p": 0.0067
+        },
+        {
+          "id": "swift",
+          "name": "Swift",
+          "aliases": [],
+          "p": 0.0403
+        },
+        {
+          "id": "attacker",
+          "name": "Attacker",
+          "aliases": [],
+          "p": 0.0134
+        },
+        {
+          "id": "scimitar",
+          "name": "Scimitar",
+          "aliases": [
+            "type 525"
+          ],
+          "p": 0.0269
+        },
+        {
+          "id": "spiteful",
+          "name": "Spiteful",
+          "aliases": [],
+          "p": 0.0067
+        },
+        {
+          "id": "seafang",
+          "name": "Seafang",
+          "aliases": [],
+          "p": 0.004
+        },
+        {
+          "id": "seaotter",
+          "name": "Sea Otter",
+          "aliases": [],
+          "p": 0.0067
+        },
+        {
+          "id": "stranraer",
+          "name": "Stranraer",
+          "aliases": [],
+          "p": 0.0067
+        },
+        {
+          "id": "southampton",
+          "name": "Southampton",
+          "aliases": [],
+          "p": 0.0067
+        },
+        {
+          "id": "scapa",
+          "name": "Scapa",
+          "aliases": [],
+          "p": 0.0027
+        },
+        {
+          "id": "sealion",
+          "name": "Sea Lion",
+          "aliases": [
+            "sea lion ii"
+          ],
+          "p": 0.0067
+        },
+        {
+          "id": "seagull",
+          "name": "Seagull",
+          "aliases": [],
+          "p": 0.0027
+        },
+        {
+          "id": "seaeagle",
+          "name": "Sea Eagle",
+          "aliases": [],
+          "p": 0.0013
+        },
+        {
+          "id": "type224",
+          "name": "Type 224",
+          "aliases": [
+            "224"
+          ],
+          "p": 0.0027
+        },
+        {
+          "id": "nighthawk",
+          "name": "Nighthawk",
+          "aliases": [],
+          "p": 0.0013
+        },
+        {
+          "id": "channel",
+          "name": "Channel",
+          "aliases": [],
+          "p": 0.0013
+        },
+        {
+          "id": "swan",
+          "name": "Swan",
+          "aliases": [],
+          "p": 0.0013
+        },
+        {
+          "id": "airyacht",
+          "name": "Air Yacht",
+          "aliases": [],
+          "p": 0.0013
+        }
+      ],
+      "review": "S.6 and S.6B merged. Seagull covers both the 1921 amphibian and the 1948 ASR Seagull."
+    },
+    {
+      "id": "industry-diamond-aircraft",
+      "text": "Name a Diamond Aircraft model",
+      "kind": "aircraft",
+      "difficulty": 2,
+      "answers": [
+        {
+          "id": "da40",
+          "name": "DA40 Diamond Star",
+          "aliases": [
+            "da40",
+            "diamond star",
+            "da40 ng",
+            "da40 xlt",
+            "da40 tdi"
+          ],
+          "p": 0.3158
+        },
+        {
+          "id": "da42",
+          "name": "DA42 Twin Star",
+          "aliases": [
+            "da42",
+            "twin star",
+            "twinstar",
+            "da42 vi",
+            "da42 ng",
+            "da42 mpp"
+          ],
+          "p": 0.2632
+        },
+        {
+          "id": "da20",
+          "name": "DA20 Katana",
+          "aliases": [
+            "da20",
+            "katana",
+            "da20 c1",
+            "dv20",
+            "dv20 katana"
+          ],
+          "p": 0.1579
+        },
+        {
+          "id": "da62",
+          "name": "DA62",
+          "aliases": [
+            "da62 mpp"
+          ],
+          "p": 0.1263
+        },
+        {
+          "id": "da50",
+          "name": "DA50",
+          "aliases": [
+            "da50 rg"
+          ],
+          "p": 0.0526
+        },
+        {
+          "id": "hk36",
+          "name": "HK36 Super Dimona",
+          "aliases": [
+            "hk36",
+            "super dimona",
+            "dimona",
+            "h36",
+            "xtreme"
+          ],
+          "p": 0.0316
+        },
+        {
+          "id": "djet",
+          "name": "D-Jet",
+          "aliases": [
+            "djet"
+          ],
+          "p": 0.0211
+        },
+        {
+          "id": "dart",
+          "name": "Dart",
+          "aliases": [
+            "dart 450",
+            "dart 550",
+            "dart 750"
+          ],
+          "p": 0.0211
+        },
+        {
+          "id": "eda40",
+          "name": "eDA40",
+          "aliases": [
+            "eda40"
+          ],
+          "p": 0.0105
+        }
+      ],
+      "review": "DV20 merged into DA20 Katana. D-Jet never certified (prototypes only)."
+    },
+    {
+      "id": "industry-dornier-aircraft",
+      "text": "Name a Dornier aircraft",
+      "kind": "aircraft",
+      "difficulty": 2,
+      "answers": [
+        {
+          "id": "do17",
+          "name": "Do 17",
+          "aliases": [
+            "do17",
+            "flying pencil",
+            "fliegender bleistift"
+          ],
+          "p": 0.1449
+        },
+        {
+          "id": "do217",
+          "name": "Do 217",
+          "aliases": [
+            "do217"
+          ],
+          "p": 0.0483
+        },
+        {
+          "id": "do335",
+          "name": "Do 335 Pfeil",
+          "aliases": [
+            "do335",
+            "pfeil",
+            "arrow"
+          ],
+          "p": 0.0966
+        },
+        {
+          "id": "dox",
+          "name": "Do X",
+          "aliases": [
+            "do x",
+            "dox"
+          ],
+          "p": 0.1812
+        },
+        {
+          "id": "do24",
+          "name": "Do 24",
+          "aliases": [
+            "do24"
+          ],
+          "p": 0.0604
+        },
+        {
+          "id": "do228",
+          "name": "Do 228",
+          "aliases": [
+            "do228",
+            "228"
+          ],
+          "p": 0.1449
+        },
+        {
+          "id": "do328",
+          "name": "Do 328",
+          "aliases": [
+            "do328",
+            "328"
+          ],
+          "p": 0.0725
+        },
+        {
+          "id": "do328jet",
+          "name": "328JET",
+          "aliases": [
+            "328jet",
+            "do328jet",
+            "envoy 3"
+          ],
+          "p": 0.0483
+        },
+        {
+          "id": "do27",
+          "name": "Do 27",
+          "aliases": [
+            "do27"
+          ],
+          "p": 0.0362
+        },
+        {
+          "id": "do28",
+          "name": "Do 28 Skyservant",
+          "aliases": [
+            "do28",
+            "skyservant"
+          ],
+          "p": 0.0242
+        },
+        {
+          "id": "do31",
+          "name": "Do 31",
+          "aliases": [
+            "do31"
+          ],
+          "p": 0.0242
+        },
+        {
+          "id": "wal",
+          "name": "Wal",
+          "aliases": [
+            "do j",
+            "dornier wal"
+          ],
+          "p": 0.0362
+        },
+        {
+          "id": "do18",
+          "name": "Do 18",
+          "aliases": [
+            "do18"
+          ],
+          "p": 0.0121
+        },
+        {
+          "id": "do19",
+          "name": "Do 19",
+          "aliases": [
+            "do19"
+          ],
+          "p": 0.006
+        },
+        {
+          "id": "do215",
+          "name": "Do 215",
+          "aliases": [
+            "do215"
+          ],
+          "p": 0.006
+        },
+        {
+          "id": "do26",
+          "name": "Do 26",
+          "aliases": [
+            "do26"
+          ],
+          "p": 0.0036
+        },
+        {
+          "id": "do29",
+          "name": "Do 29",
+          "aliases": [
+            "do29"
+          ],
+          "p": 0.0024
+        },
+        {
+          "id": "do128",
+          "name": "Do 128",
+          "aliases": [
+            "do128"
+          ],
+          "p": 0.0024
+        },
+        {
+          "id": "do11",
+          "name": "Do 11",
+          "aliases": [
+            "do11"
+          ],
+          "p": 0.0012
+        },
+        {
+          "id": "do22",
+          "name": "Do 22",
+          "aliases": [
+            "do22"
+          ],
+          "p": 0.0012
+        },
+        {
+          "id": "do23",
+          "name": "Do 23",
+          "aliases": [
+            "do23"
+          ],
+          "p": 0.0012
+        },
+        {
+          "id": "komet",
+          "name": "Komet",
+          "aliases": [
+            "dornier komet"
+          ],
+          "p": 0.0012
+        },
+        {
+          "id": "merkur",
+          "name": "Merkur",
+          "aliases": [
+            "dornier merkur"
+          ],
+          "p": 0.0024
+        },
+        {
+          "id": "seastar",
+          "name": "Seastar",
+          "aliases": [
+            "cd2"
+          ],
+          "p": 0.006
+        },
+        {
+          "id": "alphajet",
+          "name": "Alpha Jet",
+          "aliases": [
+            "alpha jet"
+          ],
+          "p": 0.0362
+        }
+      ],
+      "review": "Alpha Jet (Dassault-Dornier) included. Fairchild Dornier 728JET excluded (never flew)."
+    },
+    {
+      "id": "industry-fokker-aircraft",
+      "text": "Name a Fokker aircraft",
+      "kind": "aircraft",
+      "difficulty": 2,
+      "answers": [
+        {
+          "id": "dr1",
+          "name": "Dr.I Triplane",
+          "aliases": [
+            "dr1",
+            "dri",
+            "dr i",
+            "triplane",
+            "fokker triplane"
+          ],
+          "p": 0.2612
+        },
+        {
+          "id": "d7",
+          "name": "D.VII",
+          "aliases": [
+            "d7",
+            "dvii",
+            "d vii"
+          ],
+          "p": 0.0836
+        },
+        {
+          "id": "e1",
+          "name": "Eindecker",
+          "aliases": [
+            "e1",
+            "ei",
+            "eiii",
+            "e iii",
+            "e iv",
+            "fokker eindecker"
+          ],
+          "p": 0.0836
+        },
+        {
+          "id": "d8",
+          "name": "D.VIII",
+          "aliases": [
+            "d8",
+            "dviii",
+            "ev",
+            "e v"
+          ],
+          "p": 0.0209
+        },
+        {
+          "id": "d6",
+          "name": "D.VI",
+          "aliases": [
+            "d6",
+            "dvi"
+          ],
+          "p": 0.0021
+        },
+        {
+          "id": "f27",
+          "name": "F27 Friendship",
+          "aliases": [
+            "f27",
+            "friendship",
+            "fh227",
+            "fairchild f27"
+          ],
+          "p": 0.1254
+        },
+        {
+          "id": "f28",
+          "name": "F28 Fellowship",
+          "aliases": [
+            "f28",
+            "fellowship"
+          ],
+          "p": 0.0731
+        },
+        {
+          "id": "f50",
+          "name": "Fokker 50",
+          "aliases": [
+            "50",
+            "f50"
+          ],
+          "p": 0.0836
+        },
+        {
+          "id": "f60",
+          "name": "Fokker 60",
+          "aliases": [
+            "60",
+            "f60"
+          ],
+          "p": 0.0052
+        },
+        {
+          "id": "f70",
+          "name": "Fokker 70",
+          "aliases": [
+            "70",
+            "f70"
+          ],
+          "p": 0.0418
+        },
+        {
+          "id": "f100",
+          "name": "Fokker 100",
+          "aliases": [
+            "100",
+            "f100"
+          ],
+          "p": 0.1254
+        },
+        {
+          "id": "f7",
+          "name": "F.VII",
+          "aliases": [
+            "f7",
+            "fvii",
+            "f vii",
+            "f vii 3m",
+            "trimotor",
+            "southern cross",
+            "josephine ford"
+          ],
+          "p": 0.0418
+        },
+        {
+          "id": "f2",
+          "name": "F.II",
+          "aliases": [
+            "f2",
+            "fii"
+          ],
+          "p": 0.0021
+        },
+        {
+          "id": "f3",
+          "name": "F.III",
+          "aliases": [
+            "f3",
+            "fiii"
+          ],
+          "p": 0.0021
+        },
+        {
+          "id": "f18",
+          "name": "F.XVIII",
+          "aliases": [
+            "f18",
+            "fxviii",
+            "pelikaan"
+          ],
+          "p": 0.0021
+        },
+        {
+          "id": "f10",
+          "name": "F-10",
+          "aliases": [
+            "f10",
+            "fokker f10"
+          ],
+          "p": 0.0052
+        },
+        {
+          "id": "f32",
+          "name": "F-32",
+          "aliases": [
+            "f32"
+          ],
+          "p": 0.001
+        },
+        {
+          "id": "d21",
+          "name": "D.XXI",
+          "aliases": [
+            "d21",
+            "dxxi",
+            "d xxi"
+          ],
+          "p": 0.0104
+        },
+        {
+          "id": "g1",
+          "name": "G.I",
+          "aliases": [
+            "g1",
+            "gi",
+            "g i"
+          ],
+          "p": 0.0104
+        },
+        {
+          "id": "t8",
+          "name": "T.VIII",
+          "aliases": [
+            "t8",
+            "tviii"
+          ],
+          "p": 0.0021
+        },
+        {
+          "id": "c5",
+          "name": "C.V",
+          "aliases": [
+            "c5",
+            "cv"
+          ],
+          "p": 0.0021
+        },
+        {
+          "id": "c10",
+          "name": "C.X",
+          "aliases": [
+            "c10",
+            "cx"
+          ],
+          "p": 0.0021
+        },
+        {
+          "id": "d23",
+          "name": "D.XXIII",
+          "aliases": [
+            "d23",
+            "dxxiii"
+          ],
+          "p": 0.0021
+        },
+        {
+          "id": "s11",
+          "name": "S.11 Instructor",
+          "aliases": [
+            "s11",
+            "instructor"
+          ],
+          "p": 0.0031
+        },
+        {
+          "id": "s14",
+          "name": "S.14 Machtrainer",
+          "aliases": [
+            "s14",
+            "machtrainer"
+          ],
+          "p": 0.0021
+        },
+        {
+          "id": "spin",
+          "name": "Spin",
+          "aliases": [
+            "spin 1"
+          ],
+          "p": 0.0052
+        }
+      ],
+      "review": "WWI Eindecker variants merged; Atlantic-Fokker (US) F.10/F-32 included. FH-227 (Fairchild Hiller stretched F27) is an F27 alias."
+    },
+    {
+      "id": "industry-convair-aircraft",
+      "text": "Name a Convair aircraft",
+      "kind": "aircraft",
+      "difficulty": 2,
+      "answers": [
+        {
+          "id": "b36",
+          "name": "B-36 Peacemaker",
+          "aliases": [
+            "b36",
+            "peacemaker",
+            "rb36",
+            "magnesium overcast",
+            "nb36",
+            "nb36h"
+          ],
+          "p": 0.2075
+        },
+        {
+          "id": "b58",
+          "name": "B-58 Hustler",
+          "aliases": [
+            "b58",
+            "hustler"
+          ],
+          "p": 0.1245
+        },
+        {
+          "id": "f102",
+          "name": "F-102 Delta Dagger",
+          "aliases": [
+            "f102",
+            "delta dagger",
+            "deuce"
+          ],
+          "p": 0.1037
+        },
+        {
+          "id": "f106",
+          "name": "F-106 Delta Dart",
+          "aliases": [
+            "f106",
+            "delta dart",
+            "six"
+          ],
+          "p": 0.1037
+        },
+        {
+          "id": "cv880",
+          "name": "Convair 880",
+          "aliases": [
+            "880",
+            "cv880"
+          ],
+          "p": 0.083
+        },
+        {
+          "id": "cv990",
+          "name": "Convair 990 Coronado",
+          "aliases": [
+            "990",
+            "cv990",
+            "coronado",
+            "990a"
+          ],
+          "p": 0.0622
+        },
+        {
+          "id": "cv240",
+          "name": "Convair 240",
+          "aliases": [
+            "240",
+            "cv240",
+            "convair liner",
+            "t29",
+            "c131",
+            "samaritan"
+          ],
+          "p": 0.0622
+        },
+        {
+          "id": "cv340",
+          "name": "Convair 340",
+          "aliases": [
+            "340",
+            "cv340"
+          ],
+          "p": 0.0311
+        },
+        {
+          "id": "cv440",
+          "name": "Convair 440 Metropolitan",
+          "aliases": [
+            "440",
+            "cv440",
+            "metropolitan"
+          ],
+          "p": 0.0207
+        },
+        {
+          "id": "cv580",
+          "name": "Convair 580",
+          "aliases": [
+            "580",
+            "cv580"
+          ],
+          "p": 0.0311
+        },
+        {
+          "id": "cv600",
+          "name": "Convair 600",
+          "aliases": [
+            "600",
+            "640",
+            "cv600",
+            "cv640",
+            "convair 640"
+          ],
+          "p": 0.0052
+        },
+        {
+          "id": "xfy",
+          "name": "XFY Pogo",
+          "aliases": [
+            "xfy",
+            "pogo",
+            "xfy1"
+          ],
+          "p": 0.0311
+        },
+        {
+          "id": "seadart",
+          "name": "F2Y Sea Dart",
+          "aliases": [
+            "f2y",
+            "sea dart"
+          ],
+          "p": 0.0207
+        },
+        {
+          "id": "tradewind",
+          "name": "R3Y Tradewind",
+          "aliases": [
+            "r3y",
+            "tradewind"
+          ],
+          "p": 0.0052
+        },
+        {
+          "id": "b24",
+          "name": "B-24 Liberator",
+          "aliases": [
+            "b24",
+            "liberator",
+            "pb4y",
+            "pb4y1"
+          ],
+          "p": 0.0519
+        },
+        {
+          "id": "privateer",
+          "name": "PB4Y-2 Privateer",
+          "aliases": [
+            "pb4y2",
+            "privateer"
+          ],
+          "p": 0.0052
+        },
+        {
+          "id": "pby",
+          "name": "PBY Catalina",
+          "aliases": [
+            "pby",
+            "catalina",
+            "canso"
+          ],
+          "p": 0.0311
+        },
+        {
+          "id": "b32",
+          "name": "B-32 Dominator",
+          "aliases": [
+            "b32",
+            "dominator"
+          ],
+          "p": 0.0052
+        },
+        {
+          "id": "xb46",
+          "name": "XB-46",
+          "aliases": [
+            "xb46"
+          ],
+          "p": 0.0021
+        },
+        {
+          "id": "yb60",
+          "name": "YB-60",
+          "aliases": [
+            "yb60"
+          ],
+          "p": 0.0021
+        },
+        {
+          "id": "xc99",
+          "name": "XC-99",
+          "aliases": [
+            "xc99"
+          ],
+          "p": 0.0031
+        },
+        {
+          "id": "xf92",
+          "name": "XF-92",
+          "aliases": [
+            "xf92"
+          ],
+          "p": 0.0031
+        },
+        {
+          "id": "xp81",
+          "name": "XP-81",
+          "aliases": [
+            "xp81"
+          ],
+          "p": 0.001
+        },
+        {
+          "id": "l13",
+          "name": "L-13",
+          "aliases": [
+            "l13"
+          ],
+          "p": 0.001
+        },
+        {
+          "id": "convaircar",
+          "name": "ConvAirCar",
+          "aliases": [
+            "model 118"
+          ],
+          "p": 0.0021
+        }
+      ],
+      "review": "Convair = Consolidated Vultee (formed 1943). B-24, PB4Y-2 Privateer and PBY included because production continued under Consolidated Vultee - check. Atlas rocket excluded."
+    },
+    {
+      "id": "industry-curtiss-aircraft",
+      "text": "Name a Curtiss aircraft",
+      "kind": "aircraft",
+      "difficulty": 2,
+      "answers": [
+        {
+          "id": "p40",
+          "name": "P-40 Warhawk",
+          "aliases": [
+            "p40",
+            "warhawk",
+            "kittyhawk",
+            "tomahawk",
+            "p40n",
+            "hawk 81",
+            "hawk 87"
+          ],
+          "p": 0.3663
+        },
+        {
+          "id": "jenny",
+          "name": "JN-4 Jenny",
+          "aliases": [
+            "jn4",
+            "jenny",
+            "jn4d",
+            "canuck",
+            "jn"
+          ],
+          "p": 0.1832
+        },
+        {
+          "id": "c46",
+          "name": "C-46 Commando",
+          "aliases": [
+            "c46",
+            "commando",
+            "cw20"
+          ],
+          "p": 0.0977
+        },
+        {
+          "id": "sb2c",
+          "name": "SB2C Helldiver",
+          "aliases": [
+            "sb2c",
+            "helldiver"
+          ],
+          "p": 0.0855
+        },
+        {
+          "id": "p36",
+          "name": "P-36 Hawk",
+          "aliases": [
+            "p36",
+            "hawk 75",
+            "mohawk"
+          ],
+          "p": 0.0488
+        },
+        {
+          "id": "p6",
+          "name": "Hawk biplane",
+          "aliases": [
+            "p6",
+            "p6e",
+            "p1 hawk",
+            "hawk",
+            "f6c",
+            "hawk ii",
+            "goshawk",
+            "f11c"
+          ],
+          "p": 0.0122
+        },
+        {
+          "id": "nc4",
+          "name": "NC-4",
+          "aliases": [
+            "nc4",
+            "nc flying boat",
+            "navy curtiss"
+          ],
+          "p": 0.0488
+        },
+        {
+          "id": "junebug",
+          "name": "June Bug",
+          "aliases": [],
+          "p": 0.0366
+        },
+        {
+          "id": "modeld",
+          "name": "Model D",
+          "aliases": [
+            "golden flyer",
+            "golden flier",
+            "curtiss pusher"
+          ],
+          "p": 0.0244
+        },
+        {
+          "id": "condor",
+          "name": "Condor",
+          "aliases": [
+            "b2 condor",
+            "t32 condor",
+            "condor ii"
+          ],
+          "p": 0.0244
+        },
+        {
+          "id": "robin",
+          "name": "Robin",
+          "aliases": [
+            "curtiss robin",
+            "ole miss"
+          ],
+          "p": 0.0122
+        },
+        {
+          "id": "america",
+          "name": "America",
+          "aliases": [
+            "h1",
+            "h12",
+            "h16",
+            "large america"
+          ],
+          "p": 0.0122
+        },
+        {
+          "id": "soc",
+          "name": "SOC Seagull",
+          "aliases": [
+            "soc",
+            "seagull"
+          ],
+          "p": 0.0061
+        },
+        {
+          "id": "so3c",
+          "name": "SO3C Seamew",
+          "aliases": [
+            "so3c",
+            "seamew"
+          ],
+          "p": 0.0024
+        },
+        {
+          "id": "r3c",
+          "name": "R3C",
+          "aliases": [
+            "r3c",
+            "r2c"
+          ],
+          "p": 0.0061
+        },
+        {
+          "id": "a12",
+          "name": "A-12 Shrike",
+          "aliases": [
+            "a12",
+            "shrike",
+            "a8"
+          ],
+          "p": 0.0037
+        },
+        {
+          "id": "xp55",
+          "name": "XP-55 Ascender",
+          "aliases": [
+            "xp55",
+            "ascender"
+          ],
+          "p": 0.0037
+        },
+        {
+          "id": "xp60",
+          "name": "XP-60",
+          "aliases": [
+            "xp60",
+            "p60"
+          ],
+          "p": 0.0012
+        },
+        {
+          "id": "scseahawk",
+          "name": "SC Seahawk",
+          "aliases": [
+            "sc seahawk",
+            "sc1"
+          ],
+          "p": 0.0024
+        },
+        {
+          "id": "at9",
+          "name": "AT-9 Jeep",
+          "aliases": [
+            "at9",
+            "jeep"
+          ],
+          "p": 0.0024
+        },
+        {
+          "id": "n9",
+          "name": "N-9",
+          "aliases": [
+            "n9"
+          ],
+          "p": 0.0024
+        },
+        {
+          "id": "falcon",
+          "name": "Falcon",
+          "aliases": [
+            "o1 falcon",
+            "a3 falcon"
+          ],
+          "p": 0.0037
+        },
+        {
+          "id": "fledgling",
+          "name": "Fledgling",
+          "aliases": [
+            "n2c"
+          ],
+          "p": 0.0012
+        },
+        {
+          "id": "kingbird",
+          "name": "Kingbird",
+          "aliases": [],
+          "p": 0.0012
+        },
+        {
+          "id": "tanager",
+          "name": "Tanager",
+          "aliases": [],
+          "p": 0.0012
+        },
+        {
+          "id": "oriole",
+          "name": "Oriole",
+          "aliases": [],
+          "p": 0.0012
+        },
+        {
+          "id": "cw21",
+          "name": "CW-21 Demon",
+          "aliases": [
+            "cw21",
+            "demon"
+          ],
+          "p": 0.0024
+        },
+        {
+          "id": "xf15c",
+          "name": "XF15C",
+          "aliases": [
+            "xf15c"
+          ],
+          "p": 0.0012
+        },
+        {
+          "id": "x19",
+          "name": "X-19",
+          "aliases": [
+            "x19"
+          ],
+          "p": 0.0024
+        },
+        {
+          "id": "modelf",
+          "name": "Model F",
+          "aliases": [],
+          "p": 0.0012
+        },
+        {
+          "id": "autoplane",
+          "name": "Autoplane",
+          "aliases": [],
+          "p": 0.0012
+        }
+      ],
+      "review": "Includes Curtiss-Wright era (CW-21, X-19). Hawk biplane fighters (P-1/P-6/F6C/F11C Goshawk) merged into one answer; Helldiver name covers SB2C (and earlier biplanes). Condor covers B-2 and T-32."
+    },
+    {
+      "id": "industry-messerschmitt-aircraft",
+      "text": "Name a Messerschmitt aircraft",
+      "kind": "aircraft",
+      "difficulty": 2,
+      "answers": [
+        {
+          "id": "bf109",
+          "name": "Bf 109",
+          "aliases": [
+            "bf109",
+            "me109",
+            "109",
+            "emil",
+            "gustav",
+            "buchon",
+            "ha1112",
+            "s199",
+            "avia s199"
+          ],
+          "p": 0.443
+        },
+        {
+          "id": "me262",
+          "name": "Me 262",
+          "aliases": [
+            "me262",
+            "262",
+            "schwalbe",
+            "sturmvogel"
+          ],
+          "p": 0.2769
+        },
+        {
+          "id": "bf110",
+          "name": "Bf 110",
+          "aliases": [
+            "bf110",
+            "me110",
+            "110"
+          ],
+          "p": 0.0886
+        },
+        {
+          "id": "me163",
+          "name": "Me 163 Komet",
+          "aliases": [
+            "me163",
+            "163",
+            "komet"
+          ],
+          "p": 0.0886
+        },
+        {
+          "id": "me410",
+          "name": "Me 410",
+          "aliases": [
+            "me410",
+            "hornisse",
+            "410"
+          ],
+          "p": 0.0221
+        },
+        {
+          "id": "me210",
+          "name": "Me 210",
+          "aliases": [
+            "me210",
+            "210"
+          ],
+          "p": 0.0111
+        },
+        {
+          "id": "me321",
+          "name": "Me 321",
+          "aliases": [
+            "me321",
+            "321"
+          ],
+          "p": 0.0111
+        },
+        {
+          "id": "me323",
+          "name": "Me 323 Gigant",
+          "aliases": [
+            "me323",
+            "gigant",
+            "323"
+          ],
+          "p": 0.0221
+        },
+        {
+          "id": "me264",
+          "name": "Me 264",
+          "aliases": [
+            "me264",
+            "amerikabomber",
+            "264"
+          ],
+          "p": 0.0111
+        },
+        {
+          "id": "bf108",
+          "name": "Bf 108 Taifun",
+          "aliases": [
+            "bf108",
+            "taifun",
+            "108",
+            "me108"
+          ],
+          "p": 0.0111
+        },
+        {
+          "id": "me209",
+          "name": "Me 209",
+          "aliases": [
+            "me209",
+            "209"
+          ],
+          "p": 0.0033
+        },
+        {
+          "id": "me309",
+          "name": "Me 309",
+          "aliases": [
+            "me309",
+            "309"
+          ],
+          "p": 0.0011
+        },
+        {
+          "id": "p1101",
+          "name": "P.1101",
+          "aliases": [
+            "p1101"
+          ],
+          "p": 0.0033
+        },
+        {
+          "id": "me261",
+          "name": "Me 261",
+          "aliases": [
+            "me261",
+            "adolfine"
+          ],
+          "p": 0.0011
+        },
+        {
+          "id": "me328",
+          "name": "Me 328",
+          "aliases": [
+            "me328"
+          ],
+          "p": 0.0011
+        },
+        {
+          "id": "me263",
+          "name": "Me 263",
+          "aliases": [
+            "me263"
+          ],
+          "p": 0.0011
+        },
+        {
+          "id": "m20",
+          "name": "M 20",
+          "aliases": [
+            "m20"
+          ],
+          "p": 0.0011
+        },
+        {
+          "id": "ha300",
+          "name": "HA-300",
+          "aliases": [
+            "ha300"
+          ],
+          "p": 0.0011
+        },
+        {
+          "id": "vj101",
+          "name": "VJ 101",
+          "aliases": [
+            "vj101",
+            "ewr vj 101"
+          ],
+          "p": 0.0011
+        }
+      ],
+      "review": "Licence/derivative Bf 109s (Hispano Buchon, Avia S-199) are aliases. Bare \"gigant\" maps to the powered Me 323. HA-300 (Messerschmitt design built in Egypt) and EWR VJ 101 included at low weight."
+    },
+    {
+      "id": "industry-learjet-model",
+      "text": "Name a Learjet model",
+      "kind": "aircraft",
+      "difficulty": 3,
+      "answers": [
+        {
+          "id": "lj23",
+          "name": "Learjet 23",
+          "aliases": [
+            "23",
+            "lj23"
+          ],
+          "p": 0.1087
+        },
+        {
+          "id": "lj24",
+          "name": "Learjet 24",
+          "aliases": [
+            "24",
+            "lj24"
+          ],
+          "p": 0.0543
+        },
+        {
+          "id": "lj25",
+          "name": "Learjet 25",
+          "aliases": [
+            "25",
+            "lj25"
+          ],
+          "p": 0.0652
+        },
+        {
+          "id": "lj28",
+          "name": "Learjet 28",
+          "aliases": [
+            "28",
+            "lj28",
+            "longhorn 28"
+          ],
+          "p": 0.0217
+        },
+        {
+          "id": "lj29",
+          "name": "Learjet 29",
+          "aliases": [
+            "29",
+            "lj29",
+            "longhorn 29"
+          ],
+          "p": 0.0109
+        },
+        {
+          "id": "lj31",
+          "name": "Learjet 31",
+          "aliases": [
+            "31",
+            "lj31",
+            "31a"
+          ],
+          "p": 0.0652
+        },
+        {
+          "id": "lj35",
+          "name": "Learjet 35",
+          "aliases": [
+            "35",
+            "lj35",
+            "35a",
+            "c21",
+            "c21a"
+          ],
+          "p": 0.163
+        },
+        {
+          "id": "lj36",
+          "name": "Learjet 36",
+          "aliases": [
+            "36",
+            "lj36",
+            "36a"
+          ],
+          "p": 0.0326
+        },
+        {
+          "id": "lj40",
+          "name": "Learjet 40",
+          "aliases": [
+            "40",
+            "lj40",
+            "40xr"
+          ],
+          "p": 0.0543
+        },
+        {
+          "id": "lj45",
+          "name": "Learjet 45",
+          "aliases": [
+            "45",
+            "lj45",
+            "45xr"
+          ],
+          "p": 0.1087
+        },
+        {
+          "id": "lj55",
+          "name": "Learjet 55",
+          "aliases": [
+            "55",
+            "lj55",
+            "longhorn 55",
+            "55c"
+          ],
+          "p": 0.0435
+        },
+        {
+          "id": "lj60",
+          "name": "Learjet 60",
+          "aliases": [
+            "60",
+            "lj60",
+            "60xr"
+          ],
+          "p": 0.1087
+        },
+        {
+          "id": "lj70",
+          "name": "Learjet 70",
+          "aliases": [
+            "70",
+            "lj70"
+          ],
+          "p": 0.0435
+        },
+        {
+          "id": "lj75",
+          "name": "Learjet 75",
+          "aliases": [
+            "75",
+            "lj75",
+            "75 liberty"
+          ],
+          "p": 0.087
+        },
+        {
+          "id": "lj85",
+          "name": "Learjet 85",
+          "aliases": [
+            "85",
+            "lj85"
+          ],
+          "p": 0.0326
+        }
+      ],
+      "review": "XR/A/Liberty sub-variants are aliases. Learjet 85 was cancelled after prototypes flew. Production ended 2021."
+    },
+    {
+      "id": "industry-leonardo-helicopter",
+      "text": "Name a Leonardo, Agusta or Westland helicopter",
+      "kind": "aircraft",
+      "difficulty": 3,
+      "answers": [
+        {
+          "id": "aw139",
+          "name": "AW139",
+          "aliases": [
+            "aw139",
+            "139",
+            "ab139"
+          ],
+          "p": 0.2141
+        },
+        {
+          "id": "aw109",
+          "name": "AW109",
+          "aliases": [
+            "a109",
+            "aw109",
+            "109",
+            "grand",
+            "grandnew",
+            "trekker",
+            "a109 power"
+          ],
+          "p": 0.1285
+        },
+        {
+          "id": "aw169",
+          "name": "AW169",
+          "aliases": [
+            "169",
+            "aw169"
+          ],
+          "p": 0.0642
+        },
+        {
+          "id": "aw189",
+          "name": "AW189",
+          "aliases": [
+            "189",
+            "aw189"
+          ],
+          "p": 0.0535
+        },
+        {
+          "id": "aw149",
+          "name": "AW149",
+          "aliases": [
+            "149",
+            "aw149"
+          ],
+          "p": 0.0321
+        },
+        {
+          "id": "aw101",
+          "name": "AW101 Merlin",
+          "aliases": [
+            "aw101",
+            "eh101",
+            "merlin",
+            "ch149",
+            "cormorant",
+            "vh71"
+          ],
+          "p": 0.1071
+        },
+        {
+          "id": "aw159",
+          "name": "AW159 Wildcat",
+          "aliases": [
+            "aw159",
+            "wildcat",
+            "lynx wildcat"
+          ],
+          "p": 0.0535
+        },
+        {
+          "id": "lynx",
+          "name": "Lynx",
+          "aliases": [
+            "super lynx",
+            "wg13",
+            "super lynx 300"
+          ],
+          "p": 0.0749
+        },
+        {
+          "id": "aw119",
+          "name": "AW119 Koala",
+          "aliases": [
+            "aw119",
+            "a119",
+            "koala",
+            "th73"
+          ],
+          "p": 0.0428
+        },
+        {
+          "id": "aw09",
+          "name": "AW09",
+          "aliases": [
+            "aw09",
+            "kopter sh09",
+            "sh09"
+          ],
+          "p": 0.0214
+        },
+        {
+          "id": "a129",
+          "name": "A129 Mangusta",
+          "aliases": [
+            "a129",
+            "mangusta",
+            "t129",
+            "atak"
+          ],
+          "p": 0.0321
+        },
+        {
+          "id": "aw249",
+          "name": "AW249",
+          "aliases": [
+            "aw249",
+            "fenice"
+          ],
+          "p": 0.0107
+        },
+        {
+          "id": "aw609",
+          "name": "AW609",
+          "aliases": [
+            "aw609",
+            "609",
+            "ba609"
+          ],
+          "p": 0.0214
+        },
+        {
+          "id": "seaking",
+          "name": "Westland Sea King",
+          "aliases": [
+            "sea king",
+            "commando"
+          ],
+          "p": 0.0535
+        },
+        {
+          "id": "wessex",
+          "name": "Wessex",
+          "aliases": [],
+          "p": 0.0214
+        },
+        {
+          "id": "whirlwind",
+          "name": "Whirlwind",
+          "aliases": [
+            "westland whirlwind"
+          ],
+          "p": 0.0107
+        },
+        {
+          "id": "scout",
+          "name": "Scout",
+          "aliases": [
+            "westland scout"
+          ],
+          "p": 0.0054
+        },
+        {
+          "id": "wasp",
+          "name": "Wasp",
+          "aliases": [
+            "westland wasp"
+          ],
+          "p": 0.0054
+        },
+        {
+          "id": "dragonfly",
+          "name": "Dragonfly",
+          "aliases": [
+            "westland dragonfly",
+            "ws51"
+          ],
+          "p": 0.0032
+        },
+        {
+          "id": "wg30",
+          "name": "Westland 30",
+          "aliases": [
+            "wg30"
+          ],
+          "p": 0.0021
+        },
+        {
+          "id": "widgeon",
+          "name": "Widgeon",
+          "aliases": [
+            "westland widgeon"
+          ],
+          "p": 0.0011
+        },
+        {
+          "id": "belvedere",
+          "name": "Belvedere",
+          "aliases": [
+            "bristol belvedere"
+          ],
+          "p": 0.0021
+        },
+        {
+          "id": "a106",
+          "name": "A106",
+          "aliases": [
+            "a106"
+          ],
+          "p": 0.0011
+        },
+        {
+          "id": "agustabell",
+          "name": "Agusta-Bell",
+          "aliases": [
+            "ab204",
+            "ab205",
+            "ab206",
+            "ab212",
+            "ab412",
+            "agusta bell"
+          ],
+          "p": 0.0107
+        },
+        {
+          "id": "nh90",
+          "name": "NH90",
+          "aliases": [
+            "nh90"
+          ],
+          "p": 0.0214
+        },
+        {
+          "id": "wah64",
+          "name": "WAH-64 Apache",
+          "aliases": [
+            "wah64",
+            "apache ah1",
+            "apache ah64e"
+          ],
+          "p": 0.0054
+        }
+      ],
+      "review": "Includes Westland types (Lynx, Sea King, Wessex, Whirlwind, Scout, Wasp, Dragonfly, WG30, Belvedere via Bristol merger) and Agusta-Bell licence builds as one answer. NH90 (NHIndustries partner) and WAH-64 Apache (Westland-built) included at low weight - check. T129 ATAK aliased to A129."
+    },
+    {
+      "id": "industry-mil-kamov",
+      "text": "Name a Mil or Kamov helicopter",
+      "kind": "aircraft",
+      "difficulty": 3,
+      "answers": [
+        {
+          "id": "mi24",
+          "name": "Mi-24",
+          "aliases": [
+            "mi24",
+            "hind",
+            "mi35",
+            "mi25",
+            "crocodile"
+          ],
+          "p": 0.2458
+        },
+        {
+          "id": "mi8",
+          "name": "Mi-8",
+          "aliases": [
+            "mi8",
+            "hip",
+            "mi17",
+            "mi171",
+            "mi172",
+            "mi8amtsh",
+            "mi8mtv",
+            "mi171sh"
+          ],
+          "p": 0.1967
+        },
+        {
+          "id": "mi26",
+          "name": "Mi-26",
+          "aliases": [
+            "mi26",
+            "halo"
+          ],
+          "p": 0.0983
+        },
+        {
+          "id": "mi28",
+          "name": "Mi-28",
+          "aliases": [
+            "mi28",
+            "havoc",
+            "night hunter"
+          ],
+          "p": 0.059
+        },
+        {
+          "id": "mi2",
+          "name": "Mi-2",
+          "aliases": [
+            "mi2",
+            "hoplite"
+          ],
+          "p": 0.0295
+        },
+        {
+          "id": "mi4",
+          "name": "Mi-4",
+          "aliases": [
+            "mi4",
+            "hound"
+          ],
+          "p": 0.0197
+        },
+        {
+          "id": "mi6",
+          "name": "Mi-6",
+          "aliases": [
+            "mi6",
+            "hook"
+          ],
+          "p": 0.0295
+        },
+        {
+          "id": "mi10",
+          "name": "Mi-10",
+          "aliases": [
+            "mi10",
+            "harke"
+          ],
+          "p": 0.0098
+        },
+        {
+          "id": "mi12",
+          "name": "Mi-12",
+          "aliases": [
+            "mi12",
+            "v12",
+            "homer"
+          ],
+          "p": 0.0197
+        },
+        {
+          "id": "mi14",
+          "name": "Mi-14",
+          "aliases": [
+            "mi14",
+            "haze"
+          ],
+          "p": 0.0098
+        },
+        {
+          "id": "mi1",
+          "name": "Mi-1",
+          "aliases": [
+            "mi1",
+            "hare"
+          ],
+          "p": 0.0098
+        },
+        {
+          "id": "mi34",
+          "name": "Mi-34",
+          "aliases": [
+            "mi34",
+            "hermit"
+          ],
+          "p": 0.0049
+        },
+        {
+          "id": "mi38",
+          "name": "Mi-38",
+          "aliases": [
+            "mi38"
+          ],
+          "p": 0.0098
+        },
+        {
+          "id": "ka50",
+          "name": "Ka-50",
+          "aliases": [
+            "ka50",
+            "black shark",
+            "hokum",
+            "werewolf"
+          ],
+          "p": 0.0983
+        },
+        {
+          "id": "ka52",
+          "name": "Ka-52",
+          "aliases": [
+            "ka52",
+            "alligator",
+            "hokum b"
+          ],
+          "p": 0.0688
+        },
+        {
+          "id": "ka27",
+          "name": "Ka-27",
+          "aliases": [
+            "ka27",
+            "helix",
+            "ka28"
+          ],
+          "p": 0.0197
+        },
+        {
+          "id": "ka29",
+          "name": "Ka-29",
+          "aliases": [
+            "ka29"
+          ],
+          "p": 0.0049
+        },
+        {
+          "id": "ka31",
+          "name": "Ka-31",
+          "aliases": [
+            "ka31"
+          ],
+          "p": 0.0049
+        },
+        {
+          "id": "ka32",
+          "name": "Ka-32",
+          "aliases": [
+            "ka32",
+            "ka32a11bc"
+          ],
+          "p": 0.0197
+        },
+        {
+          "id": "ka25",
+          "name": "Ka-25",
+          "aliases": [
+            "ka25",
+            "hormone"
+          ],
+          "p": 0.0098
+        },
+        {
+          "id": "ka26",
+          "name": "Ka-26",
+          "aliases": [
+            "ka26",
+            "hoodlum"
+          ],
+          "p": 0.0098
+        },
+        {
+          "id": "ka226",
+          "name": "Ka-226",
+          "aliases": [
+            "ka226",
+            "ka226t"
+          ],
+          "p": 0.0098
+        },
+        {
+          "id": "ka60",
+          "name": "Ka-60",
+          "aliases": [
+            "ka60",
+            "kasatka"
+          ],
+          "p": 0.0029
+        },
+        {
+          "id": "ka62",
+          "name": "Ka-62",
+          "aliases": [
+            "ka62"
+          ],
+          "p": 0.0029
+        },
+        {
+          "id": "ka15",
+          "name": "Ka-15",
+          "aliases": [
+            "ka15",
+            "hen"
+          ],
+          "p": 0.002
+        },
+        {
+          "id": "ka18",
+          "name": "Ka-18",
+          "aliases": [
+            "ka18",
+            "hog"
+          ],
+          "p": 0.001
+        },
+        {
+          "id": "ka10",
+          "name": "Ka-10",
+          "aliases": [
+            "ka10",
+            "hat"
+          ],
+          "p": 0.001
+        },
+        {
+          "id": "ka22",
+          "name": "Ka-22",
+          "aliases": [
+            "ka22",
+            "hoop",
+            "vintokryl"
+          ],
+          "p": 0.001
+        },
+        {
+          "id": "ka126",
+          "name": "Ka-126",
+          "aliases": [
+            "ka126"
+          ],
+          "p": 0.001
+        }
+      ],
+      "review": "Export designations are aliases (Mi-17/171 of Mi-8; Mi-35/25 of Mi-24; Ka-28 of Ka-27)."
+    },
+    {
+      "id": "industry-ge-engine",
+      "text": "Name a General Electric (GE) aero engine",
+      "kind": "engine",
+      "difficulty": 3,
+      "answers": [
+        {
+          "id": "ge90",
+          "name": "GE90",
+          "aliases": [],
+          "p": 0.1481
+        },
+        {
+          "id": "genx",
+          "name": "GEnx",
+          "aliases": [],
+          "p": 0.079
+        },
+        {
+          "id": "ge9x",
+          "name": "GE9X",
+          "aliases": [],
+          "p": 0.079
+        },
+        {
+          "id": "cf6",
+          "name": "CF6",
+          "aliases": [
+            "f103",
+            "f138"
+          ],
+          "p": 0.0987
+        },
+        {
+          "id": "cf34",
+          "name": "CF34",
+          "aliases": [
+            "tf34"
+          ],
+          "p": 0.0592
+        },
+        {
+          "id": "f404",
+          "name": "F404",
+          "aliases": [],
+          "p": 0.0395
+        },
+        {
+          "id": "f414",
+          "name": "F414",
+          "aliases": [],
+          "p": 0.0395
+        },
+        {
+          "id": "f110",
+          "name": "F110",
+          "aliases": [],
+          "p": 0.0395
+        },
+        {
+          "id": "f101",
+          "name": "F101",
+          "aliases": [],
+          "p": 0.0099
+        },
+        {
+          "id": "f118",
+          "name": "F118",
+          "aliases": [],
+          "p": 0.0049
+        },
+        {
+          "id": "j79",
+          "name": "J79",
+          "aliases": [],
+          "p": 0.0395
+        },
+        {
+          "id": "j85",
+          "name": "J85",
+          "aliases": [
+            "cj610"
+          ],
+          "p": 0.0296
+        },
+        {
+          "id": "j47",
+          "name": "J47",
+          "aliases": [],
+          "p": 0.0197
+        },
+        {
+          "id": "j73",
+          "name": "J73",
+          "aliases": [],
+          "p": 0.003
+        },
+        {
+          "id": "j93",
+          "name": "J93",
+          "aliases": [],
+          "p": 0.0099
+        },
+        {
+          "id": "j35",
+          "name": "J35",
+          "aliases": [],
+          "p": 0.0049
+        },
+        {
+          "id": "j33",
+          "name": "J33",
+          "aliases": [
+            "i40"
+          ],
+          "p": 0.0049
+        },
+        {
+          "id": "ia",
+          "name": "I-A",
+          "aliases": [
+            "type ia"
+          ],
+          "p": 0.003
+        },
+        {
+          "id": "i16",
+          "name": "I-16",
+          "aliases": [
+            "j31"
+          ],
+          "p": 0.002
+        },
+        {
+          "id": "tf39",
+          "name": "TF39",
+          "aliases": [],
+          "p": 0.0197
+        },
+        {
+          "id": "cj805",
+          "name": "CJ805",
+          "aliases": [],
+          "p": 0.0049
+        },
+        {
+          "id": "cf700",
+          "name": "CF700",
+          "aliases": [],
+          "p": 0.003
+        },
+        {
+          "id": "t58",
+          "name": "T58",
+          "aliases": [
+            "ct58"
+          ],
+          "p": 0.0099
+        },
+        {
+          "id": "t64",
+          "name": "T64",
+          "aliases": [
+            "ct64"
+          ],
+          "p": 0.0099
+        },
+        {
+          "id": "t700",
+          "name": "T700",
+          "aliases": [
+            "ct7"
+          ],
+          "p": 0.0395
+        },
+        {
+          "id": "t408",
+          "name": "T408",
+          "aliases": [
+            "ge38"
+          ],
+          "p": 0.003
+        },
+        {
+          "id": "t901",
+          "name": "T901",
+          "aliases": [],
+          "p": 0.0049
+        },
+        {
+          "id": "catalyst",
+          "name": "Catalyst",
+          "aliases": [
+            "atp"
+          ],
+          "p": 0.0099
+        },
+        {
+          "id": "passport",
+          "name": "Passport",
+          "aliases": [
+            "passport 20"
+          ],
+          "p": 0.0099
+        },
+        {
+          "id": "h80",
+          "name": "H80",
+          "aliases": [],
+          "p": 0.0049
+        },
+        {
+          "id": "xa100",
+          "name": "XA100",
+          "aliases": [],
+          "p": 0.003
+        },
+        {
+          "id": "ge36",
+          "name": "GE36",
+          "aliases": [
+            "udf",
+            "unducted fan"
+          ],
+          "p": 0.0049
+        },
+        {
+          "id": "ge4",
+          "name": "GE4",
+          "aliases": [],
+          "p": 0.002
+        },
+        {
+          "id": "f120",
+          "name": "F120",
+          "aliases": [
+            "yf120"
+          ],
+          "p": 0.003
+        },
+        {
+          "id": "cfm56",
+          "name": "CFM56",
+          "aliases": [
+            "f108"
+          ],
+          "p": 0.079
+        },
+        {
+          "id": "leap",
+          "name": "LEAP",
+          "aliases": [],
+          "p": 0.0592
+        },
+        {
+          "id": "gp7200",
+          "name": "GP7200",
+          "aliases": [],
+          "p": 0.0099
+        },
+        {
+          "id": "hf120",
+          "name": "HF120",
+          "aliases": [],
+          "p": 0.0049
+        },
+        {
+          "id": "f136",
+          "name": "F136",
+          "aliases": [],
+          "p": 0.001
+        }
+      ],
+      "review": "Joint-venture engines included (CFM56/LEAP with Safran via CFM; GP7200 with P&W; HF120 with Honda) - check. J33/J35 were GE designs mostly built by Allison. Military variants aliased (TF34 to CF34, F103/F138 to CF6, F108 to CFM56, CJ610 to J85)."
+    },
+    {
+      "id": "industry-cf6-aircraft",
+      "text": "Name an aircraft powered by the GE CF6",
+      "kind": "aircraft",
+      "difficulty": 3,
+      "answers": [
+        {
+          "id": "b747",
+          "name": "Boeing 747",
+          "aliases": [
+            "747",
+            "b747",
+            "jumbo jet",
+            "747 400",
+            "747 200",
+            "747 300",
+            "747 100",
+            "vc25",
+            "air force one",
+            "e4",
+            "e4b"
+          ],
+          "p": 0.303
+        },
+        {
+          "id": "b767",
+          "name": "Boeing 767",
+          "aliases": [
+            "767",
+            "b767",
+            "kc767",
+            "e767",
+            "767 300er"
+          ],
+          "p": 0.202
+        },
+        {
+          "id": "dc10",
+          "name": "DC-10",
+          "aliases": [
+            "dc10",
+            "kc10",
+            "extender"
+          ],
+          "p": 0.1515
+        },
+        {
+          "id": "md11",
+          "name": "MD-11",
+          "aliases": [
+            "md11"
+          ],
+          "p": 0.0808
+        },
+        {
+          "id": "a300",
+          "name": "Airbus A300",
+          "aliases": [
+            "a300",
+            "a300 600",
+            "beluga",
+            "a300 600st",
+            "a300b4"
+          ],
+          "p": 0.101
+        },
+        {
+          "id": "a310",
+          "name": "Airbus A310",
+          "aliases": [
+            "a310",
+            "cc150 polaris"
+          ],
+          "p": 0.0505
+        },
+        {
+          "id": "a330",
+          "name": "Airbus A330",
+          "aliases": [
+            "a330",
+            "a330 200",
+            "a330 300"
+          ],
+          "p": 0.0808
+        },
+        {
+          "id": "c5m",
+          "name": "C-5M Super Galaxy",
+          "aliases": [
+            "c5m",
+            "super galaxy",
+            "c5"
+          ],
+          "p": 0.0303
+        }
+      ],
+      "review": "747 variants with CF6 (incl. E-4B, VC-25A) and 767 variants (KC-767, E-767) aliased. C-5M re-engined with CF6-80C2 (F138); bare \"c5\" accepted. 747-8 excluded (GEnx)."
+    },
+    {
+      "id": "industry-boeing-engine-family",
+      "text": "Name an engine family used on Boeing 7x7 jetliners",
+      "kind": "engine",
+      "difficulty": 3,
+      "answers": [
+        {
+          "id": "jt3c",
+          "name": "JT3C",
+          "aliases": [
+            "jt3c",
+            "jt3"
+          ],
+          "p": 0.0404
+        },
+        {
+          "id": "jt3d",
+          "name": "JT3D",
+          "aliases": [
+            "jt3d"
+          ],
+          "p": 0.0808
+        },
+        {
+          "id": "jt4a",
+          "name": "JT4A",
+          "aliases": [
+            "jt4a",
+            "jt4"
+          ],
+          "p": 0.0202
+        },
+        {
+          "id": "conway",
+          "name": "Rolls-Royce Conway",
+          "aliases": [
+            "conway"
+          ],
+          "p": 0.0303
+        },
+        {
+          "id": "jt8d",
+          "name": "JT8D",
+          "aliases": [
+            "jt8d"
+          ],
+          "p": 0.1212
+        },
+        {
+          "id": "jt9d",
+          "name": "JT9D",
+          "aliases": [
+            "jt9d"
+          ],
+          "p": 0.0808
+        },
+        {
+          "id": "cf6",
+          "name": "CF6",
+          "aliases": [
+            "cf6"
+          ],
+          "p": 0.0808
+        },
+        {
+          "id": "rb211",
+          "name": "RB211",
+          "aliases": [
+            "rb211"
+          ],
+          "p": 0.0606
+        },
+        {
+          "id": "pw2000",
+          "name": "PW2000",
+          "aliases": [
+            "pw2000",
+            "pw2037",
+            "pw2040"
+          ],
+          "p": 0.0303
+        },
+        {
+          "id": "pw4000",
+          "name": "PW4000",
+          "aliases": [
+            "pw4000"
+          ],
+          "p": 0.0505
+        },
+        {
+          "id": "cfm56",
+          "name": "CFM56",
+          "aliases": [
+            "cfm56",
+            "cfm56 7b",
+            "cfm56 3"
+          ],
+          "p": 0.1212
+        },
+        {
+          "id": "ge90",
+          "name": "GE90",
+          "aliases": [
+            "ge90"
+          ],
+          "p": 0.0808
+        },
+        {
+          "id": "trent",
+          "name": "Rolls-Royce Trent",
+          "aliases": [
+            "trent",
+            "trent 800",
+            "trent 1000"
+          ],
+          "p": 0.0505
+        },
+        {
+          "id": "genx",
+          "name": "GEnx",
+          "aliases": [
+            "genx"
+          ],
+          "p": 0.0505
+        },
+        {
+          "id": "leap",
+          "name": "LEAP",
+          "aliases": [
+            "leap",
+            "leap 1b"
+          ],
+          "p": 0.0606
+        },
+        {
+          "id": "ge9x",
+          "name": "GE9X",
+          "aliases": [
+            "ge9x"
+          ],
+          "p": 0.0303
+        },
+        {
+          "id": "br715",
+          "name": "BR715",
+          "aliases": [
+            "br715",
+            "br700"
+          ],
+          "p": 0.0101
+        }
+      ],
+      "review": "Covers 707/720 (JT3C, JT3D, JT4A, Conway), 717 (BR715), 727 (JT8D), 737 (JT8D, CFM56, LEAP-1B), 747 (JT9D, CF6, RB211, PW4000, GEnx), 757 (RB211, PW2000), 767 (JT9D, CF6, RB211, PW4000), 777 (GE90, PW4000, Trent, GE9X), 787 (GEnx, Trent)."
+    },
+    {
+      "id": "industry-turboprop-engine",
+      "text": "Name a turboprop engine family",
+      "kind": "engine",
+      "difficulty": 3,
+      "answers": [
+        {
+          "id": "pt6a",
+          "name": "PT6A",
+          "aliases": [
+            "pt6",
+            "pt6a",
+            "pt6e"
+          ],
+          "p": 0.3181
+        },
+        {
+          "id": "pw100",
+          "name": "PW100",
+          "aliases": [
+            "pw100",
+            "pw127",
+            "pw120",
+            "pw118",
+            "pw124"
+          ],
+          "p": 0.106
+        },
+        {
+          "id": "pw150",
+          "name": "PW150",
+          "aliases": [
+            "pw150",
+            "pw150a"
+          ],
+          "p": 0.0212
+        },
+        {
+          "id": "tpe331",
+          "name": "TPE331",
+          "aliases": [
+            "tpe331",
+            "garrett tpe331",
+            "honeywell tpe331",
+            "t76"
+          ],
+          "p": 0.106
+        },
+        {
+          "id": "t56",
+          "name": "T56",
+          "aliases": [
+            "t56",
+            "allison 501",
+            "501d",
+            "501"
+          ],
+          "p": 0.0848
+        },
+        {
+          "id": "ae2100",
+          "name": "AE 2100",
+          "aliases": [
+            "ae2100"
+          ],
+          "p": 0.0424
+        },
+        {
+          "id": "m250",
+          "name": "M250",
+          "aliases": [
+            "m250",
+            "allison 250",
+            "model 250"
+          ],
+          "p": 0.0212
+        },
+        {
+          "id": "dart",
+          "name": "Rolls-Royce Dart",
+          "aliases": [
+            "dart"
+          ],
+          "p": 0.0636
+        },
+        {
+          "id": "tyne",
+          "name": "Tyne",
+          "aliases": [],
+          "p": 0.0212
+        },
+        {
+          "id": "proteus",
+          "name": "Bristol Proteus",
+          "aliases": [
+            "proteus"
+          ],
+          "p": 0.0106
+        },
+        {
+          "id": "eland",
+          "name": "Napier Eland",
+          "aliases": [
+            "eland"
+          ],
+          "p": 0.0032
+        },
+        {
+          "id": "mamba",
+          "name": "Armstrong Siddeley Mamba",
+          "aliases": [
+            "mamba",
+            "double mamba"
+          ],
+          "p": 0.0032
+        },
+        {
+          "id": "python",
+          "name": "Armstrong Siddeley Python",
+          "aliases": [
+            "python"
+          ],
+          "p": 0.0011
+        },
+        {
+          "id": "clyde",
+          "name": "Rolls-Royce Clyde",
+          "aliases": [
+            "clyde"
+          ],
+          "p": 0.0011
+        },
+        {
+          "id": "m601",
+          "name": "Walter M601",
+          "aliases": [
+            "m601",
+            "walter m601"
+          ],
+          "p": 0.0212
+        },
+        {
+          "id": "h80",
+          "name": "GE H80",
+          "aliases": [
+            "h80"
+          ],
+          "p": 0.0106
+        },
+        {
+          "id": "catalyst",
+          "name": "GE Catalyst",
+          "aliases": [
+            "catalyst"
+          ],
+          "p": 0.0106
+        },
+        {
+          "id": "tp400",
+          "name": "Europrop TP400",
+          "aliases": [
+            "tp400",
+            "tp400 d6"
+          ],
+          "p": 0.0318
+        },
+        {
+          "id": "nk12",
+          "name": "Kuznetsov NK-12",
+          "aliases": [
+            "nk12"
+          ],
+          "p": 0.053
+        },
+        {
+          "id": "ai20",
+          "name": "Ivchenko AI-20",
+          "aliases": [
+            "ai20"
+          ],
+          "p": 0.0212
+        },
+        {
+          "id": "ai24",
+          "name": "Ivchenko AI-24",
+          "aliases": [
+            "ai24"
+          ],
+          "p": 0.0106
+        },
+        {
+          "id": "tv7117",
+          "name": "Klimov TV7-117",
+          "aliases": [
+            "tv7117"
+          ],
+          "p": 0.0106
+        },
+        {
+          "id": "astazou",
+          "name": "Turbomeca Astazou",
+          "aliases": [
+            "astazou"
+          ],
+          "p": 0.0053
+        },
+        {
+          "id": "bastan",
+          "name": "Turbomeca Bastan",
+          "aliases": [
+            "bastan"
+          ],
+          "p": 0.0032
+        },
+        {
+          "id": "t34",
+          "name": "T34 Turbo Wasp",
+          "aliases": [
+            "t34",
+            "turbo wasp"
+          ],
+          "p": 0.0021
+        },
+        {
+          "id": "t40",
+          "name": "Allison T40",
+          "aliases": [
+            "t40"
+          ],
+          "p": 0.0021
+        },
+        {
+          "id": "t53",
+          "name": "Lycoming T53",
+          "aliases": [
+            "t53"
+          ],
+          "p": 0.0032
+        },
+        {
+          "id": "t64",
+          "name": "GE T64",
+          "aliases": [
+            "t64"
+          ],
+          "p": 0.0053
+        },
+        {
+          "id": "ltp101",
+          "name": "LTP101",
+          "aliases": [],
+          "p": 0.0021
+        },
+        {
+          "id": "tp100",
+          "name": "PBS TP100",
+          "aliases": [
+            "tp100"
+          ],
+          "p": 0.0011
+        },
+        {
+          "id": "wj5",
+          "name": "WJ-5",
+          "aliases": [
+            "wj5"
+          ],
+          "p": 0.0011
+        },
+        {
+          "id": "wj6",
+          "name": "WJ-6",
+          "aliases": [
+            "wj6"
+          ],
+          "p": 0.0011
+        }
+      ],
+      "review": "Family level; PW150 kept separate from PW100. T53/T64/M250 included for their turboprop versions (they also appear in the turboshaft prompt). Chinese WJ-5/WJ-6 licence copies included."
+    },
+    {
+      "id": "industry-turboshaft-engine",
+      "text": "Name a helicopter turboshaft engine family",
+      "kind": "engine",
+      "difficulty": 3,
+      "answers": [
+        {
+          "id": "t700",
+          "name": "GE T700",
+          "aliases": [
+            "t700",
+            "ct7"
+          ],
+          "p": 0.211
+        },
+        {
+          "id": "pt6t",
+          "name": "PT6T",
+          "aliases": [
+            "pt6t",
+            "twin pac",
+            "twinpac",
+            "pt6c",
+            "pt6b",
+            "pt6"
+          ],
+          "p": 0.0844
+        },
+        {
+          "id": "m250",
+          "name": "M250",
+          "aliases": [
+            "m250",
+            "allison 250",
+            "model 250",
+            "250 c20"
+          ],
+          "p": 0.1055
+        },
+        {
+          "id": "rr300",
+          "name": "RR300",
+          "aliases": [],
+          "p": 0.0021
+        },
+        {
+          "id": "arriel",
+          "name": "Arriel",
+          "aliases": [
+            "turbomeca arriel"
+          ],
+          "p": 0.0844
+        },
+        {
+          "id": "arrius",
+          "name": "Arrius",
+          "aliases": [],
+          "p": 0.0422
+        },
+        {
+          "id": "makila",
+          "name": "Makila",
+          "aliases": [],
+          "p": 0.0422
+        },
+        {
+          "id": "ardiden",
+          "name": "Ardiden",
+          "aliases": [
+            "shakti"
+          ],
+          "p": 0.0211
+        },
+        {
+          "id": "aneto",
+          "name": "Aneto",
+          "aliases": [],
+          "p": 0.0105
+        },
+        {
+          "id": "artouste",
+          "name": "Artouste",
+          "aliases": [],
+          "p": 0.0211
+        },
+        {
+          "id": "astazou",
+          "name": "Astazou",
+          "aliases": [],
+          "p": 0.0053
+        },
+        {
+          "id": "turmo",
+          "name": "Turmo",
+          "aliases": [],
+          "p": 0.0105
+        },
+        {
+          "id": "rtm322",
+          "name": "RTM322",
+          "aliases": [],
+          "p": 0.0211
+        },
+        {
+          "id": "gem",
+          "name": "Rolls-Royce Gem",
+          "aliases": [
+            "gem"
+          ],
+          "p": 0.0211
+        },
+        {
+          "id": "gnome",
+          "name": "Gnome",
+          "aliases": [],
+          "p": 0.0053
+        },
+        {
+          "id": "t53",
+          "name": "T53",
+          "aliases": [],
+          "p": 0.0633
+        },
+        {
+          "id": "t55",
+          "name": "T55",
+          "aliases": [
+            "ltc4"
+          ],
+          "p": 0.0527
+        },
+        {
+          "id": "t58",
+          "name": "T58",
+          "aliases": [
+            "ct58"
+          ],
+          "p": 0.0211
+        },
+        {
+          "id": "t64",
+          "name": "T64",
+          "aliases": [
+            "ct64"
+          ],
+          "p": 0.0211
+        },
+        {
+          "id": "t406",
+          "name": "T406",
+          "aliases": [
+            "ae1107"
+          ],
+          "p": 0.0211
+        },
+        {
+          "id": "t901",
+          "name": "T901",
+          "aliases": [],
+          "p": 0.0053
+        },
+        {
+          "id": "cts800",
+          "name": "CTS800",
+          "aliases": [
+            "t800",
+            "lhtec t800"
+          ],
+          "p": 0.0105
+        },
+        {
+          "id": "hts900",
+          "name": "HTS900",
+          "aliases": [],
+          "p": 0.0032
+        },
+        {
+          "id": "lts101",
+          "name": "LTS101",
+          "aliases": [],
+          "p": 0.0053
+        },
+        {
+          "id": "pw200",
+          "name": "PW200",
+          "aliases": [
+            "pw206",
+            "pw207"
+          ],
+          "p": 0.0211
+        },
+        {
+          "id": "pw210",
+          "name": "PW210",
+          "aliases": [],
+          "p": 0.0053
+        },
+        {
+          "id": "mtr390",
+          "name": "MTR390",
+          "aliases": [],
+          "p": 0.0053
+        },
+        {
+          "id": "tm333",
+          "name": "TM333",
+          "aliases": [],
+          "p": 0.0021
+        },
+        {
+          "id": "tv3117",
+          "name": "TV3-117",
+          "aliases": [
+            "tv3117",
+            "vk2500",
+            "vk 2500"
+          ],
+          "p": 0.0527
+        },
+        {
+          "id": "tv7117v",
+          "name": "TV7-117V",
+          "aliases": [
+            "tv7117v"
+          ],
+          "p": 0.0011
+        },
+        {
+          "id": "d136",
+          "name": "D-136",
+          "aliases": [
+            "d136"
+          ],
+          "p": 0.0105
+        },
+        {
+          "id": "tv2117",
+          "name": "TV2-117",
+          "aliases": [
+            "tv2117"
+          ],
+          "p": 0.0053
+        },
+        {
+          "id": "gtd350",
+          "name": "GTD-350",
+          "aliases": [
+            "gtd350"
+          ],
+          "p": 0.0032
+        },
+        {
+          "id": "vk800",
+          "name": "VK-800",
+          "aliases": [
+            "vk800"
+          ],
+          "p": 0.0011
+        },
+        {
+          "id": "ai450",
+          "name": "AI-450",
+          "aliases": [
+            "ai450"
+          ],
+          "p": 0.0011
+        }
+      ],
+      "review": "PT6T Twin-Pac and single PT6B/PT6C merged as PT6T/PT6 turboshaft. TV3-117 and VK-2500 merged. Chinese WZ licence copies omitted."
+    },
+    {
+      "id": "industry-engine-jv",
+      "text": "Name an aero-engine joint venture company",
+      "kind": "company",
+      "difficulty": 3,
+      "answers": [
+        {
+          "id": "cfm",
+          "name": "CFM International",
+          "aliases": [
+            "cfm"
+          ],
+          "p": 0.4994
+        },
+        {
+          "id": "iae",
+          "name": "International Aero Engines",
+          "aliases": [
+            "iae"
+          ],
+          "p": 0.1665
+        },
+        {
+          "id": "ea",
+          "name": "Engine Alliance",
+          "aliases": [],
+          "p": 0.0888
+        },
+        {
+          "id": "eurojet",
+          "name": "Eurojet Turbo",
+          "aliases": [
+            "eurojet"
+          ],
+          "p": 0.0555
+        },
+        {
+          "id": "turbounion",
+          "name": "Turbo-Union",
+          "aliases": [],
+          "p": 0.0333
+        },
+        {
+          "id": "epi",
+          "name": "Europrop International",
+          "aliases": [
+            "epi",
+            "europrop"
+          ],
+          "p": 0.0333
+        },
+        {
+          "id": "mtr",
+          "name": "MTU Turbomeca Rolls-Royce",
+          "aliases": [
+            "mtr"
+          ],
+          "p": 0.0111
+        },
+        {
+          "id": "rrtm",
+          "name": "Rolls-Royce Turbomeca",
+          "aliases": [
+            "rrtm"
+          ],
+          "p": 0.0222
+        },
+        {
+          "id": "powerjet",
+          "name": "PowerJet",
+          "aliases": [],
+          "p": 0.0222
+        },
+        {
+          "id": "gehonda",
+          "name": "GE Honda Aero Engines",
+          "aliases": [
+            "ge honda"
+          ],
+          "p": 0.0333
+        },
+        {
+          "id": "lhtec",
+          "name": "LHTEC",
+          "aliases": [
+            "light helicopter turbine engine company"
+          ],
+          "p": 0.0111
+        },
+        {
+          "id": "cfe",
+          "name": "CFE Company",
+          "aliases": [
+            "cfe"
+          ],
+          "p": 0.0111
+        },
+        {
+          "id": "williamsrr",
+          "name": "Williams-Rolls",
+          "aliases": [],
+          "p": 0.0033
+        },
+        {
+          "id": "bmwrr",
+          "name": "BMW Rolls-Royce",
+          "aliases": [],
+          "p": 0.0055
+        },
+        {
+          "id": "itec",
+          "name": "ITEC",
+          "aliases": [
+            "international turbine engine company"
+          ],
+          "p": 0.0033
+        }
+      ],
+      "review": "CFM (GE/Safran), IAE (P&W/MTU/JAEC), Engine Alliance (GE/P&W), Eurojet, Turbo-Union, Europrop, MTR, Rolls-Royce Turbomeca, PowerJet (Safran/UEC Saturn), GE Honda, LHTEC (Honeywell/RR), CFE (GE/Honeywell), Williams-Rolls, BMW Rolls-Royce, ITEC (Honeywell/AIDC)."
+    },
+    {
+      "id": "industry-chinese-maker",
+      "text": "Name a Chinese aircraft manufacturer",
+      "kind": "manufacturer",
+      "difficulty": 3,
+      "answers": [
+        {
+          "id": "comac",
+          "name": "COMAC",
+          "aliases": [
+            "commercial aircraft corporation of china"
+          ],
+          "p": 0.3308
+        },
+        {
+          "id": "avic",
+          "name": "AVIC",
+          "aliases": [
+            "aviation industry corporation of china"
+          ],
+          "p": 0.2205
+        },
+        {
+          "id": "xac",
+          "name": "Xian Aircraft",
+          "aliases": [
+            "xian",
+            "xac",
+            "xian aircraft industrial",
+            "avic xian"
+          ],
+          "p": 0.0882
+        },
+        {
+          "id": "sac",
+          "name": "Shenyang Aircraft",
+          "aliases": [
+            "shenyang",
+            "sac"
+          ],
+          "p": 0.0882
+        },
+        {
+          "id": "cac",
+          "name": "Chengdu Aircraft",
+          "aliases": [
+            "chengdu",
+            "cac",
+            "chengdu aircraft industry group"
+          ],
+          "p": 0.0882
+        },
+        {
+          "id": "harbin",
+          "name": "Harbin Aircraft",
+          "aliases": [
+            "harbin",
+            "hamc",
+            "hafei",
+            "harbin aircraft industry group"
+          ],
+          "p": 0.0331
+        },
+        {
+          "id": "hongdu",
+          "name": "Hongdu",
+          "aliases": [
+            "nanchang",
+            "nanchang aircraft",
+            "hongdu aviation industry group"
+          ],
+          "p": 0.0331
+        },
+        {
+          "id": "shaanxi",
+          "name": "Shaanxi Aircraft",
+          "aliases": [
+            "shaanxi",
+            "shaanxi aircraft corporation"
+          ],
+          "p": 0.0221
+        },
+        {
+          "id": "guizhou",
+          "name": "Guizhou Aviation",
+          "aliases": [
+            "guizhou",
+            "gaic"
+          ],
+          "p": 0.011
+        },
+        {
+          "id": "changhe",
+          "name": "Changhe Aircraft",
+          "aliases": [
+            "changhe",
+            "chaig"
+          ],
+          "p": 0.011
+        },
+        {
+          "id": "avicopter",
+          "name": "Avicopter",
+          "aliases": [],
+          "p": 0.011
+        },
+        {
+          "id": "samf",
+          "name": "Shanghai Aircraft Manufacturing",
+          "aliases": [
+            "shanghai aircraft",
+            "samf"
+          ],
+          "p": 0.0055
+        },
+        {
+          "id": "caiga",
+          "name": "AVIC General Aircraft",
+          "aliases": [
+            "avic general",
+            "caiga"
+          ],
+          "p": 0.0033
+        },
+        {
+          "id": "shijiazhuang",
+          "name": "Shijiazhuang Aircraft",
+          "aliases": [
+            "shijiazhuang"
+          ],
+          "p": 0.0022
+        },
+        {
+          "id": "ehang",
+          "name": "EHang",
+          "aliases": [],
+          "p": 0.0331
+        },
+        {
+          "id": "autoflight",
+          "name": "AutoFlight",
+          "aliases": [],
+          "p": 0.0055
+        },
+        {
+          "id": "aeroht",
+          "name": "XPeng AeroHT",
+          "aliases": [
+            "aeroht",
+            "xpeng",
+            "aridge"
+          ],
+          "p": 0.0055
+        },
+        {
+          "id": "tcab",
+          "name": "TCab Technology",
+          "aliases": [
+            "tcab"
+          ],
+          "p": 0.0022
+        },
+        {
+          "id": "wanfeng",
+          "name": "Wanfeng Aviation",
+          "aliases": [
+            "wanfeng"
+          ],
+          "p": 0.0055
+        }
+      ],
+      "review": "AVIC subsidiaries listed separately (Xi'an, Shenyang, Chengdu, Harbin, Hongdu, Shaanxi, Guizhou, Changhe, Avicopter). Wanfeng (owner of Diamond/Volocopter) included at low weight."
+    },
+    {
+      "id": "industry-ag-aircraft-maker",
+      "text": "Name a maker of agricultural (crop-duster) aircraft",
+      "kind": "manufacturer",
+      "difficulty": 3,
+      "answers": [
+        {
+          "id": "airtractor",
+          "name": "Air Tractor",
+          "aliases": [],
+          "p": 0.3657
+        },
+        {
+          "id": "thrush",
+          "name": "Thrush Aircraft",
+          "aliases": [
+            "thrush",
+            "ayres",
+            "ayres corporation",
+            "rockwell thrush",
+            "aero commander"
+          ],
+          "p": 0.1567
+        },
+        {
+          "id": "snow",
+          "name": "Snow Aeronautical",
+          "aliases": [
+            "snow",
+            "leland snow"
+          ],
+          "p": 0.0104
+        },
+        {
+          "id": "grumman",
+          "name": "Grumman",
+          "aliases": [
+            "grumman ag cat",
+            "ag cat"
+          ],
+          "p": 0.0836
+        },
+        {
+          "id": "schweizer",
+          "name": "Schweizer",
+          "aliases": [
+            "schweizer aircraft"
+          ],
+          "p": 0.0104
+        },
+        {
+          "id": "piper",
+          "name": "Piper",
+          "aliases": [],
+          "p": 0.0836
+        },
+        {
+          "id": "cessna",
+          "name": "Cessna",
+          "aliases": [],
+          "p": 0.0731
+        },
+        {
+          "id": "pzl",
+          "name": "PZL",
+          "aliases": [
+            "pzl mielec",
+            "pzl okecie",
+            "pzl warszawa okecie",
+            "dromader"
+          ],
+          "p": 0.0522
+        },
+        {
+          "id": "antonov",
+          "name": "Antonov",
+          "aliases": [],
+          "p": 0.0418
+        },
+        {
+          "id": "pac",
+          "name": "Pacific Aerospace",
+          "aliases": [
+            "pac",
+            "fletcher",
+            "cresco"
+          ],
+          "p": 0.0313
+        },
+        {
+          "id": "transavia",
+          "name": "Transavia",
+          "aliases": [
+            "airtruk"
+          ],
+          "p": 0.0104
+        },
+        {
+          "id": "embraer",
+          "name": "Embraer",
+          "aliases": [],
+          "p": 0.0313
+        },
+        {
+          "id": "neiva",
+          "name": "Neiva",
+          "aliases": [
+            "industria aeronautica neiva"
+          ],
+          "p": 0.0031
+        },
+        {
+          "id": "gipps",
+          "name": "GippsAero",
+          "aliases": [
+            "gippsland",
+            "gippsland aeronautics"
+          ],
+          "p": 0.0052
+        },
+        {
+          "id": "weatherly",
+          "name": "Weatherly",
+          "aliases": [
+            "weatherly aviation"
+          ],
+          "p": 0.0052
+        },
+        {
+          "id": "stearman",
+          "name": "Stearman",
+          "aliases": [
+            "boeing stearman"
+          ],
+          "p": 0.0209
+        },
+        {
+          "id": "callair",
+          "name": "CallAir",
+          "aliases": [
+            "call air"
+          ],
+          "p": 0.0031
+        },
+        {
+          "id": "let",
+          "name": "Let Kunovice",
+          "aliases": [
+            "let",
+            "cmelak"
+          ],
+          "p": 0.0052
+        },
+        {
+          "id": "zlin",
+          "name": "Zlin",
+          "aliases": [
+            "moravan"
+          ],
+          "p": 0.0031
+        },
+        {
+          "id": "hal",
+          "name": "HAL",
+          "aliases": [
+            "hindustan aeronautics"
+          ],
+          "p": 0.0031
+        }
+      ],
+      "review": "Thrush lineage: Snow Aeronautical -> Aero Commander/Rockwell -> Ayres -> Thrush (Ayres alias of Thrush; Snow separate). Stearman included for widespread Kaydet ag conversions - check. Fletcher is an alias of Pacific Aerospace (FU-24 producer)."
+    },
+    {
+      "id": "industry-vans-rv",
+      "text": "Name a Van's Aircraft RV model",
+      "kind": "aircraft",
+      "difficulty": 3,
+      "answers": [
+        {
+          "id": "rv1",
+          "name": "RV-1",
+          "aliases": [
+            "rv1"
+          ],
+          "p": 0.01
+        },
+        {
+          "id": "rv3",
+          "name": "RV-3",
+          "aliases": [
+            "rv3",
+            "rv3a",
+            "rv3b"
+          ],
+          "p": 0.0399
+        },
+        {
+          "id": "rv4",
+          "name": "RV-4",
+          "aliases": [
+            "rv4"
+          ],
+          "p": 0.0798
+        },
+        {
+          "id": "rv5",
+          "name": "RV-5",
+          "aliases": [
+            "rv5"
+          ],
+          "p": 0.003
+        },
+        {
+          "id": "rv6",
+          "name": "RV-6",
+          "aliases": [
+            "rv6",
+            "rv6a"
+          ],
+          "p": 0.1196
+        },
+        {
+          "id": "rv7",
+          "name": "RV-7",
+          "aliases": [
+            "rv7",
+            "rv7a"
+          ],
+          "p": 0.1496
+        },
+        {
+          "id": "rv8",
+          "name": "RV-8",
+          "aliases": [
+            "rv8",
+            "rv8a"
+          ],
+          "p": 0.0997
+        },
+        {
+          "id": "rv9",
+          "name": "RV-9",
+          "aliases": [
+            "rv9",
+            "rv9a"
+          ],
+          "p": 0.0798
+        },
+        {
+          "id": "rv10",
+          "name": "RV-10",
+          "aliases": [
+            "rv10"
+          ],
+          "p": 0.1496
+        },
+        {
+          "id": "rv12",
+          "name": "RV-12",
+          "aliases": [
+            "rv12",
+            "rv12is",
+            "rv12ixl"
+          ],
+          "p": 0.1196
+        },
+        {
+          "id": "rv14",
+          "name": "RV-14",
+          "aliases": [
+            "rv14",
+            "rv14a"
+          ],
+          "p": 0.1196
+        },
+        {
+          "id": "rv15",
+          "name": "RV-15",
+          "aliases": [
+            "rv15"
+          ],
+          "p": 0.0299
+        }
+      ],
+      "review": "Tailwheel/nosewheel (A) variants are aliases. RV-5 was a one-off; RV-15 is the new backcountry prototype (please verify flight status). RV-11 omitted (not built, as far as I know)."
+    },
+    {
+      "id": "industry-lycoming-engine",
+      "text": "Name a Lycoming piston engine model",
+      "kind": "engine",
+      "difficulty": 3,
+      "answers": [
+        {
+          "id": "o320",
+          "name": "O-320",
+          "aliases": [
+            "o320",
+            "io320",
+            "aeio320",
+            "lycoming 320",
+            "320"
+          ],
+          "p": 0.2466
+        },
+        {
+          "id": "o360",
+          "name": "O-360",
+          "aliases": [
+            "o360",
+            "io360",
+            "aeio360",
+            "tio360",
+            "hio360",
+            "lycoming 360",
+            "360"
+          ],
+          "p": 0.3083
+        },
+        {
+          "id": "o540",
+          "name": "O-540",
+          "aliases": [
+            "o540",
+            "io540",
+            "tio540",
+            "aeio540",
+            "lycoming 540",
+            "540"
+          ],
+          "p": 0.185
+        },
+        {
+          "id": "o235",
+          "name": "O-235",
+          "aliases": [
+            "o235",
+            "235",
+            "lycoming 235"
+          ],
+          "p": 0.0986
+        },
+        {
+          "id": "o233",
+          "name": "O-233",
+          "aliases": [
+            "o233",
+            "233"
+          ],
+          "p": 0.0062
+        },
+        {
+          "id": "o290",
+          "name": "O-290",
+          "aliases": [
+            "o290",
+            "290"
+          ],
+          "p": 0.037
+        },
+        {
+          "id": "o145",
+          "name": "O-145",
+          "aliases": [
+            "o145",
+            "145"
+          ],
+          "p": 0.0123
+        },
+        {
+          "id": "o340",
+          "name": "O-340",
+          "aliases": [
+            "o340",
+            "340"
+          ],
+          "p": 0.0037
+        },
+        {
+          "id": "o350",
+          "name": "O-350",
+          "aliases": [
+            "o350",
+            "350"
+          ],
+          "p": 0.0025
+        },
+        {
+          "id": "o390",
+          "name": "IO-390",
+          "aliases": [
+            "io390",
+            "390"
+          ],
+          "p": 0.0123
+        },
+        {
+          "id": "o435",
+          "name": "O-435",
+          "aliases": [
+            "o435",
+            "435"
+          ],
+          "p": 0.0123
+        },
+        {
+          "id": "o480",
+          "name": "GO-480",
+          "aliases": [
+            "go480",
+            "geo480",
+            "igso480",
+            "gso480",
+            "o480",
+            "480"
+          ],
+          "p": 0.0123
+        },
+        {
+          "id": "io580",
+          "name": "IO-580",
+          "aliases": [
+            "io580",
+            "580"
+          ],
+          "p": 0.0247
+        },
+        {
+          "id": "io720",
+          "name": "IO-720",
+          "aliases": [
+            "io720",
+            "720"
+          ],
+          "p": 0.0123
+        },
+        {
+          "id": "r680",
+          "name": "R-680",
+          "aliases": [
+            "r680",
+            "680"
+          ],
+          "p": 0.0123
+        },
+        {
+          "id": "r530",
+          "name": "R-530",
+          "aliases": [
+            "r530"
+          ],
+          "p": 0.0012
+        },
+        {
+          "id": "ie2",
+          "name": "IE2",
+          "aliases": [
+            "teo540",
+            "teo540a"
+          ],
+          "p": 0.0062
+        },
+        {
+          "id": "xr7755",
+          "name": "XR-7755",
+          "aliases": [
+            "xr7755"
+          ],
+          "p": 0.0037
+        },
+        {
+          "id": "o1230",
+          "name": "O-1230",
+          "aliases": [
+            "o1230"
+          ],
+          "p": 0.0025
+        }
+      ],
+      "review": "Displacement families: fuel-injected/aerobatic/turbo/geared prefixes (IO-, AEIO-, TIO-, GO-, IGSO-) are aliases of the base displacement. Bare displacement numbers accepted."
+    },
+    {
+      "id": "industry-beriev-aircraft",
+      "text": "Name a Beriev aircraft",
+      "kind": "aircraft",
+      "difficulty": 3,
+      "answers": [
+        {
+          "id": "be200",
+          "name": "Be-200",
+          "aliases": [
+            "be200",
+            "altair",
+            "be200es",
+            "be 200 altair"
+          ],
+          "p": 0.3371
+        },
+        {
+          "id": "be12",
+          "name": "Be-12",
+          "aliases": [
+            "be12",
+            "chayka",
+            "tchaika",
+            "mail"
+          ],
+          "p": 0.1685
+        },
+        {
+          "id": "a40",
+          "name": "A-40",
+          "aliases": [
+            "a40",
+            "albatros",
+            "albatross",
+            "be42",
+            "mermaid"
+          ],
+          "p": 0.1124
+        },
+        {
+          "id": "a50",
+          "name": "A-50",
+          "aliases": [
+            "a50",
+            "mainstay",
+            "a50u"
+          ],
+          "p": 0.1348
+        },
+        {
+          "id": "a100",
+          "name": "A-100",
+          "aliases": [
+            "a100",
+            "premier"
+          ],
+          "p": 0.0225
+        },
+        {
+          "id": "a60",
+          "name": "A-60",
+          "aliases": [
+            "a60"
+          ],
+          "p": 0.0056
+        },
+        {
+          "id": "be976",
+          "name": "Be-976",
+          "aliases": [
+            "be976"
+          ],
+          "p": 0.0022
+        },
+        {
+          "id": "be6",
+          "name": "Be-6",
+          "aliases": [
+            "be6",
+            "madge"
+          ],
+          "p": 0.0449
+        },
+        {
+          "id": "be10",
+          "name": "Be-10",
+          "aliases": [
+            "be10",
+            "mallow"
+          ],
+          "p": 0.0337
+        },
+        {
+          "id": "be103",
+          "name": "Be-103",
+          "aliases": [
+            "be103"
+          ],
+          "p": 0.0337
+        },
+        {
+          "id": "be30",
+          "name": "Be-30",
+          "aliases": [
+            "be30",
+            "be32",
+            "cuff"
+          ],
+          "p": 0.0225
+        },
+        {
+          "id": "be2",
+          "name": "Be-2",
+          "aliases": [
+            "be2",
+            "kor1"
+          ],
+          "p": 0.0112
+        },
+        {
+          "id": "be4",
+          "name": "Be-4",
+          "aliases": [
+            "be4",
+            "kor2"
+          ],
+          "p": 0.0056
+        },
+        {
+          "id": "mbr2",
+          "name": "MBR-2",
+          "aliases": [
+            "mbr2"
+          ],
+          "p": 0.0225
+        },
+        {
+          "id": "be8",
+          "name": "Be-8",
+          "aliases": [
+            "be8",
+            "mole"
+          ],
+          "p": 0.0056
+        },
+        {
+          "id": "r1",
+          "name": "Be-R-1",
+          "aliases": [
+            "be r1",
+            "r1"
+          ],
+          "p": 0.0034
+        },
+        {
+          "id": "vva14",
+          "name": "VVA-14",
+          "aliases": [
+            "vva14",
+            "14m1p"
+          ],
+          "p": 0.0337
+        }
+      ],
+      "review": "Includes Beriev-built Il-76 derivatives (A-50, A-60, A-100, Be-976) and the Bartini VVA-14 (built at Beriev) - check. Be-30 and Be-32 merged."
     }
   ]
 }
