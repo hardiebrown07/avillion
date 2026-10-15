@@ -10420,6 +10420,2567 @@
      "p": 0.0035
     }
    ]
+  },
+  {
+   "id": "incidents-crash-mountain",
+   "text": "Name a mountain where an airliner famously crashed",
+   "kind": "mountain",
+   "difficulty": 3,
+   "answers": [
+    {
+     "id": "erebus",
+     "name": "Mount Erebus",
+     "aliases": [
+      "erebus"
+     ],
+     "p": 0.3509
+    },
+    {
+     "id": "montblanc",
+     "name": "Mont Blanc",
+     "aliases": [
+      "mont blanc",
+      "mount blanc"
+     ],
+     "p": 0.1754
+    },
+    {
+     "id": "osutaka",
+     "name": "Mount Osutaka / Takamagahara",
+     "aliases": [
+      "osutaka",
+      "mount osutaka",
+      "osutaka ridge",
+      "takamagahara",
+      "mount takamagahara"
+     ],
+     "p": 0.117
+    },
+    {
+     "id": "odile",
+     "name": "Mont Sainte-Odile",
+     "aliases": [
+      "mont sainte odile",
+      "sainte odile",
+      "mount sainte odile"
+     ],
+     "p": 0.0585
+    },
+    {
+     "id": "salak",
+     "name": "Mount Salak",
+     "aliases": [
+      "salak"
+     ],
+     "p": 0.0468
+    },
+    {
+     "id": "fuji",
+     "name": "Mount Fuji",
+     "aliases": [
+      "fuji",
+      "fujisan"
+     ],
+     "p": 0.0468
+    },
+    {
+     "id": "tupungato",
+     "name": "Tupungato",
+     "aliases": [
+      "mount tupungato"
+     ],
+     "p": 0.0234
+    },
+    {
+     "id": "pico",
+     "name": "Pico Alto (Santa Maria, Azores)",
+     "aliases": [
+      "pico alto",
+      "santa maria"
+     ],
+     "p": 0.0117
+    },
+    {
+     "id": "illimani",
+     "name": "Illimani",
+     "aliases": [
+      "mount illimani"
+     ],
+     "p": 0.0117
+    },
+    {
+     "id": "montseny",
+     "name": "Montseny",
+     "aliases": [
+      "montseny massif"
+     ],
+     "p": 0.0117
+    },
+    {
+     "id": "esperanza",
+     "name": "La Esperanza (Tenerife)",
+     "aliases": [
+      "la esperanza",
+      "mount la esperanza"
+     ],
+     "p": 0.0058
+    },
+    {
+     "id": "andes",
+     "name": "The Andes (range)",
+     "aliases": [
+      "andes"
+     ],
+     "p": 0.0936
+    },
+    {
+     "id": "alps",
+     "name": "The Alps (range)",
+     "aliases": [
+      "alps",
+      "french alps"
+     ],
+     "p": 0.0351
+    },
+    {
+     "id": "himalaya",
+     "name": "The Himalayas (range)",
+     "aliases": [
+      "himalayas",
+      "himalaya"
+     ],
+     "p": 0.0117
+    }
+   ],
+   "review": "Air NZ 901 Erebus; Air India 245 (1950) and 101 (1966) Mont Blanc; JAL 123 Osutaka; Air Inter 148 Sainte-Odile; Sukhoi Superjet demo Salak; BOAC 911 Fuji; BSAA Star Dust Tupungato; Independent Air 1851 Pico Alto; Eastern 980 Illimani; Dan-Air 1903 Montseny; Dan-Air 1008 La Esperanza (check). Ranges accepted for Uruguayan 571 (Andes), Germanwings 9525 (Alps) and Himalayan crashes. Long tail of lesser crash sites likely incomplete."
+  },
+  {
+   "id": "incidents-midair-place",
+   "text": "Name a place known for an airliner mid-air collision",
+   "kind": "place",
+   "difficulty": 3,
+   "answers": [
+    {
+     "id": "uberlingen",
+     "name": "Überlingen",
+     "aliases": [
+      "uberlingen",
+      "ueberlingen",
+      "lake constance"
+     ],
+     "p": 0.3421
+    },
+    {
+     "id": "grandcanyon",
+     "name": "Grand Canyon",
+     "aliases": [],
+     "p": 0.171
+    },
+    {
+     "id": "charkhi",
+     "name": "Charkhi Dadri",
+     "aliases": [
+      "charkhi dadri",
+      "charkhi"
+     ],
+     "p": 0.114
+    },
+    {
+     "id": "nyc",
+     "name": "New York (Park Slope / Staten Island)",
+     "aliases": [
+      "new york",
+      "park slope",
+      "staten island",
+      "brooklyn",
+      "nyc"
+     ],
+     "p": 0.0684
+    },
+    {
+     "id": "cerritos",
+     "name": "Cerritos",
+     "aliases": [],
+     "p": 0.057
+    },
+    {
+     "id": "sandiego",
+     "name": "San Diego",
+     "aliases": [
+      "north park"
+     ],
+     "p": 0.057
+    },
+    {
+     "id": "zagreb",
+     "name": "Zagreb (Vrbovec)",
+     "aliases": [
+      "zagreb",
+      "vrbovec"
+     ],
+     "p": 0.0342
+    },
+    {
+     "id": "dc",
+     "name": "Washington, D.C. (Potomac)",
+     "aliases": [
+      "washington",
+      "washington dc",
+      "potomac",
+      "potomac river",
+      "reagan national",
+      "dca"
+     ],
+     "p": 0.0912
+    },
+    {
+     "id": "amazon",
+     "name": "Mato Grosso / Amazon (Gol 1907)",
+     "aliases": [
+      "mato grosso",
+      "amazon",
+      "peixoto de azevedo",
+      "brazil"
+     ],
+     "p": 0.0228
+    },
+    {
+     "id": "shizukuishi",
+     "name": "Shizukuishi (Iwate)",
+     "aliases": [
+      "shizukuishi",
+      "iwate",
+      "morioka"
+     ],
+     "p": 0.0114
+    },
+    {
+     "id": "dnipro",
+     "name": "Dniprodzerzhynsk (Kamianske)",
+     "aliases": [
+      "dniprodzerzhynsk",
+      "dneprodzerzhinsk",
+      "kamianske",
+      "dnipro"
+     ],
+     "p": 0.0114
+    },
+    {
+     "id": "hendersonville",
+     "name": "Hendersonville, North Carolina",
+     "aliases": [
+      "hendersonville"
+     ],
+     "p": 0.0057
+    },
+    {
+     "id": "nantes",
+     "name": "Nantes (La Planche)",
+     "aliases": [
+      "nantes",
+      "la planche"
+     ],
+     "p": 0.0057
+    },
+    {
+     "id": "lasvegas",
+     "name": "Las Vegas (1958)",
+     "aliases": [
+      "las vegas"
+     ],
+     "p": 0.0034
+    },
+    {
+     "id": "urbana",
+     "name": "Urbana, Ohio (1967)",
+     "aliases": [
+      "urbana"
+     ],
+     "p": 0.0023
+    },
+    {
+     "id": "fairland",
+     "name": "Fairland, Indiana (1969)",
+     "aliases": [
+      "fairland"
+     ],
+     "p": 0.0023
+    }
+   ],
+   "review": "Überlingen 2002, Grand Canyon 1956, Charkhi Dadri 1996, New York 1960, Cerritos 1986, San Diego (PSA 182) 1978, Zagreb 1976, Washington DC 1949 and 2025 (AA Eagle 5342 vs Black Hawk), Gol 1907 2006, Shizukuishi 1971, Dniprodzerzhynsk 1979, Hendersonville 1967, Nantes 1973, Las Vegas 1958 (United 736 vs F-100), Urbana 1967 (TWA 553) and Fairland 1969 (Allegheny 853) - last two worth a check. Phrased neutrally; no casualty figures."
+  },
+  {
+   "id": "incidents-failed-engine-type",
+   "text": "Name an engine type in a notable airliner engine failure",
+   "kind": "engine",
+   "difficulty": 3,
+   "answers": [
+    {
+     "id": "trent900",
+     "name": "Rolls-Royce Trent 900",
+     "aliases": [
+      "trent 900",
+      "rolls royce trent 900",
+      "trent 972",
+      "trent"
+     ],
+     "p": 0.266
+    },
+    {
+     "id": "cfm56",
+     "name": "CFM56",
+     "aliases": [
+      "cfm56",
+      "cfm 56",
+      "cfm56 7b",
+      "cfm56 3"
+     ],
+     "p": 0.2128
+    },
+    {
+     "id": "cf6",
+     "name": "GE CF6",
+     "aliases": [
+      "cf6",
+      "ge cf6",
+      "cf6 6",
+      "cf6 80",
+      "cf680"
+     ],
+     "p": 0.1596
+    },
+    {
+     "id": "pw4000",
+     "name": "Pratt & Whitney PW4000",
+     "aliases": [
+      "pw4000",
+      "pw4077",
+      "pratt whitney pw4000",
+      "pw 4000"
+     ],
+     "p": 0.1277
+    },
+    {
+     "id": "gp7200",
+     "name": "Engine Alliance GP7200",
+     "aliases": [
+      "gp7200",
+      "gp7270",
+      "engine alliance"
+     ],
+     "p": 0.0426
+    },
+    {
+     "id": "ge90",
+     "name": "GE90",
+     "aliases": [
+      "ge 90"
+     ],
+     "p": 0.0426
+    },
+    {
+     "id": "jt8d",
+     "name": "Pratt & Whitney JT8D",
+     "aliases": [
+      "jt8d",
+      "jt8d 219",
+      "jt8d 15"
+     ],
+     "p": 0.0532
+    },
+    {
+     "id": "pw1000g",
+     "name": "Pratt & Whitney PW1000G (GTF)",
+     "aliases": [
+      "pw1000g",
+      "gtf",
+      "geared turbofan",
+      "pw1500g",
+      "pw1100g",
+      "pw1524g"
+     ],
+     "p": 0.0426
+    },
+    {
+     "id": "rb211",
+     "name": "Rolls-Royce RB211",
+     "aliases": [
+      "rb211",
+      "rb 211"
+     ],
+     "p": 0.0213
+    },
+    {
+     "id": "cf34",
+     "name": "GE CF34",
+     "aliases": [
+      "cf34"
+     ],
+     "p": 0.0106
+    },
+    {
+     "id": "olympus",
+     "name": "Rolls-Royce/Snecma Olympus 593",
+     "aliases": [
+      "olympus",
+      "olympus 593"
+     ],
+     "p": 0.0106
+    },
+    {
+     "id": "trent1000",
+     "name": "Rolls-Royce Trent 1000",
+     "aliases": [
+      "trent 1000"
+     ],
+     "p": 0.0106
+    }
+   ],
+   "review": "QF32 Trent 900; SW1380 and Kegworth CFM56; UA232, AA383 and National 27 CF6; UA328/JAL904 PW4000; AF66 GP7200; BA2276 GE90; Delta 1288 and Manchester 1985 JT8D; Swiss/airBaltic A220 PW1500G; BA9 RB211 (ash flameout); Pinnacle 3701 CF34 (core lock); Concorde AF4590 Olympus (thrust loss after fire). Trent 1000 included for its widely reported in-service blade failures; weakest entry. Bare \"trent\" is aliased to the Trent 900."
+  },
+  {
+   "id": "incidents-sensor-fault",
+   "text": "Name a sensor whose fault contributed to a fatal crash",
+   "kind": "sensor",
+   "difficulty": 3,
+   "answers": [
+    {
+     "id": "pitot",
+     "name": "Pitot tube",
+     "aliases": [
+      "pitot",
+      "pitot tubes",
+      "pitot probe",
+      "pitot probes",
+      "airspeed sensor",
+      "airspeed indicator"
+     ],
+     "p": 0.3846
+    },
+    {
+     "id": "aoa",
+     "name": "Angle-of-attack sensor",
+     "aliases": [
+      "aoa",
+      "aoa sensor",
+      "aoa vane",
+      "angle of attack",
+      "angle of attack sensor",
+      "alpha vane"
+     ],
+     "p": 0.3297
+    },
+    {
+     "id": "static",
+     "name": "Static port",
+     "aliases": [
+      "static ports",
+      "static port",
+      "static vent",
+      "static system"
+     ],
+     "p": 0.0879
+    },
+    {
+     "id": "radalt",
+     "name": "Radio altimeter",
+     "aliases": [
+      "radio altimeter",
+      "radar altimeter",
+      "rad alt",
+      "radalt"
+     ],
+     "p": 0.0879
+    },
+    {
+     "id": "fuel",
+     "name": "Fuel quantity indicator",
+     "aliases": [
+      "fuel gauge",
+      "fuel quantity indicator",
+      "fuel quantity gauge",
+      "fuel sensor"
+     ],
+     "p": 0.0549
+    },
+    {
+     "id": "attitude",
+     "name": "Attitude indicator / inertial reference unit",
+     "aliases": [
+      "attitude indicator",
+      "artificial horizon",
+      "gyro",
+      "inertial reference unit",
+      "irs",
+      "iru",
+      "adiru"
+     ],
+     "p": 0.0549
+    }
+   ],
+   "review": "Pitot: AF447, Birgenair 301, Northwest 6231, Saratov 703; AoA: Lion Air 610, Ethiopian 302, XL Airways 888T; static ports: Aeroperú 603 (taped over); radio altimeter: Turkish 1951; fuel quantity: Tuninter 1153; attitude/IRS: Air India 855, Adam Air 574, West Air Sweden 294."
+  },
+  {
+   "id": "incidents-named-airliner",
+   "text": "Name a named airliner from a famous incident",
+   "kind": "aircraft",
+   "difficulty": 3,
+   "answers": [
+    {
+     "id": "gimli",
+     "name": "Gimli Glider",
+     "aliases": [
+      "gimli glider"
+     ],
+     "p": 0.3348
+    },
+    {
+     "id": "hindenburg",
+     "name": "Hindenburg",
+     "aliases": [
+      "lz129"
+     ],
+     "p": 0.1674
+    },
+    {
+     "id": "startiger",
+     "name": "Star Tiger",
+     "aliases": [],
+     "p": 0.0446
+    },
+    {
+     "id": "stardust",
+     "name": "Star Dust",
+     "aliases": [
+      "stardust"
+     ],
+     "p": 0.0446
+    },
+    {
+     "id": "starariel",
+     "name": "Star Ariel",
+     "aliases": [],
+     "p": 0.0223
+    },
+    {
+     "id": "azores",
+     "name": "Azores Glider",
+     "aliases": [
+      "azores glider"
+     ],
+     "p": 0.0335
+    },
+    {
+     "id": "clippervictor",
+     "name": "Clipper Victor",
+     "aliases": [],
+     "p": 0.0446
+    },
+    {
+     "id": "rijn",
+     "name": "Rijn (The Rhine)",
+     "aliases": [
+      "rijn",
+      "rhine",
+      "the rhine"
+     ],
+     "p": 0.0335
+    },
+    {
+     "id": "maidseas",
+     "name": "Clipper Maid of the Seas",
+     "aliases": [
+      "maid of the seas"
+     ],
+     "p": 0.0335
+    },
+    {
+     "id": "kanishka",
+     "name": "Emperor Kanishka",
+     "aliases": [
+      "kanishka"
+     ],
+     "p": 0.0223
+    },
+    {
+     "id": "ashoka",
+     "name": "Emperor Ashoka",
+     "aliases": [
+      "ashoka"
+     ],
+     "p": 0.0056
+    },
+    {
+     "id": "edinburgh",
+     "name": "City of Edinburgh",
+     "aliases": [],
+     "p": 0.0223
+    },
+    {
+     "id": "nancybird",
+     "name": "Nancy-Bird Walton",
+     "aliases": [
+      "nancy bird walton",
+      "nancy bird"
+     ],
+     "p": 0.0335
+    },
+    {
+     "id": "liliuokalani",
+     "name": "Queen Liliuokalani",
+     "aliases": [
+      "queen liliuokalani",
+      "liliuokalani"
+     ],
+     "p": 0.0223
+    },
+    {
+     "id": "landshut",
+     "name": "Landshut",
+     "aliases": [],
+     "p": 0.0223
+    },
+    {
+     "id": "burghley",
+     "name": "Lord Burghley",
+     "aliases": [],
+     "p": 0.0112
+    },
+    {
+     "id": "malabar",
+     "name": "Malabar Princess",
+     "aliases": [],
+     "p": 0.0112
+    },
+    {
+     "id": "kashmir",
+     "name": "Kashmir Princess",
+     "aliases": [],
+     "p": 0.0112
+    },
+    {
+     "id": "kanchenjunga",
+     "name": "Kanchenjunga",
+     "aliases": [
+      "kangchenjunga"
+     ],
+     "p": 0.0056
+    },
+    {
+     "id": "hawaiiclipper",
+     "name": "Hawaii Clipper",
+     "aliases": [],
+     "p": 0.0223
+    },
+    {
+     "id": "samoanclipper",
+     "name": "Samoan Clipper",
+     "aliases": [],
+     "p": 0.0112
+    },
+    {
+     "id": "yankeeclipper",
+     "name": "Yankee Clipper",
+     "aliases": [],
+     "p": 0.0112
+    },
+    {
+     "id": "philippineclipper",
+     "name": "Philippine Clipper",
+     "aliases": [],
+     "p": 0.0056
+    },
+    {
+     "id": "sovereign",
+     "name": "Sovereign of the Skies",
+     "aliases": [],
+     "p": 0.0056
+    },
+    {
+     "id": "romance",
+     "name": "Clipper Romance of the Skies",
+     "aliases": [
+      "romance of the skies"
+     ],
+     "p": 0.0033
+    },
+    {
+     "id": "uiver",
+     "name": "Uiver",
+     "aliases": [],
+     "p": 0.0112
+    },
+    {
+     "id": "shiga",
+     "name": "Shiga",
+     "aliases": [],
+     "p": 0.0033
+    }
+   ],
+   "review": "Names/nicknames of the aircraft themselves (not people): Gimli Glider (AC143), Azores Glider (TS236), Hindenburg (passenger airship, arguable as \"airliner\"), BSAA Star Tiger/Star Dust/Star Ariel, Pan Am Clipper Victor & KLM Rijn (Tenerife), Clipper Maid of the Seas (Pan Am 103), Air India Emperor Kanishka (182), Emperor Ashoka (855), Kanchenjunga (101), Malabar Princess (245), Kashmir Princess (1955), BA9 City of Edinburgh, QF32 Nancy-Bird Walton, Aloha 243 Queen Liliuokalani, LH181 Landshut, Munich 1958 Lord Burghley, Pan Am Hawaii/Samoan/Yankee/Philippine Clippers, Pan Am 6 Sovereign of the Skies, Pan Am 7 Clipper Romance of the Skies, KLM DC-2 Uiver, JAL 2 DC-8 Shiga. Verify Romance of the Skies and Shiga."
+  },
+  {
+   "id": "incidents-dg-class",
+   "text": "Name a UN dangerous goods class",
+   "kind": "class",
+   "difficulty": 3,
+   "answers": [
+    {
+     "id": "c1",
+     "name": "Class 1: Explosives",
+     "aliases": [
+      "explosives",
+      "explosive",
+      "class 1"
+     ],
+     "p": 0.1961
+    },
+    {
+     "id": "c2",
+     "name": "Class 2: Gases",
+     "aliases": [
+      "gases",
+      "gas",
+      "compressed gases",
+      "flammable gases",
+      "class 2"
+     ],
+     "p": 0.1471
+    },
+    {
+     "id": "c3",
+     "name": "Class 3: Flammable liquids",
+     "aliases": [
+      "flammable liquids",
+      "flammable liquid",
+      "class 3"
+     ],
+     "p": 0.1961
+    },
+    {
+     "id": "c4",
+     "name": "Class 4: Flammable solids",
+     "aliases": [
+      "flammable solids",
+      "flammable solid",
+      "class 4"
+     ],
+     "p": 0.098
+    },
+    {
+     "id": "c5",
+     "name": "Class 5: Oxidisers & organic peroxides",
+     "aliases": [
+      "oxidizers",
+      "oxidisers",
+      "oxidizing substances",
+      "oxidising substances",
+      "organic peroxides",
+      "class 5"
+     ],
+     "p": 0.0784
+    },
+    {
+     "id": "c6",
+     "name": "Class 6: Toxic & infectious substances",
+     "aliases": [
+      "toxic",
+      "toxic substances",
+      "infectious substances",
+      "poisons",
+      "poison",
+      "class 6"
+     ],
+     "p": 0.0784
+    },
+    {
+     "id": "c7",
+     "name": "Class 7: Radioactive material",
+     "aliases": [
+      "radioactive",
+      "radioactive material",
+      "radioactive materials",
+      "class 7"
+     ],
+     "p": 0.098
+    },
+    {
+     "id": "c8",
+     "name": "Class 8: Corrosives",
+     "aliases": [
+      "corrosives",
+      "corrosive",
+      "corrosive substances",
+      "class 8"
+     ],
+     "p": 0.0588
+    },
+    {
+     "id": "c9",
+     "name": "Class 9: Miscellaneous",
+     "aliases": [
+      "miscellaneous",
+      "miscellaneous dangerous goods",
+      "misc",
+      "class 9",
+      "lithium batteries",
+      "dry ice"
+     ],
+     "p": 0.049
+    }
+   ],
+   "review": "Air-safety link: undeclared dangerous goods (e.g. ValuJet 592 oxygen generators, UPS 6 lithium batteries). Class 9 also accepts its best-known members."
+  },
+  {
+   "id": "incidents-icao-annex",
+   "text": "Name the subject of an ICAO Annex",
+   "kind": "topic",
+   "difficulty": 3,
+   "answers": [
+    {
+     "id": "a1",
+     "name": "Annex 1: Personnel Licensing",
+     "aliases": [
+      "personnel licensing",
+      "licensing",
+      "pilot licensing",
+      "annex 1"
+     ],
+     "p": 0.0408
+    },
+    {
+     "id": "a2",
+     "name": "Annex 2: Rules of the Air",
+     "aliases": [
+      "rules of the air",
+      "annex 2"
+     ],
+     "p": 0.0612
+    },
+    {
+     "id": "a3",
+     "name": "Annex 3: Meteorological Service",
+     "aliases": [
+      "meteorology",
+      "meteorological service",
+      "weather",
+      "met",
+      "annex 3"
+     ],
+     "p": 0.051
+    },
+    {
+     "id": "a4",
+     "name": "Annex 4: Aeronautical Charts",
+     "aliases": [
+      "aeronautical charts",
+      "charts",
+      "annex 4"
+     ],
+     "p": 0.0408
+    },
+    {
+     "id": "a5",
+     "name": "Annex 5: Units of Measurement",
+     "aliases": [
+      "units of measurement",
+      "units",
+      "annex 5"
+     ],
+     "p": 0.0204
+    },
+    {
+     "id": "a6",
+     "name": "Annex 6: Operation of Aircraft",
+     "aliases": [
+      "operation of aircraft",
+      "aircraft operations",
+      "operations",
+      "annex 6"
+     ],
+     "p": 0.051
+    },
+    {
+     "id": "a7",
+     "name": "Annex 7: Nationality & Registration Marks",
+     "aliases": [
+      "nationality and registration marks",
+      "registration marks",
+      "aircraft registration",
+      "registration",
+      "annex 7"
+     ],
+     "p": 0.0306
+    },
+    {
+     "id": "a8",
+     "name": "Annex 8: Airworthiness",
+     "aliases": [
+      "airworthiness",
+      "airworthiness of aircraft",
+      "annex 8"
+     ],
+     "p": 0.0612
+    },
+    {
+     "id": "a9",
+     "name": "Annex 9: Facilitation",
+     "aliases": [
+      "facilitation",
+      "annex 9"
+     ],
+     "p": 0.0204
+    },
+    {
+     "id": "a10",
+     "name": "Annex 10: Aeronautical Telecommunications",
+     "aliases": [
+      "aeronautical telecommunications",
+      "telecommunications",
+      "communications",
+      "annex 10"
+     ],
+     "p": 0.0306
+    },
+    {
+     "id": "a11",
+     "name": "Annex 11: Air Traffic Services",
+     "aliases": [
+      "air traffic services",
+      "ats",
+      "air traffic control",
+      "annex 11"
+     ],
+     "p": 0.0612
+    },
+    {
+     "id": "a12",
+     "name": "Annex 12: Search and Rescue",
+     "aliases": [
+      "search and rescue",
+      "sar",
+      "annex 12"
+     ],
+     "p": 0.051
+    },
+    {
+     "id": "a13",
+     "name": "Annex 13: Accident & Incident Investigation",
+     "aliases": [
+      "aircraft accident and incident investigation",
+      "accident investigation",
+      "accident and incident investigation",
+      "annex 13"
+     ],
+     "p": 0.2041
+    },
+    {
+     "id": "a14",
+     "name": "Annex 14: Aerodromes",
+     "aliases": [
+      "aerodromes",
+      "airports",
+      "annex 14"
+     ],
+     "p": 0.051
+    },
+    {
+     "id": "a15",
+     "name": "Annex 15: Aeronautical Information Services",
+     "aliases": [
+      "aeronautical information services",
+      "ais",
+      "aeronautical information",
+      "annex 15"
+     ],
+     "p": 0.0204
+    },
+    {
+     "id": "a16",
+     "name": "Annex 16: Environmental Protection",
+     "aliases": [
+      "environmental protection",
+      "environment",
+      "noise",
+      "emissions",
+      "annex 16"
+     ],
+     "p": 0.0408
+    },
+    {
+     "id": "a17",
+     "name": "Annex 17: Security",
+     "aliases": [
+      "security",
+      "aviation security",
+      "annex 17"
+     ],
+     "p": 0.0612
+    },
+    {
+     "id": "a18",
+     "name": "Annex 18: Dangerous Goods",
+     "aliases": [
+      "safe transport of dangerous goods by air",
+      "dangerous goods",
+      "annex 18"
+     ],
+     "p": 0.0408
+    },
+    {
+     "id": "a19",
+     "name": "Annex 19: Safety Management",
+     "aliases": [
+      "safety management",
+      "sms",
+      "safety management systems",
+      "annex 19"
+     ],
+     "p": 0.0612
+    }
+   ],
+   "review": "All 19 annexes to the Chicago Convention; Annex 13 (accident investigation) is the incident-domain hook."
+  },
+  {
+   "id": "incidents-dirty-dozen",
+   "text": "Name one of the 'Dirty Dozen' maintenance error factors",
+   "kind": "factor",
+   "difficulty": 3,
+   "answers": [
+    {
+     "id": "comm",
+     "name": "Lack of communication",
+     "aliases": [
+      "communication",
+      "lack of communication"
+     ],
+     "p": 0.1053
+    },
+    {
+     "id": "complacency",
+     "name": "Complacency",
+     "aliases": [],
+     "p": 0.1053
+    },
+    {
+     "id": "knowledge",
+     "name": "Lack of knowledge",
+     "aliases": [
+      "knowledge",
+      "lack of knowledge"
+     ],
+     "p": 0.0842
+    },
+    {
+     "id": "distraction",
+     "name": "Distraction",
+     "aliases": [
+      "distractions"
+     ],
+     "p": 0.0842
+    },
+    {
+     "id": "teamwork",
+     "name": "Lack of teamwork",
+     "aliases": [
+      "teamwork",
+      "lack of teamwork"
+     ],
+     "p": 0.0737
+    },
+    {
+     "id": "fatigue",
+     "name": "Fatigue",
+     "aliases": [],
+     "p": 0.1263
+    },
+    {
+     "id": "resources",
+     "name": "Lack of resources",
+     "aliases": [
+      "resources",
+      "lack of resources"
+     ],
+     "p": 0.0632
+    },
+    {
+     "id": "pressure",
+     "name": "Pressure",
+     "aliases": [
+      "time pressure"
+     ],
+     "p": 0.0842
+    },
+    {
+     "id": "assert",
+     "name": "Lack of assertiveness",
+     "aliases": [
+      "assertiveness",
+      "lack of assertiveness"
+     ],
+     "p": 0.0526
+    },
+    {
+     "id": "stress",
+     "name": "Stress",
+     "aliases": [],
+     "p": 0.1053
+    },
+    {
+     "id": "awareness",
+     "name": "Lack of awareness",
+     "aliases": [
+      "awareness",
+      "lack of awareness"
+     ],
+     "p": 0.0632
+    },
+    {
+     "id": "norms",
+     "name": "Norms",
+     "aliases": [
+      "bad norms",
+      "unwritten norms"
+     ],
+     "p": 0.0526
+    }
+   ],
+   "review": "Gordon Dupont's (Transport Canada) Dirty Dozen of maintenance error. 'Lack of' forms and bare nouns both accepted."
+  },
+  {
+   "id": "incidents-pilot-illusion",
+   "text": "Name a visual or vestibular illusion that fools pilots",
+   "kind": "illusion",
+   "difficulty": 3,
+   "answers": [
+    {
+     "id": "leans",
+     "name": "The leans",
+     "aliases": [
+      "leans",
+      "the leans"
+     ],
+     "p": 0.1408
+    },
+    {
+     "id": "gspiral",
+     "name": "Graveyard spiral",
+     "aliases": [
+      "graveyard spiral"
+     ],
+     "p": 0.1127
+    },
+    {
+     "id": "gspin",
+     "name": "Graveyard spin",
+     "aliases": [
+      "graveyard spin"
+     ],
+     "p": 0.0563
+    },
+    {
+     "id": "somatogravic",
+     "name": "Somatogravic illusion",
+     "aliases": [
+      "somatogravic",
+      "false climb illusion",
+      "false climb"
+     ],
+     "p": 0.0939
+    },
+    {
+     "id": "blackhole",
+     "name": "Black-hole illusion",
+     "aliases": [
+      "black hole",
+      "black hole approach",
+      "black hole illusion"
+     ],
+     "p": 0.1127
+    },
+    {
+     "id": "coriolis",
+     "name": "Coriolis illusion",
+     "aliases": [
+      "coriolis"
+     ],
+     "p": 0.0751
+    },
+    {
+     "id": "falsehorizon",
+     "name": "False horizon",
+     "aliases": [
+      "false horizon illusion"
+     ],
+     "p": 0.0751
+    },
+    {
+     "id": "autokinesis",
+     "name": "Autokinesis",
+     "aliases": [
+      "autokinetic illusion",
+      "autokinetic"
+     ],
+     "p": 0.0469
+    },
+    {
+     "id": "width",
+     "name": "Runway width illusion",
+     "aliases": [
+      "runway width",
+      "narrow runway illusion",
+      "wide runway illusion"
+     ],
+     "p": 0.0469
+    },
+    {
+     "id": "slope",
+     "name": "Runway slope illusion",
+     "aliases": [
+      "runway slope",
+      "upsloping runway",
+      "downsloping runway",
+      "sloping runway illusion"
+     ],
+     "p": 0.0469
+    },
+    {
+     "id": "featureless",
+     "name": "Featureless terrain illusion",
+     "aliases": [
+      "featureless terrain"
+     ],
+     "p": 0.0282
+    },
+    {
+     "id": "whiteout",
+     "name": "Whiteout",
+     "aliases": [
+      "sector whiteout",
+      "white out"
+     ],
+     "p": 0.0188
+    },
+    {
+     "id": "elevator",
+     "name": "Elevator illusion",
+     "aliases": [
+      "elevator"
+     ],
+     "p": 0.0282
+    },
+    {
+     "id": "inversion",
+     "name": "Inversion illusion",
+     "aliases": [
+      "inversion"
+     ],
+     "p": 0.0282
+    },
+    {
+     "id": "water",
+     "name": "Water refraction illusion",
+     "aliases": [
+      "water refraction"
+     ],
+     "p": 0.0094
+    },
+    {
+     "id": "haze",
+     "name": "Atmospheric / haze illusion",
+     "aliases": [
+      "haze",
+      "atmospheric illusion",
+      "haze illusion",
+      "fog illusion"
+     ],
+     "p": 0.0188
+    },
+    {
+     "id": "groundlight",
+     "name": "Ground lighting illusion",
+     "aliases": [
+      "ground lighting"
+     ],
+     "p": 0.0094
+    },
+    {
+     "id": "emptyfield",
+     "name": "Empty-field myopia",
+     "aliases": [
+      "empty field myopia"
+     ],
+     "p": 0.0094
+    },
+    {
+     "id": "flicker",
+     "name": "Flicker vertigo",
+     "aliases": [
+      "flicker"
+     ],
+     "p": 0.0188
+    },
+    {
+     "id": "vection",
+     "name": "Vection",
+     "aliases": [
+      "vection illusion"
+     ],
+     "p": 0.0094
+    },
+    {
+     "id": "oculogravic",
+     "name": "Oculogravic illusion",
+     "aliases": [
+      "oculogravic"
+     ],
+     "p": 0.0094
+    },
+    {
+     "id": "oculogyral",
+     "name": "Oculogyral illusion",
+     "aliases": [
+      "oculogyral"
+     ],
+     "p": 0.0047
+    }
+   ],
+   "review": "Based on the FAA Pilot's Handbook / aviation-medicine lists. Generic \"spatial disorientation\" deliberately not accepted (umbrella term). Whiteout linked to Air New Zealand 901."
+  },
+  {
+   "id": "incidents-occurrence-category",
+   "text": "Name an ICAO/CAST occurrence category",
+   "kind": "code",
+   "difficulty": 3,
+   "answers": [
+    {
+     "id": "cfit",
+     "name": "CFIT (controlled flight into terrain)",
+     "aliases": [
+      "cfit",
+      "controlled flight into terrain",
+      "controlled flight into or toward terrain"
+     ],
+     "p": 0.2564
+    },
+    {
+     "id": "loci",
+     "name": "LOC-I (loss of control in flight)",
+     "aliases": [
+      "loci",
+      "loc i",
+      "loss of control in flight",
+      "loss of control inflight"
+     ],
+     "p": 0.2051
+    },
+    {
+     "id": "re",
+     "name": "RE (runway excursion)",
+     "aliases": [
+      "re",
+      "runway excursion"
+     ],
+     "p": 0.0821
+    },
+    {
+     "id": "ri",
+     "name": "RI (runway incursion)",
+     "aliases": [
+      "ri",
+      "runway incursion"
+     ],
+     "p": 0.0821
+    },
+    {
+     "id": "mac",
+     "name": "MAC (airprox / mid-air collision)",
+     "aliases": [
+      "mac",
+      "midair collision",
+      "mid air collision",
+      "airprox",
+      "loss of separation"
+     ],
+     "p": 0.0513
+    },
+    {
+     "id": "scfpp",
+     "name": "SCF-PP (powerplant failure)",
+     "aliases": [
+      "scfpp",
+      "scf pp",
+      "powerplant failure",
+      "system component failure powerplant"
+     ],
+     "p": 0.0308
+    },
+    {
+     "id": "scfnp",
+     "name": "SCF-NP (non-powerplant system failure)",
+     "aliases": [
+      "scfnp",
+      "scf np",
+      "system component failure non powerplant"
+     ],
+     "p": 0.0308
+    },
+    {
+     "id": "fni",
+     "name": "F-NI (fire/smoke, non-impact)",
+     "aliases": [
+      "fni",
+      "f ni",
+      "fire non impact",
+      "fire smoke non impact"
+     ],
+     "p": 0.0205
+    },
+    {
+     "id": "fpost",
+     "name": "F-POST (fire/smoke, post-impact)",
+     "aliases": [
+      "fpost",
+      "f post",
+      "post impact fire",
+      "fire post impact"
+     ],
+     "p": 0.0103
+    },
+    {
+     "id": "fuel",
+     "name": "FUEL (fuel related)",
+     "aliases": [
+      "fuel",
+      "fuel related"
+     ],
+     "p": 0.0205
+    },
+    {
+     "id": "ice",
+     "name": "ICE (icing)",
+     "aliases": [
+      "ice",
+      "icing"
+     ],
+     "p": 0.0205
+    },
+    {
+     "id": "turb",
+     "name": "TURB (turbulence encounter)",
+     "aliases": [
+      "turb",
+      "turbulence",
+      "turbulence encounter"
+     ],
+     "p": 0.0205
+    },
+    {
+     "id": "wstrw",
+     "name": "WSTRW (wind shear or thunderstorm)",
+     "aliases": [
+      "wstrw",
+      "wind shear or thunderstorm",
+      "windshear"
+     ],
+     "p": 0.0103
+    },
+    {
+     "id": "bird",
+     "name": "BIRD (birdstrike)",
+     "aliases": [
+      "bird",
+      "birdstrike",
+      "bird strike"
+     ],
+     "p": 0.0308
+    },
+    {
+     "id": "wild",
+     "name": "WILD (wildlife)",
+     "aliases": [
+      "wild",
+      "wildlife"
+     ],
+     "p": 0.0103
+    },
+    {
+     "id": "arc",
+     "name": "ARC (abnormal runway contact)",
+     "aliases": [
+      "arc",
+      "abnormal runway contact"
+     ],
+     "p": 0.0205
+    },
+    {
+     "id": "usos",
+     "name": "USOS (undershoot / overshoot)",
+     "aliases": [
+      "usos",
+      "undershoot overshoot",
+      "undershoot",
+      "overshoot"
+     ],
+     "p": 0.0103
+    },
+    {
+     "id": "gcol",
+     "name": "GCOL (ground collision)",
+     "aliases": [
+      "gcol",
+      "ground collision"
+     ],
+     "p": 0.0103
+    },
+    {
+     "id": "ramp",
+     "name": "RAMP (ground handling)",
+     "aliases": [
+      "ramp",
+      "ground handling"
+     ],
+     "p": 0.0103
+    },
+    {
+     "id": "locg",
+     "name": "LOC-G (loss of control on ground)",
+     "aliases": [
+      "locg",
+      "loc g",
+      "loss of control ground",
+      "loss of control on ground"
+     ],
+     "p": 0.0103
+    },
+    {
+     "id": "cabin",
+     "name": "CABIN (cabin safety events)",
+     "aliases": [
+      "cabin",
+      "cabin safety events"
+     ],
+     "p": 0.0103
+    },
+    {
+     "id": "evac",
+     "name": "EVAC (evacuation)",
+     "aliases": [
+      "evac",
+      "evacuation"
+     ],
+     "p": 0.0051
+    },
+    {
+     "id": "med",
+     "name": "MED (medical)",
+     "aliases": [
+      "med",
+      "medical"
+     ],
+     "p": 0.0051
+    },
+    {
+     "id": "sec",
+     "name": "SEC (security related)",
+     "aliases": [
+      "sec",
+      "security related",
+      "security"
+     ],
+     "p": 0.0051
+    },
+    {
+     "id": "atm",
+     "name": "ATM (ATM/CNS)",
+     "aliases": [
+      "atm",
+      "atm cns",
+      "air traffic management"
+     ],
+     "p": 0.0051
+    },
+    {
+     "id": "adrm",
+     "name": "ADRM (aerodrome)",
+     "aliases": [
+      "adrm",
+      "aerodrome"
+     ],
+     "p": 0.0051
+    },
+    {
+     "id": "aman",
+     "name": "AMAN (abrupt manoeuvre)",
+     "aliases": [
+      "aman",
+      "abrupt maneuver",
+      "abrupt manoeuvre"
+     ],
+     "p": 0.0031
+    },
+    {
+     "id": "ctol",
+     "name": "CTOL (collision with obstacle on take-off/landing)",
+     "aliases": [
+      "ctol",
+      "collision with obstacles during takeoff and landing"
+     ],
+     "p": 0.0031
+    },
+    {
+     "id": "lalt",
+     "name": "LALT (low-altitude operations)",
+     "aliases": [
+      "lalt",
+      "low altitude operations"
+     ],
+     "p": 0.0031
+    },
+    {
+     "id": "uimc",
+     "name": "UIMC (unintended flight in IMC)",
+     "aliases": [
+      "uimc",
+      "unintended flight in imc"
+     ],
+     "p": 0.0031
+    },
+    {
+     "id": "nav",
+     "name": "NAV (navigation error)",
+     "aliases": [
+      "nav",
+      "navigation error",
+      "navigation errors"
+     ],
+     "p": 0.0031
+    },
+    {
+     "id": "extl",
+     "name": "EXTL (external load)",
+     "aliases": [
+      "extl",
+      "external load"
+     ],
+     "p": 0.001
+    },
+    {
+     "id": "gtow",
+     "name": "GTOW (glider towing)",
+     "aliases": [
+      "gtow",
+      "glider towing"
+     ],
+     "p": 0.001
+    },
+    {
+     "id": "loli",
+     "name": "LOLI (loss of lifting conditions en route)",
+     "aliases": [
+      "loli",
+      "loss of lifting conditions"
+     ],
+     "p": 0.001
+    },
+    {
+     "id": "othr",
+     "name": "OTHR (other)",
+     "aliases": [
+      "othr",
+      "other"
+     ],
+     "p": 0.001
+    },
+    {
+     "id": "unk",
+     "name": "UNK (unknown)",
+     "aliases": [
+      "unk",
+      "unknown"
+     ],
+     "p": 0.001
+    }
+   ],
+   "review": "CAST/ICAO Common Taxonomy Team (CICTT) occurrence categories; codes and full names accepted. OTHR/UNK are technically categories but could be removed as unsatisfying answers."
+  },
+  {
+   "id": "incidents-collision-airline",
+   "text": "Name an airline in a fatal collision between aircraft",
+   "kind": "airline",
+   "difficulty": 3,
+   "answers": [
+    {
+     "id": "klm",
+     "name": "KLM",
+     "aliases": [
+      "kl"
+     ],
+     "p": 0.1905
+    },
+    {
+     "id": "panam",
+     "name": "Pan Am",
+     "aliases": [
+      "pan american",
+      "pan american world airways"
+     ],
+     "p": 0.1714
+    },
+    {
+     "id": "jal",
+     "name": "Japan Airlines",
+     "aliases": [
+      "jal",
+      "japan air lines"
+     ],
+     "p": 0.0762
+    },
+    {
+     "id": "bashkirian",
+     "name": "Bashkirian Airlines",
+     "aliases": [
+      "bashkirian"
+     ],
+     "p": 0.0571
+    },
+    {
+     "id": "dhl",
+     "name": "DHL",
+     "aliases": [
+      "european air transport"
+     ],
+     "p": 0.0476
+    },
+    {
+     "id": "saudia",
+     "name": "Saudia",
+     "aliases": [
+      "saudi arabian airlines",
+      "saudi airlines"
+     ],
+     "p": 0.0476
+    },
+    {
+     "id": "kazakhstan",
+     "name": "Kazakhstan Airlines",
+     "aliases": [
+      "kazakhstan"
+     ],
+     "p": 0.0286
+    },
+    {
+     "id": "twa",
+     "name": "TWA",
+     "aliases": [
+      "trans world airlines"
+     ],
+     "p": 0.0476
+    },
+    {
+     "id": "united",
+     "name": "United Airlines",
+     "aliases": [
+      "united"
+     ],
+     "p": 0.0476
+    },
+    {
+     "id": "aeromexico",
+     "name": "Aeroméxico",
+     "aliases": [
+      "aeromexico"
+     ],
+     "p": 0.0286
+    },
+    {
+     "id": "psa",
+     "name": "Pacific Southwest Airlines (PSA)",
+     "aliases": [
+      "pacific southwest",
+      "pacific southwest airlines",
+      "psa"
+     ],
+     "p": 0.0286
+    },
+    {
+     "id": "eagle",
+     "name": "American Eagle / PSA Airlines",
+     "aliases": [
+      "american eagle",
+      "psa airlines",
+      "american airlines"
+     ],
+     "p": 0.0381
+    },
+    {
+     "id": "ba",
+     "name": "British Airways",
+     "aliases": [
+      "ba"
+     ],
+     "p": 0.019
+    },
+    {
+     "id": "inex",
+     "name": "Inex-Adria",
+     "aliases": [
+      "inex adria",
+      "inex adria aviopromet"
+     ],
+     "p": 0.0095
+    },
+    {
+     "id": "gol",
+     "name": "Gol",
+     "aliases": [
+      "gol linhas aereas"
+     ],
+     "p": 0.0286
+    },
+    {
+     "id": "sas",
+     "name": "SAS",
+     "aliases": [
+      "scandinavian airlines"
+     ],
+     "p": 0.019
+    },
+    {
+     "id": "usair",
+     "name": "USAir",
+     "aliases": [
+      "us air",
+      "us airways"
+     ],
+     "p": 0.019
+    },
+    {
+     "id": "skywest",
+     "name": "SkyWest",
+     "aliases": [
+      "sky west"
+     ],
+     "p": 0.0095
+    },
+    {
+     "id": "northwest",
+     "name": "Northwest Airlines",
+     "aliases": [
+      "northwest"
+     ],
+     "p": 0.019
+    },
+    {
+     "id": "iberia",
+     "name": "Iberia",
+     "aliases": [],
+     "p": 0.0095
+    },
+    {
+     "id": "aviaco",
+     "name": "Aviaco",
+     "aliases": [],
+     "p": 0.0048
+    },
+    {
+     "id": "spantax",
+     "name": "Spantax",
+     "aliases": [],
+     "p": 0.0048
+    },
+    {
+     "id": "greatlakes",
+     "name": "Great Lakes / United Express",
+     "aliases": [
+      "great lakes",
+      "united express"
+     ],
+     "p": 0.0029
+    },
+    {
+     "id": "airliberte",
+     "name": "Air Liberté",
+     "aliases": [
+      "air liberte"
+     ],
+     "p": 0.0029
+    },
+    {
+     "id": "ana",
+     "name": "All Nippon Airways",
+     "aliases": [
+      "ana",
+      "all nippon"
+     ],
+     "p": 0.0095
+    },
+    {
+     "id": "aeroflot",
+     "name": "Aeroflot",
+     "aliases": [],
+     "p": 0.0095
+    },
+    {
+     "id": "piedmont",
+     "name": "Piedmont Airlines",
+     "aliases": [
+      "piedmont"
+     ],
+     "p": 0.0029
+    },
+    {
+     "id": "allegheny",
+     "name": "Allegheny Airlines",
+     "aliases": [
+      "allegheny"
+     ],
+     "p": 0.0029
+    },
+    {
+     "id": "northcentral",
+     "name": "North Central Airlines",
+     "aliases": [
+      "north central"
+     ],
+     "p": 0.0029
+    },
+    {
+     "id": "delta",
+     "name": "Delta Air Lines",
+     "aliases": [
+      "delta"
+     ],
+     "p": 0.0095
+    },
+    {
+     "id": "eastern",
+     "name": "Eastern Air Lines",
+     "aliases": [
+      "eastern"
+     ],
+     "p": 0.0048
+    }
+   ],
+   "review": "Ground and mid-air collisions between aircraft: Tenerife (KLM/Pan Am), Haneda 2024 (JAL vs coast-guard Dash 8), Überlingen, Charkhi Dadri, Grand Canyon & New York (TWA/United), Cerritos, PSA 182, Zagreb, Gol 1907, Linate, LAX 1991, Detroit 1990, Madrid 1983, Nantes 1973, Quincy 1996, CDG 2000, Shizukuishi 1971, Dniprodzerzhynsk 1979, Hendersonville 1967, Fairland 1969, O'Hare 1972 (North Central/Delta), Washington 1949 (Eastern) and DCA 2025 (American Eagle/PSA). TWA also St. Louis 1994. Vehicle-only collisions excluded."
+  },
+  {
+   "id": "incidents-agency-hq-city",
+   "text": "Name a city housing a national air accident agency",
+   "kind": "city",
+   "difficulty": 3,
+   "answers": [
+    {
+     "id": "washington",
+     "name": "Washington, D.C. (NTSB)",
+     "aliases": [
+      "washington",
+      "washington dc",
+      "dc"
+     ],
+     "p": 0.2697
+    },
+    {
+     "id": "farnborough",
+     "name": "Farnborough (AAIB)",
+     "aliases": [
+      "farnborough",
+      "aldershot"
+     ],
+     "p": 0.1079
+    },
+    {
+     "id": "lebourget",
+     "name": "Le Bourget / Paris (BEA)",
+     "aliases": [
+      "le bourget",
+      "paris"
+     ],
+     "p": 0.1079
+    },
+    {
+     "id": "gatineau",
+     "name": "Gatineau / Ottawa (TSB)",
+     "aliases": [
+      "gatineau",
+      "ottawa"
+     ],
+     "p": 0.0647
+    },
+    {
+     "id": "canberra",
+     "name": "Canberra (ATSB)",
+     "aliases": [],
+     "p": 0.0647
+    },
+    {
+     "id": "braunschweig",
+     "name": "Braunschweig (BFU)",
+     "aliases": [
+      "brunswick"
+     ],
+     "p": 0.0431
+    },
+    {
+     "id": "tokyo",
+     "name": "Tokyo (JTSB)",
+     "aliases": [],
+     "p": 0.0431
+    },
+    {
+     "id": "wellington",
+     "name": "Wellington (TAIC)",
+     "aliases": [],
+     "p": 0.0324
+    },
+    {
+     "id": "sejong",
+     "name": "Sejong (ARAIB)",
+     "aliases": [],
+     "p": 0.0216
+    },
+    {
+     "id": "moscow",
+     "name": "Moscow (MAK)",
+     "aliases": [],
+     "p": 0.0324
+    },
+    {
+     "id": "bern",
+     "name": "Bern (SUST)",
+     "aliases": [
+      "berne"
+     ],
+     "p": 0.0216
+    },
+    {
+     "id": "madrid",
+     "name": "Madrid (CIAIAC)",
+     "aliases": [],
+     "p": 0.0216
+    },
+    {
+     "id": "rome",
+     "name": "Rome (ANSV)",
+     "aliases": [
+      "roma"
+     ],
+     "p": 0.0216
+    },
+    {
+     "id": "hague",
+     "name": "The Hague (Dutch Safety Board)",
+     "aliases": [
+      "hague",
+      "den haag"
+     ],
+     "p": 0.0216
+    },
+    {
+     "id": "stockholm",
+     "name": "Stockholm (SHK)",
+     "aliases": [],
+     "p": 0.0108
+    },
+    {
+     "id": "lillestrom",
+     "name": "Lillestrøm (NSIA)",
+     "aliases": [
+      "lillestrom"
+     ],
+     "p": 0.0108
+    },
+    {
+     "id": "dublin",
+     "name": "Dublin (AAIU)",
+     "aliases": [],
+     "p": 0.0108
+    },
+    {
+     "id": "brasilia",
+     "name": "Brasília (CENIPA)",
+     "aliases": [
+      "brasilia"
+     ],
+     "p": 0.0108
+    },
+    {
+     "id": "jakarta",
+     "name": "Jakarta (KNKT)",
+     "aliases": [],
+     "p": 0.0108
+    },
+    {
+     "id": "singapore",
+     "name": "Singapore (TSIB)",
+     "aliases": [],
+     "p": 0.0108
+    },
+    {
+     "id": "delhi",
+     "name": "New Delhi (AAIB India)",
+     "aliases": [
+      "new delhi",
+      "delhi"
+     ],
+     "p": 0.0108
+    },
+    {
+     "id": "helsinki",
+     "name": "Helsinki",
+     "aliases": [],
+     "p": 0.0054
+    },
+    {
+     "id": "beijing",
+     "name": "Beijing (CAAC)",
+     "aliases": [
+      "peking"
+     ],
+     "p": 0.0054
+    },
+    {
+     "id": "taipei",
+     "name": "New Taipei / Taipei (TTSB)",
+     "aliases": [
+      "new taipei",
+      "taipei"
+     ],
+     "p": 0.0054
+    },
+    {
+     "id": "addis",
+     "name": "Addis Ababa (EAIB)",
+     "aliases": [
+      "addis ababa",
+      "addis"
+     ],
+     "p": 0.0054
+    },
+    {
+     "id": "hongkong",
+     "name": "Hong Kong (AAIA)",
+     "aliases": [
+      "hong kong"
+     ],
+     "p": 0.0032
+    },
+    {
+     "id": "lisbon",
+     "name": "Lisbon (GPIAAF)",
+     "aliases": [
+      "lisboa"
+     ],
+     "p": 0.0032
+    },
+    {
+     "id": "warsaw",
+     "name": "Warsaw (PKBWL)",
+     "aliases": [],
+     "p": 0.0032
+    },
+    {
+     "id": "vienna",
+     "name": "Vienna",
+     "aliases": [
+      "wien"
+     ],
+     "p": 0.0032
+    },
+    {
+     "id": "buenosaires",
+     "name": "Buenos Aires (JST)",
+     "aliases": [
+      "buenos aires"
+     ],
+     "p": 0.0032
+    },
+    {
+     "id": "kyiv",
+     "name": "Kyiv (NBAAI)",
+     "aliases": [
+      "kiev"
+     ],
+     "p": 0.0022
+    },
+    {
+     "id": "abudhabi",
+     "name": "Abu Dhabi (UAE AAIS)",
+     "aliases": [
+      "abu dhabi"
+     ],
+     "p": 0.0022
+    },
+    {
+     "id": "jeddah",
+     "name": "Jeddah (Saudi AIB)",
+     "aliases": [
+      "jidda"
+     ],
+     "p": 0.0022
+    },
+    {
+     "id": "putrajaya",
+     "name": "Putrajaya (AAIB Malaysia)",
+     "aliases": [
+      "putrajaya",
+      "kuala lumpur"
+     ],
+     "p": 0.0032
+    },
+    {
+     "id": "brussels",
+     "name": "Brussels (Belgian AAIU)",
+     "aliases": [
+      "brussel",
+      "bruxelles"
+     ],
+     "p": 0.0022
+    },
+    {
+     "id": "athens",
+     "name": "Athens (HARSIA)",
+     "aliases": [],
+     "p": 0.0011
+    }
+   ],
+   "review": "Main seats of national investigation bodies. Less certain: Sejong (ARAIB), Jeddah (Saudi AIB), Putrajaya (Malaysia AAIB), Abu Dhabi (UAE AAIS), Athens. Small agencies may be missing."
+  },
+  {
+   "id": "incidents-vaac-city",
+   "text": "Name a city hosting a Volcanic Ash Advisory Centre",
+   "kind": "city",
+   "difficulty": 3,
+   "answers": [
+    {
+     "id": "london",
+     "name": "London",
+     "aliases": [],
+     "p": 0.2
+    },
+    {
+     "id": "toulouse",
+     "name": "Toulouse",
+     "aliases": [],
+     "p": 0.12
+    },
+    {
+     "id": "washington",
+     "name": "Washington",
+     "aliases": [
+      "washington dc"
+     ],
+     "p": 0.12
+    },
+    {
+     "id": "anchorage",
+     "name": "Anchorage",
+     "aliases": [],
+     "p": 0.12
+    },
+    {
+     "id": "tokyo",
+     "name": "Tokyo",
+     "aliases": [],
+     "p": 0.12
+    },
+    {
+     "id": "darwin",
+     "name": "Darwin",
+     "aliases": [],
+     "p": 0.1
+    },
+    {
+     "id": "wellington",
+     "name": "Wellington",
+     "aliases": [],
+     "p": 0.08
+    },
+    {
+     "id": "buenosaires",
+     "name": "Buenos Aires",
+     "aliases": [],
+     "p": 0.07
+    },
+    {
+     "id": "montreal",
+     "name": "Montreal",
+     "aliases": [
+      "montréal"
+     ],
+     "p": 0.07
+    }
+   ],
+   "review": "The nine ICAO Volcanic Ash Advisory Centres (set up after encounters like BA9 and KLM 867)."
+  },
+  {
+   "id": "incidents-icao-english",
+   "text": "Name an ICAO English language proficiency level",
+   "kind": "level",
+   "difficulty": 3,
+   "answers": [
+    {
+     "id": "l1",
+     "name": "Pre-elementary (Level 1)",
+     "aliases": [
+      "pre elementary",
+      "preelementary",
+      "level 1"
+     ],
+     "p": 0.1
+    },
+    {
+     "id": "l2",
+     "name": "Elementary (Level 2)",
+     "aliases": [
+      "elementary",
+      "level 2"
+     ],
+     "p": 0.1
+    },
+    {
+     "id": "l3",
+     "name": "Pre-operational (Level 3)",
+     "aliases": [
+      "pre operational",
+      "preoperational",
+      "level 3"
+     ],
+     "p": 0.12
+    },
+    {
+     "id": "l4",
+     "name": "Operational (Level 4)",
+     "aliases": [
+      "operational",
+      "level 4"
+     ],
+     "p": 0.35
+    },
+    {
+     "id": "l5",
+     "name": "Extended (Level 5)",
+     "aliases": [
+      "extended",
+      "level 5"
+     ],
+     "p": 0.15
+    },
+    {
+     "id": "l6",
+     "name": "Expert (Level 6)",
+     "aliases": [
+      "expert",
+      "level 6"
+     ],
+     "p": 0.18
+    }
+   ],
+   "review": "ICAO language proficiency scale introduced after accidents where language was a factor (e.g. Charkhi Dadri 1996)."
+  },
+  {
+   "id": "incidents-airshow-crash",
+   "text": "Name a place where a famous air show crash occurred",
+   "kind": "place",
+   "difficulty": 3,
+   "answers": [
+    {
+     "id": "ramstein",
+     "name": "Ramstein",
+     "aliases": [
+      "ramstein air base"
+     ],
+     "p": 0.3049
+    },
+    {
+     "id": "farnborough",
+     "name": "Farnborough",
+     "aliases": [],
+     "p": 0.122
+    },
+    {
+     "id": "lebourget",
+     "name": "Paris Le Bourget (Goussainville)",
+     "aliases": [
+      "le bourget",
+      "paris",
+      "paris air show",
+      "goussainville"
+     ],
+     "p": 0.122
+    },
+    {
+     "id": "shoreham",
+     "name": "Shoreham",
+     "aliases": [
+      "shoreham airshow"
+     ],
+     "p": 0.0976
+    },
+    {
+     "id": "habsheim",
+     "name": "Habsheim (Mulhouse)",
+     "aliases": [
+      "habsheim",
+      "mulhouse"
+     ],
+     "p": 0.0976
+    },
+    {
+     "id": "sknyliv",
+     "name": "Sknyliv (Lviv)",
+     "aliases": [
+      "sknyliv",
+      "lviv",
+      "lvov"
+     ],
+     "p": 0.0732
+    },
+    {
+     "id": "reno",
+     "name": "Reno",
+     "aliases": [
+      "reno air races"
+     ],
+     "p": 0.0976
+    },
+    {
+     "id": "dallas",
+     "name": "Dallas (Wings Over Dallas)",
+     "aliases": [
+      "dallas",
+      "wings over dallas"
+     ],
+     "p": 0.0488
+    },
+    {
+     "id": "bigginhill",
+     "name": "Biggin Hill",
+     "aliases": [],
+     "p": 0.0122
+    },
+    {
+     "id": "ostend",
+     "name": "Ostend",
+     "aliases": [
+      "oostende"
+     ],
+     "p": 0.0122
+    },
+    {
+     "id": "bangalore",
+     "name": "Bangalore / Yelahanka (Aero India)",
+     "aliases": [
+      "bangalore",
+      "bengaluru",
+      "yelahanka",
+      "aero india"
+     ],
+     "p": 0.0122
+    }
+   ],
+   "review": "Ramstein 1988, Farnborough 1952, Paris 1973 (Tu-144) and 1961 (B-58), Shoreham 2015, Habsheim 1988 (A320), Sknyliv 2002, Reno 2011, Dallas 2022, Biggin Hill 1980, Ostend 1997, Yelahanka 2019 (rehearsal collision). Phrased by place only; long tail of smaller shows may be missing."
+  },
+  {
+   "id": "incidents-envelope-protection",
+   "text": "Name an Airbus flight envelope protection",
+   "kind": "protection",
+   "difficulty": 3,
+   "answers": [
+    {
+     "id": "alphafloor",
+     "name": "Alpha floor",
+     "aliases": [
+      "alpha floor",
+      "a floor"
+     ],
+     "p": 0.2353
+    },
+    {
+     "id": "highaoa",
+     "name": "High angle-of-attack protection",
+     "aliases": [
+      "high aoa protection",
+      "alpha protection",
+      "alpha prot",
+      "aoa protection",
+      "stall protection",
+      "alpha max",
+      "high angle of attack protection"
+     ],
+     "p": 0.1765
+    },
+    {
+     "id": "highspeed",
+     "name": "High speed protection",
+     "aliases": [
+      "overspeed protection",
+      "high speed protection",
+      "vmo protection",
+      "high speed stability"
+     ],
+     "p": 0.1412
+    },
+    {
+     "id": "loadfactor",
+     "name": "Load factor protection",
+     "aliases": [
+      "load factor",
+      "g limit",
+      "g protection",
+      "load factor limitation"
+     ],
+     "p": 0.1176
+    },
+    {
+     "id": "pitch",
+     "name": "Pitch attitude protection",
+     "aliases": [
+      "pitch protection",
+      "pitch attitude protection",
+      "pitch attitude limit"
+     ],
+     "p": 0.1176
+    },
+    {
+     "id": "bank",
+     "name": "Bank angle protection",
+     "aliases": [
+      "bank protection",
+      "bank angle protection",
+      "roll protection"
+     ],
+     "p": 0.1176
+    },
+    {
+     "id": "lowenergy",
+     "name": "Low energy warning (\"Speed, speed, speed\")",
+     "aliases": [
+      "low energy warning",
+      "speed speed speed",
+      "low energy"
+     ],
+     "p": 0.0588
+    },
+    {
+     "id": "togalock",
+     "name": "TOGA LK (TOGA lock)",
+     "aliases": [
+      "toga lock",
+      "toga lk"
+     ],
+     "p": 0.0235
+    },
+    {
+     "id": "lowspeed",
+     "name": "Low speed stability",
+     "aliases": [
+      "low speed stability"
+     ],
+     "p": 0.0118
+    }
+   ],
+   "review": "Airbus fly-by-wire normal-law protections; relevant to Habsheim and AF447 (protections lost in alternate law)."
   }
  ]
 }
