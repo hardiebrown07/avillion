@@ -58,7 +58,7 @@ The schedule is deterministic. Each daily flight takes one prompt from each of s
 | Military & supersonic | `military`, `supersonic` (spread evenly) |
 | History & industry | `history`, `industry` (spread evenly) |
 
-10 prompts per slot are held back for Unlimited. Slots are configured in `scripts/build-content.mjs`. Retired sets (e.g. cockpit, ATC and weather) live in `content/unused/` and are not compiled. **Adding prompts to a domain reshuffles its slot's future days**, so append new content after launch rather than editing past flights. When the schedule runs out it repeats from the start, so keep adding content.
+5 prompts per slot are held back for Unlimited (which also draws on every daily that has already flown). Slots are configured in `scripts/build-content.mjs`. Retired sets (e.g. cockpit, ATC and weather) live in `content/unused/` and are not compiled. **Adding prompts to a domain reshuffles its slot's future days**, so append new content after launch rather than editing past flights. When the schedule runs out it repeats from the start, so keep adding content.
 
 Prompts with a `review` note were flagged by the authoring pass as worth a human fact-check.
 

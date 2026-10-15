@@ -26,7 +26,7 @@ const PACKS = [
 	{ id: 'supersonic', domain: 'pack-supersonic', name: 'Experimental & Supersonic', blurb: 'Mach 3 spy planes, X-planes and the race past the sound barrier.' }
 ];
 /** Prompts per daily slot held back for Unlimited Climb (never appear as a daily). */
-const RESERVE_PER_SLOT = RAW === 'content/raw' ? 10 : 0;
+const RESERVE_PER_SLOT = RAW === 'content/raw' ? 5 : 0;
 const PER_FLIGHT = 7;
 
 function mulberry32(seed) {
