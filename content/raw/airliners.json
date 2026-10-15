@@ -1,0 +1,3883 @@
+{
+  "domain": "airliners",
+  "prompts": [
+    {
+      "id": "airliners-boeing-7x7",
+      "text": "Name a Boeing 7x7 jetliner model",
+      "kind": "aircraft",
+      "difficulty": 1,
+      "answers": [
+        {
+          "id": "b737",
+          "name": "Boeing 737",
+          "aliases": [
+            "737",
+            "b737",
+            "737 max",
+            "737ng",
+            "737 next generation",
+            "737 classic",
+            "737-800",
+            "737-700",
+            "737-900",
+            "737-300",
+            "737-200",
+            "max 8",
+            "737 max 8",
+            "737-8",
+            "seven three seven"
+          ],
+          "p": 0.25
+        },
+        {
+          "id": "b747",
+          "name": "Boeing 747",
+          "aliases": [
+            "747",
+            "b747",
+            "jumbo jet",
+            "jumbo",
+            "queen of the skies",
+            "747-400",
+            "747-8",
+            "747sp",
+            "747-200",
+            "747-100",
+            "dreamlifter",
+            "747 lcf",
+            "seven four seven"
+          ],
+          "p": 0.22
+        },
+        {
+          "id": "b777",
+          "name": "Boeing 777",
+          "aliases": [
+            "777",
+            "b777",
+            "triple seven",
+            "777x",
+            "777-9",
+            "777-8",
+            "777-200",
+            "777-200er",
+            "777-200lr",
+            "777-300",
+            "777-300er",
+            "777f"
+          ],
+          "p": 0.13
+        },
+        {
+          "id": "b787",
+          "name": "Boeing 787 Dreamliner",
+          "aliases": [
+            "787",
+            "b787",
+            "dreamliner",
+            "787-8",
+            "787-9",
+            "787-10",
+            "7e7"
+          ],
+          "p": 0.11
+        },
+        {
+          "id": "b707",
+          "name": "Boeing 707",
+          "aliases": [
+            "707",
+            "b707",
+            "367-80",
+            "dash 80",
+            "707-120",
+            "707-320",
+            "707-320b",
+            "707-320c",
+            "707-420",
+            "seven oh seven"
+          ],
+          "p": 0.08
+        },
+        {
+          "id": "b727",
+          "name": "Boeing 727",
+          "aliases": [
+            "727",
+            "b727",
+            "727-100",
+            "727-200",
+            "727-200 advanced"
+          ],
+          "p": 0.07
+        },
+        {
+          "id": "b757",
+          "name": "Boeing 757",
+          "aliases": [
+            "757",
+            "b757",
+            "757-200",
+            "757-300"
+          ],
+          "p": 0.05
+        },
+        {
+          "id": "b767",
+          "name": "Boeing 767",
+          "aliases": [
+            "767",
+            "b767",
+            "767-200",
+            "767-300",
+            "767-300er",
+            "767-400er",
+            "767-300f"
+          ],
+          "p": 0.05
+        },
+        {
+          "id": "b717",
+          "name": "Boeing 717",
+          "aliases": [
+            "717",
+            "b717",
+            "md-95",
+            "717-200"
+          ],
+          "p": 0.03
+        },
+        {
+          "id": "b720",
+          "name": "Boeing 720",
+          "aliases": [
+            "720",
+            "b720",
+            "720b"
+          ],
+          "p": 0.01
+        }
+      ],
+      "review": "Only built 7x7 models; cancelled designs (2707 SST, 7J7, Sonic Cruiser) excluded. The 367-80 prototype counts as 707."
+    },
+    {
+      "id": "airliners-airbus-model",
+      "text": "Name an Airbus airliner model",
+      "kind": "aircraft",
+      "difficulty": 1,
+      "answers": [
+        {
+          "id": "a320",
+          "name": "Airbus A320",
+          "aliases": [
+            "a320",
+            "a320neo",
+            "a320ceo",
+            "a320 family"
+          ],
+          "p": 0.2772
+        },
+        {
+          "id": "a380",
+          "name": "Airbus A380",
+          "aliases": [
+            "a380",
+            "a380-800",
+            "superjumbo"
+          ],
+          "p": 0.198
+        },
+        {
+          "id": "a350",
+          "name": "Airbus A350",
+          "aliases": [
+            "a350",
+            "a350 xwb",
+            "a350-900",
+            "a350-1000",
+            "a350f"
+          ],
+          "p": 0.1188
+        },
+        {
+          "id": "a330",
+          "name": "Airbus A330",
+          "aliases": [
+            "a330",
+            "a330neo",
+            "a330-200",
+            "a330-300",
+            "a330-800",
+            "a330-900",
+            "a330-200f",
+            "a330 mrtt"
+          ],
+          "p": 0.1188
+        },
+        {
+          "id": "a321",
+          "name": "Airbus A321",
+          "aliases": [
+            "a321",
+            "a321neo",
+            "a321ceo",
+            "a321lr",
+            "a321xlr",
+            "a321p2f"
+          ],
+          "p": 0.0693
+        },
+        {
+          "id": "a340",
+          "name": "Airbus A340",
+          "aliases": [
+            "a340",
+            "a340-200",
+            "a340-300",
+            "a340-500",
+            "a340-600"
+          ],
+          "p": 0.0693
+        },
+        {
+          "id": "a319",
+          "name": "Airbus A319",
+          "aliases": [
+            "a319",
+            "a319neo",
+            "a319ceo",
+            "acj319"
+          ],
+          "p": 0.0396
+        },
+        {
+          "id": "a300",
+          "name": "Airbus A300",
+          "aliases": [
+            "a300",
+            "a300b2",
+            "a300b4",
+            "a300-600",
+            "a300-600r",
+            "a300-600f"
+          ],
+          "p": 0.0396
+        },
+        {
+          "id": "a220",
+          "name": "Airbus A220",
+          "aliases": [
+            "a220",
+            "a220-100",
+            "a220-300",
+            "cseries",
+            "cs100",
+            "cs300",
+            "bombardier cseries"
+          ],
+          "p": 0.0297
+        },
+        {
+          "id": "a310",
+          "name": "Airbus A310",
+          "aliases": [
+            "a310",
+            "a310-200",
+            "a310-300"
+          ],
+          "p": 0.0198
+        },
+        {
+          "id": "a318",
+          "name": "Airbus A318",
+          "aliases": [
+            "a318",
+            "baby bus"
+          ],
+          "p": 0.0149
+        },
+        {
+          "id": "beluga",
+          "name": "Airbus Beluga / BelugaXL",
+          "aliases": [
+            "beluga",
+            "belugaxl",
+            "beluga xl",
+            "a300-600st",
+            "super transporter",
+            "belugast"
+          ],
+          "p": 0.005
+        }
+      ],
+      "review": "Beluga/BelugaXL (outsize freighters) accepted as Airbus models. A400M (military) excluded."
+    },
+    {
+      "id": "airliners-widebody",
+      "text": "Name a wide-body airliner model",
+      "kind": "aircraft",
+      "difficulty": 1,
+      "answers": [
+        {
+          "id": "b747",
+          "name": "Boeing 747",
+          "aliases": [
+            "747",
+            "b747",
+            "jumbo jet",
+            "jumbo",
+            "queen of the skies",
+            "747-400",
+            "747-8",
+            "747sp",
+            "747-200",
+            "747-100",
+            "dreamlifter",
+            "747 lcf"
+          ],
+          "p": 0.1923
+        },
+        {
+          "id": "a380",
+          "name": "Airbus A380",
+          "aliases": [
+            "a380",
+            "a380-800",
+            "superjumbo"
+          ],
+          "p": 0.1346
+        },
+        {
+          "id": "b777",
+          "name": "Boeing 777",
+          "aliases": [
+            "777",
+            "b777",
+            "triple seven",
+            "777x",
+            "777-9",
+            "777-8",
+            "777-200",
+            "777-200er",
+            "777-200lr",
+            "777-300",
+            "777-300er",
+            "777f"
+          ],
+          "p": 0.1346
+        },
+        {
+          "id": "b787",
+          "name": "Boeing 787 Dreamliner",
+          "aliases": [
+            "787",
+            "b787",
+            "dreamliner",
+            "787-8",
+            "787-9",
+            "787-10",
+            "7e7"
+          ],
+          "p": 0.125
+        },
+        {
+          "id": "a330",
+          "name": "Airbus A330",
+          "aliases": [
+            "a330",
+            "a330neo",
+            "a330-200",
+            "a330-300",
+            "a330-800",
+            "a330-900",
+            "a330-200f",
+            "a330 mrtt",
+            "belugaxl",
+            "beluga xl"
+          ],
+          "p": 0.0865
+        },
+        {
+          "id": "a350",
+          "name": "Airbus A350",
+          "aliases": [
+            "a350",
+            "a350 xwb",
+            "a350-900",
+            "a350-1000",
+            "a350f"
+          ],
+          "p": 0.0865
+        },
+        {
+          "id": "a340",
+          "name": "Airbus A340",
+          "aliases": [
+            "a340",
+            "a340-200",
+            "a340-300",
+            "a340-500",
+            "a340-600"
+          ],
+          "p": 0.0577
+        },
+        {
+          "id": "b767",
+          "name": "Boeing 767",
+          "aliases": [
+            "767",
+            "b767",
+            "767-200",
+            "767-300",
+            "767-300er",
+            "767-400er",
+            "767-300f"
+          ],
+          "p": 0.0481
+        },
+        {
+          "id": "a300",
+          "name": "Airbus A300",
+          "aliases": [
+            "a300",
+            "a300b2",
+            "a300b4",
+            "a300-600",
+            "a300-600r",
+            "a300-600f",
+            "beluga",
+            "a300-600st"
+          ],
+          "p": 0.0385
+        },
+        {
+          "id": "dc10",
+          "name": "McDonnell Douglas DC-10",
+          "aliases": [
+            "dc-10",
+            "md-10",
+            "kc-10"
+          ],
+          "p": 0.0288
+        },
+        {
+          "id": "l1011",
+          "name": "Lockheed L-1011 TriStar",
+          "aliases": [
+            "l-1011",
+            "tristar",
+            "lockheed tristar",
+            "l-1011 tristar"
+          ],
+          "p": 0.0192
+        },
+        {
+          "id": "md11",
+          "name": "McDonnell Douglas MD-11",
+          "aliases": [
+            "md-11"
+          ],
+          "p": 0.0192
+        },
+        {
+          "id": "a310",
+          "name": "Airbus A310",
+          "aliases": [
+            "a310",
+            "a310-200",
+            "a310-300"
+          ],
+          "p": 0.0192
+        },
+        {
+          "id": "il86",
+          "name": "Ilyushin Il-86",
+          "aliases": [
+            "il-86"
+          ],
+          "p": 0.0048
+        },
+        {
+          "id": "il96",
+          "name": "Ilyushin Il-96",
+          "aliases": [
+            "il-96",
+            "il-96-300",
+            "il-96-400",
+            "il-96-400m"
+          ],
+          "p": 0.0048
+        }
+      ],
+      "review": "COMAC C929 excluded (not yet built). Outsize freighters (Dreamlifter, Beluga, BelugaXL) count as their base types."
+    },
+    {
+      "id": "airliners-narrowbody",
+      "text": "Name a narrow-body (single-aisle) jet airliner",
+      "kind": "aircraft",
+      "difficulty": 1,
+      "answers": [
+        {
+          "id": "b737",
+          "name": "Boeing 737",
+          "aliases": [
+            "737",
+            "b737",
+            "737 max",
+            "737ng",
+            "737 next generation",
+            "737 classic",
+            "737-800",
+            "737-700",
+            "737-900",
+            "737-300",
+            "737-200",
+            "max 8",
+            "737 max 8",
+            "737-8"
+          ],
+          "p": 0.3218
+        },
+        {
+          "id": "a320f",
+          "name": "Airbus A320 family",
+          "aliases": [
+            "a320",
+            "a318",
+            "a319",
+            "a321",
+            "a320 family",
+            "a320ceo",
+            "a320neo",
+            "a319neo",
+            "a321neo",
+            "a321lr",
+            "a321xlr",
+            "a319ceo",
+            "a321ceo"
+          ],
+          "p": 0.2682
+        },
+        {
+          "id": "b757",
+          "name": "Boeing 757",
+          "aliases": [
+            "757",
+            "b757",
+            "757-200",
+            "757-300"
+          ],
+          "p": 0.0644
+        },
+        {
+          "id": "b727",
+          "name": "Boeing 727",
+          "aliases": [
+            "727",
+            "b727",
+            "727-100",
+            "727-200",
+            "727-200 advanced"
+          ],
+          "p": 0.0429
+        },
+        {
+          "id": "b707",
+          "name": "Boeing 707",
+          "aliases": [
+            "707",
+            "b707",
+            "367-80",
+            "dash 80",
+            "707-120",
+            "707-320",
+            "707-320b",
+            "707-320c",
+            "707-420"
+          ],
+          "p": 0.0322
+        },
+        {
+          "id": "a220",
+          "name": "Airbus A220",
+          "aliases": [
+            "a220",
+            "a220-100",
+            "a220-300",
+            "cseries",
+            "cs100",
+            "cs300",
+            "bombardier cseries"
+          ],
+          "p": 0.0322
+        },
+        {
+          "id": "ejet",
+          "name": "Embraer E-Jet",
+          "aliases": [
+            "e-jet",
+            "e-jets",
+            "e170",
+            "e175",
+            "e190",
+            "e195",
+            "embraer 170",
+            "embraer 175",
+            "embraer 190",
+            "embraer 195",
+            "e2",
+            "e-jet e2",
+            "e175-e2",
+            "e190-e2",
+            "e195-e2"
+          ],
+          "p": 0.0322
+        },
+        {
+          "id": "dc9",
+          "name": "McDonnell Douglas DC-9",
+          "aliases": [
+            "dc-9",
+            "douglas dc-9",
+            "c-9"
+          ],
+          "p": 0.0215
+        },
+        {
+          "id": "md80",
+          "name": "McDonnell Douglas MD-80",
+          "aliases": [
+            "md-80",
+            "md-81",
+            "md-82",
+            "md-83",
+            "md-87",
+            "md-88",
+            "mad dog",
+            "super 80",
+            "dc-9-80"
+          ],
+          "p": 0.0215
+        },
+        {
+          "id": "crj",
+          "name": "Bombardier CRJ",
+          "aliases": [
+            "crj",
+            "canadair regional jet",
+            "bombardier crj",
+            "crj100",
+            "crj200",
+            "crj440",
+            "crj550",
+            "crj700",
+            "crj705",
+            "crj900",
+            "crj1000",
+            "mitsubishi crj"
+          ],
+          "p": 0.0215
+        },
+        {
+          "id": "b717",
+          "name": "Boeing 717",
+          "aliases": [
+            "717",
+            "b717",
+            "md-95",
+            "717-200"
+          ],
+          "p": 0.0161
+        },
+        {
+          "id": "erj",
+          "name": "Embraer ERJ (135/140/145)",
+          "aliases": [
+            "erj",
+            "erj135",
+            "erj140",
+            "erj145",
+            "emb 145",
+            "e145",
+            "embraer 145",
+            "erj145xr"
+          ],
+          "p": 0.0107
+        },
+        {
+          "id": "dc8",
+          "name": "Douglas DC-8",
+          "aliases": [
+            "dc-8",
+            "douglas dc-8",
+            "dc-8-63",
+            "dc-8 super 70",
+            "super 70"
+          ],
+          "p": 0.0107
+        },
+        {
+          "id": "c919",
+          "name": "COMAC C919",
+          "aliases": [
+            "c919",
+            "comac c919"
+          ],
+          "p": 0.0086
+        },
+        {
+          "id": "concorde",
+          "name": "Concorde",
+          "aliases": [
+            "concorde",
+            "aerospatiale-bac concorde",
+            "bac concorde"
+          ],
+          "p": 0.0086
+        },
+        {
+          "id": "bae146",
+          "name": "BAe 146 / Avro RJ",
+          "aliases": [
+            "bae 146",
+            "146",
+            "avro rj",
+            "rj70",
+            "rj85",
+            "rj100",
+            "avro rj85",
+            "avro rj100",
+            "jumbolino",
+            "british aerospace 146"
+          ],
+          "p": 0.0086
+        },
+        {
+          "id": "md90",
+          "name": "McDonnell Douglas MD-90",
+          "aliases": [
+            "md-90"
+          ],
+          "p": 0.0064
+        },
+        {
+          "id": "f100",
+          "name": "Fokker 100",
+          "aliases": [
+            "fokker 100",
+            "f100"
+          ],
+          "p": 0.0064
+        },
+        {
+          "id": "comet",
+          "name": "de Havilland Comet",
+          "aliases": [
+            "comet",
+            "dh106",
+            "dh.106",
+            "de havilland comet",
+            "comet 4"
+          ],
+          "p": 0.0064
+        },
+        {
+          "id": "tu154",
+          "name": "Tupolev Tu-154",
+          "aliases": [
+            "tu-154",
+            "tu-154m",
+            "tu-154b"
+          ],
+          "p": 0.0054
+        },
+        {
+          "id": "ssj",
+          "name": "Sukhoi Superjet 100",
+          "aliases": [
+            "superjet",
+            "superjet 100",
+            "sukhoi superjet",
+            "ssj100",
+            "ssj",
+            "sj-100"
+          ],
+          "p": 0.0054
+        },
+        {
+          "id": "caravelle",
+          "name": "Sud Aviation Caravelle",
+          "aliases": [
+            "caravelle",
+            "se 210",
+            "sud caravelle"
+          ],
+          "p": 0.0043
+        },
+        {
+          "id": "b720",
+          "name": "Boeing 720",
+          "aliases": [
+            "720",
+            "b720",
+            "720b"
+          ],
+          "p": 0.0032
+        },
+        {
+          "id": "f28",
+          "name": "Fokker F28 Fellowship",
+          "aliases": [
+            "f28",
+            "fokker f28",
+            "fellowship",
+            "f-28"
+          ],
+          "p": 0.0032
+        },
+        {
+          "id": "f70",
+          "name": "Fokker 70",
+          "aliases": [
+            "fokker 70",
+            "f70"
+          ],
+          "p": 0.0032
+        },
+        {
+          "id": "vc10",
+          "name": "Vickers VC10",
+          "aliases": [
+            "vc10",
+            "super vc10",
+            "vickers vc10"
+          ],
+          "p": 0.0032
+        },
+        {
+          "id": "bac111",
+          "name": "BAC One-Eleven",
+          "aliases": [
+            "one-eleven",
+            "one eleven",
+            "bac 1-11",
+            "1-11",
+            "bac one eleven",
+            "rombac one-eleven"
+          ],
+          "p": 0.0032
+        },
+        {
+          "id": "tu134",
+          "name": "Tupolev Tu-134",
+          "aliases": [
+            "tu-134",
+            "tu-134a"
+          ],
+          "p": 0.0032
+        },
+        {
+          "id": "mc21",
+          "name": "Yakovlev MC-21",
+          "aliases": [
+            "mc-21",
+            "ms-21",
+            "irkut mc-21",
+            "yakovlev mc-21",
+            "mc-21-300",
+            "mc-21-310"
+          ],
+          "p": 0.0032
+        },
+        {
+          "id": "arj21",
+          "name": "COMAC C909 (ARJ21)",
+          "aliases": [
+            "arj21",
+            "c909",
+            "comac c909",
+            "comac arj21"
+          ],
+          "p": 0.0032
+        },
+        {
+          "id": "trident",
+          "name": "Hawker Siddeley Trident",
+          "aliases": [
+            "trident",
+            "hs121",
+            "dh121",
+            "hawker siddeley trident"
+          ],
+          "p": 0.0021
+        },
+        {
+          "id": "tu144",
+          "name": "Tupolev Tu-144",
+          "aliases": [
+            "tu-144",
+            "concordski",
+            "tu-144d"
+          ],
+          "p": 0.0021
+        },
+        {
+          "id": "il62",
+          "name": "Ilyushin Il-62",
+          "aliases": [
+            "il-62",
+            "il-62m"
+          ],
+          "p": 0.0021
+        },
+        {
+          "id": "tu204",
+          "name": "Tupolev Tu-204",
+          "aliases": [
+            "tu-204",
+            "tu-204sm",
+            "tu-204-100",
+            "tu-204-300",
+            "tu-214"
+          ],
+          "p": 0.0021
+        },
+        {
+          "id": "cv880",
+          "name": "Convair 880",
+          "aliases": [
+            "convair 880",
+            "cv-880",
+            "880"
+          ],
+          "p": 0.0011
+        },
+        {
+          "id": "cv990",
+          "name": "Convair 990 Coronado",
+          "aliases": [
+            "convair 990",
+            "cv-990",
+            "coronado",
+            "990"
+          ],
+          "p": 0.0011
+        },
+        {
+          "id": "mercure",
+          "name": "Dassault Mercure",
+          "aliases": [
+            "mercure",
+            "dassault mercure"
+          ],
+          "p": 0.0011
+        },
+        {
+          "id": "tu104",
+          "name": "Tupolev Tu-104",
+          "aliases": [
+            "tu-104"
+          ],
+          "p": 0.0011
+        },
+        {
+          "id": "yak42",
+          "name": "Yakovlev Yak-42",
+          "aliases": [
+            "yak-42",
+            "yak-42d"
+          ],
+          "p": 0.0011
+        },
+        {
+          "id": "mrj",
+          "name": "Mitsubishi SpaceJet (MRJ)",
+          "aliases": [
+            "spacejet",
+            "mitsubishi spacejet",
+            "mrj",
+            "mitsubishi regional jet",
+            "mrj90",
+            "m90"
+          ],
+          "p": 0.0011
+        },
+        {
+          "id": "tu124",
+          "name": "Tupolev Tu-124",
+          "aliases": [
+            "tu-124"
+          ],
+          "p": 0.0005
+        },
+        {
+          "id": "yak40",
+          "name": "Yakovlev Yak-40",
+          "aliases": [
+            "yak-40"
+          ],
+          "p": 0.0005
+        },
+        {
+          "id": "tu334",
+          "name": "Tupolev Tu-334",
+          "aliases": [
+            "tu-334"
+          ],
+          "p": 0.0005
+        },
+        {
+          "id": "vfw614",
+          "name": "VFW-Fokker 614",
+          "aliases": [
+            "vfw 614",
+            "vfw-fokker 614",
+            "fokker 614"
+          ],
+          "p": 0.0005
+        },
+        {
+          "id": "d328j",
+          "name": "Dornier 328JET",
+          "aliases": [
+            "328jet",
+            "dornier 328jet",
+            "do 328jet",
+            "fairchild dornier 328jet"
+          ],
+          "p": 0.0005
+        },
+        {
+          "id": "an148",
+          "name": "Antonov An-148 / An-158",
+          "aliases": [
+            "an-148",
+            "an-158"
+          ],
+          "p": 0.0005
+        },
+        {
+          "id": "avrojet",
+          "name": "Avro Canada C102 Jetliner",
+          "aliases": [
+            "avro jetliner",
+            "c102",
+            "avro canada jetliner",
+            "avro canada c102"
+          ],
+          "p": 0.0005
+        },
+        {
+          "id": "tu110",
+          "name": "Tupolev Tu-110",
+          "aliases": [
+            "tu-110"
+          ],
+          "p": 0.0005
+        }
+      ],
+      "review": "Families grouped (A320 family, 737 incl. MAX, E-Jet incl. E2, CRJ, ERJ). DC-9, MD-80, MD-90 and 717 kept as separate answers."
+    },
+    {
+      "id": "airliners-twin-widebody",
+      "text": "Name a twin-engine wide-body airliner",
+      "kind": "aircraft",
+      "difficulty": 1,
+      "answers": [
+        {
+          "id": "b777",
+          "name": "Boeing 777",
+          "aliases": [
+            "777",
+            "b777",
+            "triple seven",
+            "777x",
+            "777-9",
+            "777-8",
+            "777-200",
+            "777-200er",
+            "777-200lr",
+            "777-300",
+            "777-300er",
+            "777f"
+          ],
+          "p": 0.25
+        },
+        {
+          "id": "b787",
+          "name": "Boeing 787 Dreamliner",
+          "aliases": [
+            "787",
+            "b787",
+            "dreamliner",
+            "787-8",
+            "787-9",
+            "787-10",
+            "7e7"
+          ],
+          "p": 0.25
+        },
+        {
+          "id": "a330",
+          "name": "Airbus A330",
+          "aliases": [
+            "a330",
+            "a330neo",
+            "a330-200",
+            "a330-300",
+            "a330-800",
+            "a330-900",
+            "a330-200f",
+            "a330 mrtt",
+            "belugaxl",
+            "beluga xl"
+          ],
+          "p": 0.18
+        },
+        {
+          "id": "a350",
+          "name": "Airbus A350",
+          "aliases": [
+            "a350",
+            "a350 xwb",
+            "a350-900",
+            "a350-1000",
+            "a350f"
+          ],
+          "p": 0.15
+        },
+        {
+          "id": "b767",
+          "name": "Boeing 767",
+          "aliases": [
+            "767",
+            "b767",
+            "767-200",
+            "767-300",
+            "767-300er",
+            "767-400er",
+            "767-300f"
+          ],
+          "p": 0.08
+        },
+        {
+          "id": "a300",
+          "name": "Airbus A300",
+          "aliases": [
+            "a300",
+            "a300b2",
+            "a300b4",
+            "a300-600",
+            "a300-600r",
+            "a300-600f",
+            "beluga",
+            "a300-600st"
+          ],
+          "p": 0.06
+        },
+        {
+          "id": "a310",
+          "name": "Airbus A310",
+          "aliases": [
+            "a310",
+            "a310-200",
+            "a310-300"
+          ],
+          "p": 0.03
+        }
+      ],
+      "review": "COMAC C929 excluded (not yet built)."
+    },
+    {
+      "id": "airliners-quadjet",
+      "text": "Name a four-engine jet airliner",
+      "kind": "aircraft",
+      "difficulty": 1,
+      "answers": [
+        {
+          "id": "b747",
+          "name": "Boeing 747",
+          "aliases": [
+            "747",
+            "b747",
+            "jumbo jet",
+            "jumbo",
+            "queen of the skies",
+            "747-400",
+            "747-8",
+            "747sp",
+            "747-200",
+            "747-100",
+            "dreamlifter",
+            "747 lcf"
+          ],
+          "p": 0.3102
+        },
+        {
+          "id": "a380",
+          "name": "Airbus A380",
+          "aliases": [
+            "a380",
+            "a380-800",
+            "superjumbo"
+          ],
+          "p": 0.2585
+        },
+        {
+          "id": "a340",
+          "name": "Airbus A340",
+          "aliases": [
+            "a340",
+            "a340-200",
+            "a340-300",
+            "a340-500",
+            "a340-600"
+          ],
+          "p": 0.1551
+        },
+        {
+          "id": "b707",
+          "name": "Boeing 707",
+          "aliases": [
+            "707",
+            "b707",
+            "367-80",
+            "dash 80",
+            "707-120",
+            "707-320",
+            "707-320b",
+            "707-320c",
+            "707-420"
+          ],
+          "p": 0.0827
+        },
+        {
+          "id": "concorde",
+          "name": "Concorde",
+          "aliases": [
+            "concorde",
+            "aerospatiale-bac concorde",
+            "bac concorde"
+          ],
+          "p": 0.062
+        },
+        {
+          "id": "dc8",
+          "name": "Douglas DC-8",
+          "aliases": [
+            "dc-8",
+            "douglas dc-8",
+            "dc-8-63",
+            "dc-8 super 70",
+            "super 70"
+          ],
+          "p": 0.031
+        },
+        {
+          "id": "comet",
+          "name": "de Havilland Comet",
+          "aliases": [
+            "comet",
+            "dh106",
+            "dh.106",
+            "de havilland comet",
+            "comet 4"
+          ],
+          "p": 0.0207
+        },
+        {
+          "id": "bae146",
+          "name": "BAe 146 / Avro RJ",
+          "aliases": [
+            "bae 146",
+            "146",
+            "avro rj",
+            "rj70",
+            "rj85",
+            "rj100",
+            "avro rj85",
+            "avro rj100",
+            "jumbolino",
+            "british aerospace 146"
+          ],
+          "p": 0.0207
+        },
+        {
+          "id": "vc10",
+          "name": "Vickers VC10",
+          "aliases": [
+            "vc10",
+            "super vc10",
+            "vickers vc10"
+          ],
+          "p": 0.0155
+        },
+        {
+          "id": "il62",
+          "name": "Ilyushin Il-62",
+          "aliases": [
+            "il-62",
+            "il-62m"
+          ],
+          "p": 0.0103
+        },
+        {
+          "id": "tu144",
+          "name": "Tupolev Tu-144",
+          "aliases": [
+            "tu-144",
+            "concordski",
+            "tu-144d"
+          ],
+          "p": 0.0103
+        },
+        {
+          "id": "il86",
+          "name": "Ilyushin Il-86",
+          "aliases": [
+            "il-86"
+          ],
+          "p": 0.0062
+        },
+        {
+          "id": "il96",
+          "name": "Ilyushin Il-96",
+          "aliases": [
+            "il-96",
+            "il-96-300",
+            "il-96-400",
+            "il-96-400m"
+          ],
+          "p": 0.0062
+        },
+        {
+          "id": "cv880",
+          "name": "Convair 880",
+          "aliases": [
+            "convair 880",
+            "cv-880",
+            "880"
+          ],
+          "p": 0.0031
+        },
+        {
+          "id": "cv990",
+          "name": "Convair 990 Coronado",
+          "aliases": [
+            "convair 990",
+            "cv-990",
+            "coronado",
+            "990"
+          ],
+          "p": 0.0031
+        },
+        {
+          "id": "b720",
+          "name": "Boeing 720",
+          "aliases": [
+            "720",
+            "b720",
+            "720b"
+          ],
+          "p": 0.0031
+        },
+        {
+          "id": "avrojet",
+          "name": "Avro Canada C102 Jetliner",
+          "aliases": [
+            "avro jetliner",
+            "c102",
+            "avro canada jetliner",
+            "avro canada c102"
+          ],
+          "p": 0.0005
+        },
+        {
+          "id": "tu110",
+          "name": "Tupolev Tu-110",
+          "aliases": [
+            "tu-110"
+          ],
+          "p": 0.0005
+        }
+      ],
+      "review": "Military/cargo jets (An-124, Il-76, C-5) and the Lockheed JetStar business jet excluded."
+    },
+    {
+      "id": "airliners-trijet",
+      "text": "Name a three-engine jet airliner",
+      "kind": "aircraft",
+      "difficulty": 1,
+      "answers": [
+        {
+          "id": "b727",
+          "name": "Boeing 727",
+          "aliases": [
+            "727",
+            "b727",
+            "727-100",
+            "727-200",
+            "727-200 advanced"
+          ],
+          "p": 0.3
+        },
+        {
+          "id": "dc10",
+          "name": "McDonnell Douglas DC-10",
+          "aliases": [
+            "dc-10",
+            "md-10",
+            "kc-10"
+          ],
+          "p": 0.25
+        },
+        {
+          "id": "l1011",
+          "name": "Lockheed L-1011 TriStar",
+          "aliases": [
+            "l-1011",
+            "tristar",
+            "lockheed tristar",
+            "l-1011 tristar"
+          ],
+          "p": 0.18
+        },
+        {
+          "id": "md11",
+          "name": "McDonnell Douglas MD-11",
+          "aliases": [
+            "md-11"
+          ],
+          "p": 0.15
+        },
+        {
+          "id": "tu154",
+          "name": "Tupolev Tu-154",
+          "aliases": [
+            "tu-154",
+            "tu-154m",
+            "tu-154b"
+          ],
+          "p": 0.06
+        },
+        {
+          "id": "trident",
+          "name": "Hawker Siddeley Trident",
+          "aliases": [
+            "trident",
+            "hs121",
+            "dh121",
+            "hawker siddeley trident"
+          ],
+          "p": 0.03
+        },
+        {
+          "id": "yak40",
+          "name": "Yakovlev Yak-40",
+          "aliases": [
+            "yak-40"
+          ],
+          "p": 0.015
+        },
+        {
+          "id": "yak42",
+          "name": "Yakovlev Yak-42",
+          "aliases": [
+            "yak-42",
+            "yak-42d"
+          ],
+          "p": 0.015
+        }
+      ],
+      "review": "Business trijets (Dassault Falcon 50/900/7X/8X) excluded as not airliners."
+    },
+    {
+      "id": "airliners-jet-maker",
+      "text": "Name a manufacturer of jet airliners",
+      "kind": "manufacturer",
+      "difficulty": 1,
+      "answers": [
+        {
+          "id": "boeing",
+          "name": "Boeing",
+          "aliases": [
+            "boeing",
+            "boeing commercial airplanes"
+          ],
+          "p": 0.3526
+        },
+        {
+          "id": "airbus",
+          "name": "Airbus",
+          "aliases": [
+            "airbus",
+            "airbus industrie"
+          ],
+          "p": 0.3022
+        },
+        {
+          "id": "embraer",
+          "name": "Embraer",
+          "aliases": [
+            "embraer"
+          ],
+          "p": 0.0604
+        },
+        {
+          "id": "bombardier",
+          "name": "Bombardier",
+          "aliases": [
+            "bombardier",
+            "bombardier aerospace"
+          ],
+          "p": 0.0504
+        },
+        {
+          "id": "mdd",
+          "name": "McDonnell Douglas",
+          "aliases": [
+            "mcdonnell douglas",
+            "md"
+          ],
+          "p": 0.0504
+        },
+        {
+          "id": "douglas",
+          "name": "Douglas Aircraft",
+          "aliases": [
+            "douglas",
+            "douglas aircraft company"
+          ],
+          "p": 0.0201
+        },
+        {
+          "id": "lockheed",
+          "name": "Lockheed",
+          "aliases": [
+            "lockheed",
+            "lockheed martin"
+          ],
+          "p": 0.0201
+        },
+        {
+          "id": "comac",
+          "name": "COMAC",
+          "aliases": [
+            "comac",
+            "commercial aircraft corporation of china"
+          ],
+          "p": 0.0201
+        },
+        {
+          "id": "fokker",
+          "name": "Fokker",
+          "aliases": [
+            "fokker"
+          ],
+          "p": 0.0201
+        },
+        {
+          "id": "tupolev",
+          "name": "Tupolev",
+          "aliases": [
+            "tupolev"
+          ],
+          "p": 0.0151
+        },
+        {
+          "id": "ilyushin",
+          "name": "Ilyushin",
+          "aliases": [
+            "ilyushin"
+          ],
+          "p": 0.0101
+        },
+        {
+          "id": "sukhoi",
+          "name": "Sukhoi",
+          "aliases": [
+            "sukhoi",
+            "sukhoi civil aircraft"
+          ],
+          "p": 0.0101
+        },
+        {
+          "id": "dehavilland",
+          "name": "de Havilland",
+          "aliases": [
+            "de havilland",
+            "de havilland aircraft company"
+          ],
+          "p": 0.0101
+        },
+        {
+          "id": "bae",
+          "name": "British Aerospace",
+          "aliases": [
+            "british aerospace",
+            "bae",
+            "bae systems"
+          ],
+          "p": 0.0071
+        },
+        {
+          "id": "yakovlev",
+          "name": "Yakovlev",
+          "aliases": [
+            "yakovlev",
+            "yak"
+          ],
+          "p": 0.006
+        },
+        {
+          "id": "antonov",
+          "name": "Antonov",
+          "aliases": [
+            "antonov"
+          ],
+          "p": 0.006
+        },
+        {
+          "id": "mitsubishi",
+          "name": "Mitsubishi",
+          "aliases": [
+            "mitsubishi",
+            "mitsubishi aircraft",
+            "mitsubishi heavy industries"
+          ],
+          "p": 0.005
+        },
+        {
+          "id": "bac",
+          "name": "British Aircraft Corporation",
+          "aliases": [
+            "bac",
+            "british aircraft corporation"
+          ],
+          "p": 0.004
+        },
+        {
+          "id": "convair",
+          "name": "Convair",
+          "aliases": [
+            "convair"
+          ],
+          "p": 0.004
+        },
+        {
+          "id": "hs",
+          "name": "Hawker Siddeley",
+          "aliases": [
+            "hawker siddeley"
+          ],
+          "p": 0.003
+        },
+        {
+          "id": "vickers",
+          "name": "Vickers",
+          "aliases": [
+            "vickers",
+            "vickers-armstrongs"
+          ],
+          "p": 0.003
+        },
+        {
+          "id": "sud",
+          "name": "Sud Aviation",
+          "aliases": [
+            "sud aviation",
+            "sud-est",
+            "sncase"
+          ],
+          "p": 0.003
+        },
+        {
+          "id": "aerospatiale",
+          "name": "Aerospatiale",
+          "aliases": [
+            "aerospatiale"
+          ],
+          "p": 0.003
+        },
+        {
+          "id": "dassault",
+          "name": "Dassault",
+          "aliases": [
+            "dassault",
+            "dassault aviation"
+          ],
+          "p": 0.003
+        },
+        {
+          "id": "irkut",
+          "name": "Irkut / United Aircraft Corporation",
+          "aliases": [
+            "irkut",
+            "united aircraft corporation",
+            "uac"
+          ],
+          "p": 0.003
+        },
+        {
+          "id": "canadair",
+          "name": "Canadair",
+          "aliases": [
+            "canadair"
+          ],
+          "p": 0.003
+        },
+        {
+          "id": "avro",
+          "name": "Avro",
+          "aliases": [
+            "avro",
+            "avro canada",
+            "avro international aerospace"
+          ],
+          "p": 0.002
+        },
+        {
+          "id": "dornier",
+          "name": "Dornier",
+          "aliases": [
+            "dornier",
+            "fairchild dornier"
+          ],
+          "p": 0.002
+        },
+        {
+          "id": "vfw",
+          "name": "VFW-Fokker",
+          "aliases": [
+            "vfw-fokker",
+            "vfw"
+          ],
+          "p": 0.0005
+        },
+        {
+          "id": "rombac",
+          "name": "Rombac",
+          "aliases": [
+            "rombac"
+          ],
+          "p": 0.0005
+        }
+      ],
+      "review": "Shanghai Aircraft Manufacturing Factory (Y-10, 1980) omitted as too obscure; could be added."
+    },
+    {
+      "id": "airliners-douglas",
+      "text": "Name a Douglas or McDonnell Douglas airliner",
+      "kind": "aircraft",
+      "difficulty": 1,
+      "answers": [
+        {
+          "id": "dc3",
+          "name": "Douglas DC-3",
+          "aliases": [
+            "dc-3",
+            "dakota",
+            "c-47",
+            "skytrain",
+            "gooney bird",
+            "dst",
+            "douglas dc-3"
+          ],
+          "p": 0.2564
+        },
+        {
+          "id": "dc10",
+          "name": "McDonnell Douglas DC-10",
+          "aliases": [
+            "dc-10",
+            "md-10",
+            "kc-10"
+          ],
+          "p": 0.1538
+        },
+        {
+          "id": "dc9",
+          "name": "McDonnell Douglas DC-9",
+          "aliases": [
+            "dc-9",
+            "douglas dc-9",
+            "c-9"
+          ],
+          "p": 0.1026
+        },
+        {
+          "id": "md80",
+          "name": "McDonnell Douglas MD-80",
+          "aliases": [
+            "md-80",
+            "md-81",
+            "md-82",
+            "md-83",
+            "md-87",
+            "md-88",
+            "mad dog",
+            "super 80",
+            "dc-9-80"
+          ],
+          "p": 0.0923
+        },
+        {
+          "id": "md11",
+          "name": "McDonnell Douglas MD-11",
+          "aliases": [
+            "md-11"
+          ],
+          "p": 0.0821
+        },
+        {
+          "id": "dc8",
+          "name": "Douglas DC-8",
+          "aliases": [
+            "dc-8",
+            "douglas dc-8",
+            "dc-8-63",
+            "dc-8 super 70",
+            "super 70"
+          ],
+          "p": 0.0821
+        },
+        {
+          "id": "dc4",
+          "name": "Douglas DC-4",
+          "aliases": [
+            "dc-4",
+            "c-54",
+            "skymaster",
+            "dc-4e"
+          ],
+          "p": 0.0513
+        },
+        {
+          "id": "dc6",
+          "name": "Douglas DC-6",
+          "aliases": [
+            "dc-6",
+            "c-118",
+            "liftmaster"
+          ],
+          "p": 0.0513
+        },
+        {
+          "id": "dc2",
+          "name": "Douglas DC-2",
+          "aliases": [
+            "dc-2"
+          ],
+          "p": 0.0308
+        },
+        {
+          "id": "dc7",
+          "name": "Douglas DC-7",
+          "aliases": [
+            "dc-7",
+            "dc-7c",
+            "seven seas"
+          ],
+          "p": 0.0308
+        },
+        {
+          "id": "md90",
+          "name": "McDonnell Douglas MD-90",
+          "aliases": [
+            "md-90"
+          ],
+          "p": 0.0308
+        },
+        {
+          "id": "b717",
+          "name": "MD-95 (Boeing 717)",
+          "aliases": [
+            "717",
+            "b717",
+            "md-95",
+            "717-200"
+          ],
+          "p": 0.0205
+        },
+        {
+          "id": "dc1",
+          "name": "Douglas DC-1",
+          "aliases": [
+            "dc-1"
+          ],
+          "p": 0.0103
+        },
+        {
+          "id": "dc5",
+          "name": "Douglas DC-5",
+          "aliases": [
+            "dc-5"
+          ],
+          "p": 0.0051
+        }
+      ]
+    },
+    {
+      "id": "airliners-a380-operator",
+      "text": "Name an airline that has flown the Airbus A380",
+      "kind": "airline",
+      "difficulty": 1,
+      "answers": [
+        {
+          "id": "emirates",
+          "name": "Emirates",
+          "aliases": [
+            "emirates",
+            "emirates airline"
+          ],
+          "p": 0.3543
+        },
+        {
+          "id": "sia",
+          "name": "Singapore Airlines",
+          "aliases": [
+            "singapore airlines",
+            "sia",
+            "singapore"
+          ],
+          "p": 0.1215
+        },
+        {
+          "id": "qantas",
+          "name": "Qantas",
+          "aliases": [
+            "qantas"
+          ],
+          "p": 0.1215
+        },
+        {
+          "id": "ba",
+          "name": "British Airways",
+          "aliases": [
+            "british airways",
+            "ba"
+          ],
+          "p": 0.1012
+        },
+        {
+          "id": "lufthansa",
+          "name": "Lufthansa",
+          "aliases": [
+            "lufthansa"
+          ],
+          "p": 0.0607
+        },
+        {
+          "id": "airfrance",
+          "name": "Air France",
+          "aliases": [
+            "air france"
+          ],
+          "p": 0.0405
+        },
+        {
+          "id": "qatar",
+          "name": "Qatar Airways",
+          "aliases": [
+            "qatar airways",
+            "qatar"
+          ],
+          "p": 0.0405
+        },
+        {
+          "id": "etihad",
+          "name": "Etihad Airways",
+          "aliases": [
+            "etihad",
+            "etihad airways"
+          ],
+          "p": 0.0304
+        },
+        {
+          "id": "korean",
+          "name": "Korean Air",
+          "aliases": [
+            "korean air",
+            "korean airlines",
+            "korean"
+          ],
+          "p": 0.0304
+        },
+        {
+          "id": "ana",
+          "name": "All Nippon Airways",
+          "aliases": [
+            "ana",
+            "all nippon airways",
+            "all nippon"
+          ],
+          "p": 0.0202
+        },
+        {
+          "id": "thai",
+          "name": "Thai Airways",
+          "aliases": [
+            "thai airways",
+            "thai",
+            "thai airways international"
+          ],
+          "p": 0.0202
+        },
+        {
+          "id": "malaysia",
+          "name": "Malaysia Airlines",
+          "aliases": [
+            "malaysia airlines",
+            "mas",
+            "malaysia"
+          ],
+          "p": 0.0202
+        },
+        {
+          "id": "asiana",
+          "name": "Asiana Airlines",
+          "aliases": [
+            "asiana",
+            "asiana airlines"
+          ],
+          "p": 0.0152
+        },
+        {
+          "id": "csa",
+          "name": "China Southern Airlines",
+          "aliases": [
+            "china southern",
+            "china southern airlines"
+          ],
+          "p": 0.0152
+        },
+        {
+          "id": "hifly",
+          "name": "Hi Fly",
+          "aliases": [
+            "hi fly",
+            "hifly",
+            "hi fly malta"
+          ],
+          "p": 0.0051
+        },
+        {
+          "id": "global",
+          "name": "Global Airlines",
+          "aliases": [
+            "global airlines"
+          ],
+          "p": 0.003
+        }
+      ],
+      "review": "Includes wet-lessor Hi Fly (2018-20) and UK start-up Global Airlines (A380 service from 2025); please verify Global Airlines. Customers that never operated it (Virgin Atlantic, Air Austral, Skymark, Transaero) excluded."
+    },
+    {
+      "id": "airliners-turboprop",
+      "text": "Name a turboprop airliner",
+      "kind": "aircraft",
+      "difficulty": 1,
+      "answers": [
+        {
+          "id": "atr72",
+          "name": "ATR 72",
+          "aliases": [
+            "atr 72",
+            "atr",
+            "atr 72-200",
+            "atr 72-500",
+            "atr 72-600"
+          ],
+          "p": 0.2375
+        },
+        {
+          "id": "dash8",
+          "name": "De Havilland Canada Dash 8",
+          "aliases": [
+            "dash 8",
+            "dhc-8",
+            "q400",
+            "q300",
+            "q200",
+            "q100",
+            "q series",
+            "dash 8-400",
+            "bombardier q400",
+            "dash 8 q400"
+          ],
+          "p": 0.2375
+        },
+        {
+          "id": "atr42",
+          "name": "ATR 42",
+          "aliases": [
+            "atr 42",
+            "atr 42-300",
+            "atr 42-500",
+            "atr 42-600"
+          ],
+          "p": 0.0792
+        },
+        {
+          "id": "saab340",
+          "name": "Saab 340",
+          "aliases": [
+            "saab 340",
+            "sf340"
+          ],
+          "p": 0.0528
+        },
+        {
+          "id": "twinotter",
+          "name": "DHC-6 Twin Otter",
+          "aliases": [
+            "twin otter",
+            "dhc-6",
+            "viking twin otter"
+          ],
+          "p": 0.0528
+        },
+        {
+          "id": "f27",
+          "name": "Fokker F27 Friendship",
+          "aliases": [
+            "f27",
+            "fokker f27",
+            "f-27",
+            "friendship",
+            "fairchild f-27",
+            "fh-227",
+            "fairchild hiller fh-227"
+          ],
+          "p": 0.0396
+        },
+        {
+          "id": "dash7",
+          "name": "De Havilland Canada Dash 7",
+          "aliases": [
+            "dash 7",
+            "dhc-7"
+          ],
+          "p": 0.0264
+        },
+        {
+          "id": "f50",
+          "name": "Fokker 50",
+          "aliases": [
+            "fokker 50",
+            "f50"
+          ],
+          "p": 0.0264
+        },
+        {
+          "id": "saab2000",
+          "name": "Saab 2000",
+          "aliases": [
+            "saab 2000"
+          ],
+          "p": 0.0198
+        },
+        {
+          "id": "emb120",
+          "name": "Embraer EMB 120 Brasilia",
+          "aliases": [
+            "emb 120",
+            "brasilia"
+          ],
+          "p": 0.0198
+        },
+        {
+          "id": "b1900",
+          "name": "Beechcraft 1900",
+          "aliases": [
+            "beechcraft 1900",
+            "beech 1900",
+            "b1900",
+            "1900d"
+          ],
+          "p": 0.0198
+        },
+        {
+          "id": "js31",
+          "name": "BAe Jetstream 31/32",
+          "aliases": [
+            "jetstream",
+            "jetstream 31",
+            "jetstream 32",
+            "j31",
+            "j32",
+            "handley page jetstream"
+          ],
+          "p": 0.0132
+        },
+        {
+          "id": "an24",
+          "name": "Antonov An-24",
+          "aliases": [
+            "an-24"
+          ],
+          "p": 0.0132
+        },
+        {
+          "id": "viscount",
+          "name": "Vickers Viscount",
+          "aliases": [
+            "viscount",
+            "vickers viscount"
+          ],
+          "p": 0.0132
+        },
+        {
+          "id": "emb110",
+          "name": "Embraer EMB 110 Bandeirante",
+          "aliases": [
+            "emb 110",
+            "bandeirante"
+          ],
+          "p": 0.0106
+        },
+        {
+          "id": "do228",
+          "name": "Dornier 228",
+          "aliases": [
+            "dornier 228",
+            "do 228"
+          ],
+          "p": 0.0106
+        },
+        {
+          "id": "do328",
+          "name": "Dornier 328",
+          "aliases": [
+            "dornier 328",
+            "do 328"
+          ],
+          "p": 0.0079
+        },
+        {
+          "id": "electra",
+          "name": "Lockheed L-188 Electra",
+          "aliases": [
+            "electra",
+            "l-188",
+            "lockheed electra"
+          ],
+          "p": 0.0079
+        },
+        {
+          "id": "js41",
+          "name": "BAe Jetstream 41",
+          "aliases": [
+            "jetstream 41",
+            "j41"
+          ],
+          "p": 0.0053
+        },
+        {
+          "id": "il18",
+          "name": "Ilyushin Il-18",
+          "aliases": [
+            "il-18"
+          ],
+          "p": 0.0066
+        },
+        {
+          "id": "hs748",
+          "name": "Hawker Siddeley HS 748",
+          "aliases": [
+            "hs 748",
+            "avro 748",
+            "bae 748",
+            "andover"
+          ],
+          "p": 0.0066
+        },
+        {
+          "id": "sh360",
+          "name": "Short 360",
+          "aliases": [
+            "shorts 360",
+            "short 360",
+            "sd3-60"
+          ],
+          "p": 0.0066
+        },
+        {
+          "id": "l410",
+          "name": "Let L-410 Turbolet",
+          "aliases": [
+            "l-410",
+            "let 410",
+            "turbolet",
+            "l-410 ng"
+          ],
+          "p": 0.0079
+        },
+        {
+          "id": "metro",
+          "name": "Fairchild Swearingen Metroliner",
+          "aliases": [
+            "metro",
+            "metroliner",
+            "fairchild metro",
+            "metro iii",
+            "metro 23",
+            "swearingen metro",
+            "merlin"
+          ],
+          "p": 0.0079
+        },
+        {
+          "id": "ma60",
+          "name": "Xian MA60",
+          "aliases": [
+            "ma60",
+            "xian ma60",
+            "ma600"
+          ],
+          "p": 0.0053
+        },
+        {
+          "id": "britannia",
+          "name": "Bristol Britannia",
+          "aliases": [
+            "britannia",
+            "bristol britannia",
+            "whispering giant"
+          ],
+          "p": 0.0053
+        },
+        {
+          "id": "atp",
+          "name": "BAe ATP",
+          "aliases": [
+            "bae atp",
+            "atp",
+            "jetstream 61"
+          ],
+          "p": 0.004
+        },
+        {
+          "id": "sh330",
+          "name": "Short 330",
+          "aliases": [
+            "shorts 330",
+            "short 330",
+            "sd3-30"
+          ],
+          "p": 0.004
+        },
+        {
+          "id": "il114",
+          "name": "Ilyushin Il-114",
+          "aliases": [
+            "il-114",
+            "il-114-300",
+            "il-114-100"
+          ],
+          "p": 0.004
+        },
+        {
+          "id": "tu114",
+          "name": "Tupolev Tu-114",
+          "aliases": [
+            "tu-114",
+            "rossiya"
+          ],
+          "p": 0.004
+        },
+        {
+          "id": "ys11",
+          "name": "NAMC YS-11",
+          "aliases": [
+            "ys-11",
+            "namc ys-11"
+          ],
+          "p": 0.004
+        },
+        {
+          "id": "cn235",
+          "name": "CASA/IPTN CN-235",
+          "aliases": [
+            "cn-235",
+            "casa cn-235"
+          ],
+          "p": 0.004
+        },
+        {
+          "id": "c212",
+          "name": "CASA C-212 Aviocar",
+          "aliases": [
+            "c-212",
+            "casa 212",
+            "aviocar"
+          ],
+          "p": 0.004
+        },
+        {
+          "id": "cv580",
+          "name": "Convair 580/600/640",
+          "aliases": [
+            "convair 580",
+            "cv-580",
+            "convair 600",
+            "convair 640",
+            "convair 5800"
+          ],
+          "p": 0.004
+        },
+        {
+          "id": "caravan",
+          "name": "Cessna 208 Caravan",
+          "aliases": [
+            "caravan",
+            "cessna caravan",
+            "grand caravan",
+            "cessna 208",
+            "c208"
+          ],
+          "p": 0.004
+        },
+        {
+          "id": "an26",
+          "name": "Antonov An-26",
+          "aliases": [
+            "an-26"
+          ],
+          "p": 0.0026
+        },
+        {
+          "id": "an140",
+          "name": "Antonov An-140",
+          "aliases": [
+            "an-140"
+          ],
+          "p": 0.0026
+        },
+        {
+          "id": "vanguard",
+          "name": "Vickers Vanguard",
+          "aliases": [
+            "vanguard",
+            "vickers vanguard",
+            "merchantman"
+          ],
+          "p": 0.0026
+        },
+        {
+          "id": "y12",
+          "name": "Harbin Y-12",
+          "aliases": [
+            "y-12",
+            "harbin y-12"
+          ],
+          "p": 0.0026
+        },
+        {
+          "id": "b99",
+          "name": "Beechcraft Model 99",
+          "aliases": [
+            "beech 99",
+            "beechcraft 99",
+            "model 99"
+          ],
+          "p": 0.0026
+        },
+        {
+          "id": "an10",
+          "name": "Antonov An-10",
+          "aliases": [
+            "an-10",
+            "ukraina"
+          ],
+          "p": 0.0013
+        },
+        {
+          "id": "cl44",
+          "name": "Canadair CL-44",
+          "aliases": [
+            "cl-44",
+            "canadair cl-44"
+          ],
+          "p": 0.0013
+        },
+        {
+          "id": "herald",
+          "name": "Handley Page Herald",
+          "aliases": [
+            "herald",
+            "dart herald",
+            "handley page herald"
+          ],
+          "p": 0.0013
+        },
+        {
+          "id": "an28",
+          "name": "Antonov An-28",
+          "aliases": [
+            "an-28",
+            "pzl m28",
+            "m28 skytruck",
+            "skytruck"
+          ],
+          "p": 0.0013
+        },
+        {
+          "id": "y7",
+          "name": "Xian Y-7",
+          "aliases": [
+            "y-7",
+            "xian y-7"
+          ],
+          "p": 0.0013
+        },
+        {
+          "id": "ma700",
+          "name": "Xian MA700",
+          "aliases": [
+            "ma700"
+          ],
+          "p": 0.0007
+        },
+        {
+          "id": "an38",
+          "name": "Antonov An-38",
+          "aliases": [
+            "an-38"
+          ],
+          "p": 0.0007
+        },
+        {
+          "id": "argosy",
+          "name": "Armstrong Whitworth Argosy",
+          "aliases": [
+            "argosy",
+            "aw650",
+            "armstrong whitworth argosy"
+          ],
+          "p": 0.0007
+        },
+        {
+          "id": "n262",
+          "name": "Nord 262",
+          "aliases": [
+            "nord 262",
+            "n 262",
+            "mohawk 298"
+          ],
+          "p": 0.0007
+        },
+        {
+          "id": "g159",
+          "name": "Grumman Gulfstream I",
+          "aliases": [
+            "gulfstream i",
+            "g-159",
+            "gulfstream 1"
+          ],
+          "p": 0.0007
+        },
+        {
+          "id": "skycourier",
+          "name": "Cessna SkyCourier",
+          "aliases": [
+            "skycourier",
+            "cessna 408"
+          ],
+          "p": 0.0007
+        },
+        {
+          "id": "nomad",
+          "name": "GAF Nomad",
+          "aliases": [
+            "nomad",
+            "gaf nomad"
+          ],
+          "p": 0.0005
+        },
+        {
+          "id": "n250",
+          "name": "IPTN N-250",
+          "aliases": [
+            "n-250",
+            "iptn n-250"
+          ],
+          "p": 0.0005
+        },
+        {
+          "id": "l610",
+          "name": "Let L-610",
+          "aliases": [
+            "l-610",
+            "let l-610"
+          ],
+          "p": 0.0005
+        }
+      ],
+      "review": "Families grouped (ATR 42 and ATR 72 separate; Dash 8 incl. Q400). Single-engine Cessna Caravan/SkyCourier accepted as used by commuter airlines. Military transports (C-130, An-12, C-295) and piston Britten-Norman Islander excluded. MA700 first-flight status uncertain."
+    },
+    {
+      "id": "airliners-regional-jet",
+      "text": "Name a regional jet airliner family",
+      "kind": "aircraft",
+      "difficulty": 1,
+      "answers": [
+        {
+          "id": "crj",
+          "name": "Bombardier CRJ",
+          "aliases": [
+            "crj",
+            "canadair regional jet",
+            "bombardier crj",
+            "crj100",
+            "crj200",
+            "crj440",
+            "crj550",
+            "crj700",
+            "crj705",
+            "crj900",
+            "crj1000",
+            "mitsubishi crj"
+          ],
+          "p": 0.2729
+        },
+        {
+          "id": "ejet",
+          "name": "Embraer E-Jet",
+          "aliases": [
+            "e-jet",
+            "e-jets",
+            "e170",
+            "e175",
+            "e190",
+            "e195",
+            "embraer 170",
+            "embraer 175",
+            "embraer 190",
+            "embraer 195"
+          ],
+          "p": 0.2729
+        },
+        {
+          "id": "erj",
+          "name": "Embraer ERJ (135/140/145)",
+          "aliases": [
+            "erj",
+            "erj135",
+            "erj140",
+            "erj145",
+            "emb 145",
+            "e145",
+            "embraer 145",
+            "erj145xr"
+          ],
+          "p": 0.131
+        },
+        {
+          "id": "e2",
+          "name": "Embraer E-Jet E2",
+          "aliases": [
+            "e2",
+            "e-jet e2",
+            "e175-e2",
+            "e190-e2",
+            "e195-e2"
+          ],
+          "p": 0.0655
+        },
+        {
+          "id": "bae146",
+          "name": "BAe 146 / Avro RJ",
+          "aliases": [
+            "bae 146",
+            "146",
+            "avro rj",
+            "rj70",
+            "rj85",
+            "rj100",
+            "avro rj85",
+            "avro rj100",
+            "jumbolino",
+            "british aerospace 146"
+          ],
+          "p": 0.0546
+        },
+        {
+          "id": "ssj",
+          "name": "Sukhoi Superjet 100",
+          "aliases": [
+            "superjet",
+            "superjet 100",
+            "sukhoi superjet",
+            "ssj100",
+            "ssj",
+            "sj-100"
+          ],
+          "p": 0.0437
+        },
+        {
+          "id": "f100",
+          "name": "Fokker 100",
+          "aliases": [
+            "fokker 100",
+            "f100"
+          ],
+          "p": 0.0328
+        },
+        {
+          "id": "arj21",
+          "name": "COMAC C909 (ARJ21)",
+          "aliases": [
+            "arj21",
+            "c909",
+            "comac c909",
+            "comac arj21"
+          ],
+          "p": 0.0328
+        },
+        {
+          "id": "a220",
+          "name": "Airbus A220",
+          "aliases": [
+            "a220",
+            "a220-100",
+            "a220-300",
+            "cseries",
+            "cs100",
+            "cs300",
+            "bombardier cseries"
+          ],
+          "p": 0.0328
+        },
+        {
+          "id": "mrj",
+          "name": "Mitsubishi SpaceJet (MRJ)",
+          "aliases": [
+            "spacejet",
+            "mitsubishi spacejet",
+            "mrj",
+            "mitsubishi regional jet",
+            "mrj90",
+            "m90"
+          ],
+          "p": 0.0218
+        },
+        {
+          "id": "f28",
+          "name": "Fokker F28 Fellowship",
+          "aliases": [
+            "f28",
+            "fokker f28",
+            "fellowship",
+            "f-28"
+          ],
+          "p": 0.0109
+        },
+        {
+          "id": "f70",
+          "name": "Fokker 70",
+          "aliases": [
+            "fokker 70",
+            "f70"
+          ],
+          "p": 0.0109
+        },
+        {
+          "id": "d328j",
+          "name": "Dornier 328JET",
+          "aliases": [
+            "328jet",
+            "dornier 328jet",
+            "do 328jet",
+            "fairchild dornier 328jet"
+          ],
+          "p": 0.0055
+        },
+        {
+          "id": "yak40",
+          "name": "Yakovlev Yak-40",
+          "aliases": [
+            "yak-40"
+          ],
+          "p": 0.0055
+        },
+        {
+          "id": "an148",
+          "name": "Antonov An-148 / An-158",
+          "aliases": [
+            "an-148",
+            "an-158"
+          ],
+          "p": 0.0055
+        },
+        {
+          "id": "vfw614",
+          "name": "VFW-Fokker 614",
+          "aliases": [
+            "vfw 614",
+            "vfw-fokker 614",
+            "fokker 614"
+          ],
+          "p": 0.0011
+        }
+      ],
+      "review": "A220/CSeries accepted as borderline (Bombardier pitched it against the largest E2s). Fairchild Dornier 728 excluded (never flew)."
+    },
+    {
+      "id": "airliners-engine-maker",
+      "text": "Name a maker of airliner engines",
+      "kind": "manufacturer",
+      "difficulty": 1,
+      "answers": [
+        {
+          "id": "ge",
+          "name": "GE Aerospace",
+          "aliases": [
+            "ge",
+            "general electric",
+            "ge aviation",
+            "ge aerospace"
+          ],
+          "p": 0.2605
+        },
+        {
+          "id": "rr",
+          "name": "Rolls-Royce",
+          "aliases": [
+            "rolls-royce",
+            "rr"
+          ],
+          "p": 0.2605
+        },
+        {
+          "id": "pw",
+          "name": "Pratt & Whitney",
+          "aliases": [
+            "pratt & whitney",
+            "pratt and whitney",
+            "pw",
+            "p&w",
+            "pratt"
+          ],
+          "p": 0.2084
+        },
+        {
+          "id": "cfm",
+          "name": "CFM International",
+          "aliases": [
+            "cfm",
+            "cfm international"
+          ],
+          "p": 0.125
+        },
+        {
+          "id": "safran",
+          "name": "Safran",
+          "aliases": [
+            "safran",
+            "snecma",
+            "safran aircraft engines",
+            "turbomeca",
+            "safran helicopter engines"
+          ],
+          "p": 0.0313
+        },
+        {
+          "id": "iae",
+          "name": "International Aero Engines",
+          "aliases": [
+            "iae",
+            "international aero engines"
+          ],
+          "p": 0.0208
+        },
+        {
+          "id": "pwc",
+          "name": "Pratt & Whitney Canada",
+          "aliases": [
+            "pratt & whitney canada",
+            "pwc",
+            "p&wc"
+          ],
+          "p": 0.0208
+        },
+        {
+          "id": "honeywell",
+          "name": "Honeywell",
+          "aliases": [
+            "honeywell",
+            "alliedsignal",
+            "garrett",
+            "garrett airesearch"
+          ],
+          "p": 0.0208
+        },
+        {
+          "id": "ea",
+          "name": "Engine Alliance",
+          "aliases": [
+            "engine alliance"
+          ],
+          "p": 0.0083
+        },
+        {
+          "id": "mtu",
+          "name": "MTU Aero Engines",
+          "aliases": [
+            "mtu",
+            "mtu aero engines"
+          ],
+          "p": 0.0083
+        },
+        {
+          "id": "allison",
+          "name": "Allison",
+          "aliases": [
+            "allison",
+            "allison engine company"
+          ],
+          "p": 0.0052
+        },
+        {
+          "id": "lycoming",
+          "name": "Lycoming",
+          "aliases": [
+            "lycoming",
+            "textron lycoming",
+            "avco lycoming"
+          ],
+          "p": 0.0052
+        },
+        {
+          "id": "aviadvigatel",
+          "name": "Aviadvigatel (Soloviev / Perm)",
+          "aliases": [
+            "aviadvigatel",
+            "soloviev",
+            "perm motors",
+            "odk-perm"
+          ],
+          "p": 0.0052
+        },
+        {
+          "id": "kuznetsov",
+          "name": "Kuznetsov",
+          "aliases": [
+            "kuznetsov"
+          ],
+          "p": 0.0031
+        },
+        {
+          "id": "progress",
+          "name": "Ivchenko-Progress / Motor Sich",
+          "aliases": [
+            "ivchenko-progress",
+            "ivchenko",
+            "progress",
+            "lotarev",
+            "motor sich"
+          ],
+          "p": 0.0031
+        },
+        {
+          "id": "bristol",
+          "name": "Bristol Siddeley",
+          "aliases": [
+            "bristol siddeley",
+            "bristol",
+            "bristol engine company"
+          ],
+          "p": 0.0031
+        },
+        {
+          "id": "wright",
+          "name": "Wright Aeronautical",
+          "aliases": [
+            "wright",
+            "curtiss-wright",
+            "wright aeronautical"
+          ],
+          "p": 0.0031
+        },
+        {
+          "id": "aecc",
+          "name": "AECC",
+          "aliases": [
+            "aecc",
+            "aero engine corporation of china",
+            "acae"
+          ],
+          "p": 0.0021
+        },
+        {
+          "id": "dhe",
+          "name": "de Havilland Engine Company",
+          "aliases": [
+            "de havilland engines",
+            "de havilland engine company",
+            "de havilland"
+          ],
+          "p": 0.001
+        },
+        {
+          "id": "powerjet",
+          "name": "PowerJet",
+          "aliases": [
+            "powerjet"
+          ],
+          "p": 0.001
+        },
+        {
+          "id": "uec",
+          "name": "United Engine Corporation",
+          "aliases": [
+            "uec",
+            "united engine corporation",
+            "odk"
+          ],
+          "p": 0.001
+        },
+        {
+          "id": "klimov",
+          "name": "Klimov",
+          "aliases": [
+            "klimov"
+          ],
+          "p": 0.001
+        },
+        {
+          "id": "walter",
+          "name": "Walter",
+          "aliases": [
+            "walter",
+            "ge aviation czech"
+          ],
+          "p": 0.0005
+        },
+        {
+          "id": "shvetsov",
+          "name": "Shvetsov",
+          "aliases": [
+            "shvetsov"
+          ],
+          "p": 0.0005
+        }
+      ],
+      "review": "Includes piston/turboprop makers that powered airliners (Wright, Shvetsov, Walter, Klimov). Napier (Eland) omitted."
+    },
+    {
+      "id": "airliners-bizjet-maker",
+      "text": "Name a business jet manufacturer",
+      "kind": "manufacturer",
+      "difficulty": 1,
+      "answers": [
+        {
+          "id": "gulfstream",
+          "name": "Gulfstream",
+          "aliases": [
+            "gulfstream",
+            "gulfstream aerospace"
+          ],
+          "p": 0.2612
+        },
+        {
+          "id": "bombardier",
+          "name": "Bombardier",
+          "aliases": [
+            "bombardier"
+          ],
+          "p": 0.1567
+        },
+        {
+          "id": "cessna",
+          "name": "Cessna",
+          "aliases": [
+            "cessna",
+            "textron aviation",
+            "cessna citation",
+            "citation"
+          ],
+          "p": 0.1567
+        },
+        {
+          "id": "dassault",
+          "name": "Dassault",
+          "aliases": [
+            "dassault",
+            "dassault aviation",
+            "falcon"
+          ],
+          "p": 0.0836
+        },
+        {
+          "id": "learjet",
+          "name": "Learjet",
+          "aliases": [
+            "learjet",
+            "lear jet",
+            "gates learjet"
+          ],
+          "p": 0.0836
+        },
+        {
+          "id": "embraer",
+          "name": "Embraer",
+          "aliases": [
+            "embraer",
+            "embraer executive jets"
+          ],
+          "p": 0.0731
+        },
+        {
+          "id": "honda",
+          "name": "Honda Aircraft",
+          "aliases": [
+            "honda",
+            "honda aircraft",
+            "hondajet",
+            "honda aircraft company"
+          ],
+          "p": 0.0313
+        },
+        {
+          "id": "hawker",
+          "name": "Hawker",
+          "aliases": [
+            "hawker",
+            "hawker beechcraft",
+            "hawker siddeley",
+            "raytheon",
+            "raytheon aircraft"
+          ],
+          "p": 0.0313
+        },
+        {
+          "id": "pilatus",
+          "name": "Pilatus",
+          "aliases": [
+            "pilatus",
+            "pilatus aircraft"
+          ],
+          "p": 0.0209
+        },
+        {
+          "id": "boeing",
+          "name": "Boeing Business Jets",
+          "aliases": [
+            "boeing",
+            "bbj",
+            "boeing business jets"
+          ],
+          "p": 0.0209
+        },
+        {
+          "id": "airbus",
+          "name": "Airbus Corporate Jets",
+          "aliases": [
+            "airbus",
+            "acj",
+            "airbus corporate jets"
+          ],
+          "p": 0.0209
+        },
+        {
+          "id": "beechcraft",
+          "name": "Beechcraft",
+          "aliases": [
+            "beechcraft",
+            "beech"
+          ],
+          "p": 0.0157
+        },
+        {
+          "id": "eclipse",
+          "name": "Eclipse Aviation",
+          "aliases": [
+            "eclipse",
+            "eclipse aviation",
+            "one aviation"
+          ],
+          "p": 0.0104
+        },
+        {
+          "id": "cirrus",
+          "name": "Cirrus",
+          "aliases": [
+            "cirrus",
+            "cirrus aircraft",
+            "vision jet"
+          ],
+          "p": 0.0104
+        },
+        {
+          "id": "iai",
+          "name": "Israel Aircraft Industries",
+          "aliases": [
+            "iai",
+            "israel aircraft industries",
+            "israel aerospace industries"
+          ],
+          "p": 0.0031
+        },
+        {
+          "id": "sabreliner",
+          "name": "North American / Rockwell (Sabreliner)",
+          "aliases": [
+            "north american",
+            "rockwell",
+            "sabreliner",
+            "north american rockwell"
+          ],
+          "p": 0.0031
+        },
+        {
+          "id": "lockheed",
+          "name": "Lockheed (JetStar)",
+          "aliases": [
+            "lockheed",
+            "jetstar"
+          ],
+          "p": 0.0031
+        },
+        {
+          "id": "canadair",
+          "name": "Canadair",
+          "aliases": [
+            "canadair"
+          ],
+          "p": 0.0031
+        },
+        {
+          "id": "dehavilland",
+          "name": "de Havilland",
+          "aliases": [
+            "de havilland"
+          ],
+          "p": 0.0021
+        },
+        {
+          "id": "bae",
+          "name": "British Aerospace",
+          "aliases": [
+            "british aerospace",
+            "bae"
+          ],
+          "p": 0.0021
+        },
+        {
+          "id": "mitsubishi",
+          "name": "Mitsubishi",
+          "aliases": [
+            "mitsubishi"
+          ],
+          "p": 0.0021
+        },
+        {
+          "id": "grumman",
+          "name": "Grumman",
+          "aliases": [
+            "grumman",
+            "grumman american"
+          ],
+          "p": 0.0021
+        },
+        {
+          "id": "syberjet",
+          "name": "SyberJet (Sino Swearingen)",
+          "aliases": [
+            "syberjet",
+            "sino swearingen",
+            "swearingen",
+            "sj30"
+          ],
+          "p": 0.001
+        },
+        {
+          "id": "hfb",
+          "name": "HFB (Hamburger Flugzeugbau)",
+          "aliases": [
+            "hfb",
+            "hamburger flugzeugbau",
+            "hansa jet"
+          ],
+          "p": 0.0005
+        },
+        {
+          "id": "morane",
+          "name": "Morane-Saulnier",
+          "aliases": [
+            "morane-saulnier",
+            "morane saulnier"
+          ],
+          "p": 0.0005
+        },
+        {
+          "id": "sukhoi",
+          "name": "Sukhoi",
+          "aliases": [
+            "sukhoi"
+          ],
+          "p": 0.0005
+        }
+      ]
+    },
+    {
+      "id": "airliners-737-variant",
+      "text": "Name a Boeing 737 variant",
+      "kind": "aircraft",
+      "difficulty": 1,
+      "answers": [
+        {
+          "id": "800",
+          "name": "737-800",
+          "aliases": [
+            "737-800",
+            "b738",
+            "73h",
+            "800",
+            "bbj2",
+            "737-800bcf"
+          ],
+          "p": 0.2339
+        },
+        {
+          "id": "max8",
+          "name": "737 MAX 8",
+          "aliases": [
+            "737 max 8",
+            "max 8",
+            "737-8",
+            "b38m",
+            "737 max 200",
+            "max 200",
+            "737-8-200"
+          ],
+          "p": 0.2924
+        },
+        {
+          "id": "700",
+          "name": "737-700",
+          "aliases": [
+            "737-700",
+            "b737",
+            "73g",
+            "700",
+            "737-700er",
+            "737-700c",
+            "bbj",
+            "c-40"
+          ],
+          "p": 0.0936
+        },
+        {
+          "id": "900",
+          "name": "737-900",
+          "aliases": [
+            "737-900",
+            "737-900er",
+            "b739",
+            "900",
+            "bbj3"
+          ],
+          "p": 0.0702
+        },
+        {
+          "id": "max9",
+          "name": "737 MAX 9",
+          "aliases": [
+            "737 max 9",
+            "max 9",
+            "737-9",
+            "b39m"
+          ],
+          "p": 0.0702
+        },
+        {
+          "id": "max10",
+          "name": "737 MAX 10",
+          "aliases": [
+            "737 max 10",
+            "max 10",
+            "737-10",
+            "b3xm"
+          ],
+          "p": 0.0585
+        },
+        {
+          "id": "max7",
+          "name": "737 MAX 7",
+          "aliases": [
+            "737 max 7",
+            "max 7",
+            "737-7",
+            "b37m"
+          ],
+          "p": 0.0351
+        },
+        {
+          "id": "200",
+          "name": "737-200",
+          "aliases": [
+            "737-200",
+            "b732",
+            "737-200 advanced",
+            "200",
+            "737-200c",
+            "t-43"
+          ],
+          "p": 0.0351
+        },
+        {
+          "id": "300",
+          "name": "737-300",
+          "aliases": [
+            "737-300",
+            "b733",
+            "300"
+          ],
+          "p": 0.0351
+        },
+        {
+          "id": "400",
+          "name": "737-400",
+          "aliases": [
+            "737-400",
+            "b734",
+            "400"
+          ],
+          "p": 0.0234
+        },
+        {
+          "id": "500",
+          "name": "737-500",
+          "aliases": [
+            "737-500",
+            "b735",
+            "500"
+          ],
+          "p": 0.0234
+        },
+        {
+          "id": "600",
+          "name": "737-600",
+          "aliases": [
+            "737-600",
+            "b736",
+            "600"
+          ],
+          "p": 0.0175
+        },
+        {
+          "id": "100",
+          "name": "737-100",
+          "aliases": [
+            "737-100",
+            "b731",
+            "100"
+          ],
+          "p": 0.0117
+        }
+      ]
+    },
+    {
+      "id": "airliners-747-variant",
+      "text": "Name a Boeing 747 variant",
+      "kind": "aircraft",
+      "difficulty": 1,
+      "answers": [
+        {
+          "id": "400",
+          "name": "747-400",
+          "aliases": [
+            "747-400",
+            "747-400er",
+            "747-400f",
+            "747-400m",
+            "747-400d",
+            "747-400bcf",
+            "b744",
+            "400",
+            "cosmic girl"
+          ],
+          "p": 0.3484
+        },
+        {
+          "id": "8",
+          "name": "747-8",
+          "aliases": [
+            "747-8",
+            "747-8i",
+            "747-8f",
+            "747-8 intercontinental",
+            "b748",
+            "vc-25b"
+          ],
+          "p": 0.2904
+        },
+        {
+          "id": "200",
+          "name": "747-200",
+          "aliases": [
+            "747-200",
+            "747-200b",
+            "747-200f",
+            "747-200m",
+            "b742",
+            "vc-25",
+            "vc-25a",
+            "200"
+          ],
+          "p": 0.0929
+        },
+        {
+          "id": "sp",
+          "name": "747SP",
+          "aliases": [
+            "747sp",
+            "special performance",
+            "sofia",
+            "b74s"
+          ],
+          "p": 0.0929
+        },
+        {
+          "id": "lcf",
+          "name": "747 Dreamlifter (LCF)",
+          "aliases": [
+            "dreamlifter",
+            "747 lcf",
+            "747-400lcf",
+            "large cargo freighter"
+          ],
+          "p": 0.0581
+        },
+        {
+          "id": "100",
+          "name": "747-100",
+          "aliases": [
+            "747-100",
+            "747-100b",
+            "747-100f",
+            "b741",
+            "100"
+          ],
+          "p": 0.0465
+        },
+        {
+          "id": "300",
+          "name": "747-300",
+          "aliases": [
+            "747-300",
+            "747-300m",
+            "b743",
+            "300"
+          ],
+          "p": 0.0465
+        },
+        {
+          "id": "sr",
+          "name": "747SR",
+          "aliases": [
+            "747sr",
+            "747-100sr",
+            "747-100bsr",
+            "747sr-46"
+          ],
+          "p": 0.0116
+        },
+        {
+          "id": "sca",
+          "name": "Shuttle Carrier Aircraft",
+          "aliases": [
+            "shuttle carrier aircraft",
+            "sca",
+            "nasa 905"
+          ],
+          "p": 0.0058
+        },
+        {
+          "id": "e4",
+          "name": "E-4 Nightwatch",
+          "aliases": [
+            "e-4",
+            "e-4b",
+            "nightwatch",
+            "doomsday plane"
+          ],
+          "p": 0.0058
+        },
+        {
+          "id": "yal1",
+          "name": "YAL-1 Airborne Laser",
+          "aliases": [
+            "yal-1",
+            "airborne laser"
+          ],
+          "p": 0.0012
+        }
+      ],
+      "review": "Military/NASA derivatives (E-4, YAL-1, SCA, VC-25) accepted as 747 variants."
+    },
+    {
+      "id": "airliners-777-variant",
+      "text": "Name a Boeing 777 variant",
+      "kind": "aircraft",
+      "difficulty": 1,
+      "answers": [
+        {
+          "id": "300er",
+          "name": "777-300ER",
+          "aliases": [
+            "777-300er",
+            "b77w",
+            "77w",
+            "300er"
+          ],
+          "p": 0.3191
+        },
+        {
+          "id": "9",
+          "name": "777-9",
+          "aliases": [
+            "777-9",
+            "777x-9",
+            "777-9x",
+            "b779",
+            "777x"
+          ],
+          "p": 0.1596
+        },
+        {
+          "id": "200er",
+          "name": "777-200ER",
+          "aliases": [
+            "777-200er",
+            "777b",
+            "200er",
+            "777-200igw"
+          ],
+          "p": 0.1277
+        },
+        {
+          "id": "200",
+          "name": "777-200",
+          "aliases": [
+            "777-200",
+            "b772",
+            "777a",
+            "200"
+          ],
+          "p": 0.0851
+        },
+        {
+          "id": "f",
+          "name": "777F",
+          "aliases": [
+            "777f",
+            "777 freighter",
+            "777-200f",
+            "777-200lrf"
+          ],
+          "p": 0.0851
+        },
+        {
+          "id": "200lr",
+          "name": "777-200LR",
+          "aliases": [
+            "777-200lr",
+            "worldliner",
+            "200lr",
+            "b77l",
+            "77l"
+          ],
+          "p": 0.0638
+        },
+        {
+          "id": "300",
+          "name": "777-300",
+          "aliases": [
+            "777-300",
+            "b773",
+            "300"
+          ],
+          "p": 0.0638
+        },
+        {
+          "id": "8",
+          "name": "777-8",
+          "aliases": [
+            "777-8",
+            "777x-8",
+            "777-8x",
+            "b778"
+          ],
+          "p": 0.0532
+        },
+        {
+          "id": "8f",
+          "name": "777-8F",
+          "aliases": [
+            "777-8f",
+            "777-8 freighter",
+            "777xf"
+          ],
+          "p": 0.0319
+        },
+        {
+          "id": "sf",
+          "name": "777-300ER Special Freighter",
+          "aliases": [
+            "777-300ersf",
+            "777-300er sf",
+            "777-300er special freighter",
+            "777-300er p2f",
+            "777-300erf"
+          ],
+          "p": 0.0106
+        }
+      ]
+    },
+    {
+      "id": "airliners-embraer-airliner",
+      "text": "Name an Embraer airliner model",
+      "kind": "aircraft",
+      "difficulty": 1,
+      "answers": [
+        {
+          "id": "e190",
+          "name": "Embraer E190",
+          "aliases": [
+            "e190",
+            "embraer 190",
+            "emb 190",
+            "erj 190",
+            "e-jet",
+            "ejet"
+          ],
+          "p": 0.2039
+        },
+        {
+          "id": "e175",
+          "name": "Embraer E175",
+          "aliases": [
+            "e175",
+            "embraer 175",
+            "emb 175",
+            "erj 175",
+            "e175-e1"
+          ],
+          "p": 0.1529
+        },
+        {
+          "id": "e195",
+          "name": "Embraer E195",
+          "aliases": [
+            "e195",
+            "embraer 195",
+            "emb 195",
+            "erj 195"
+          ],
+          "p": 0.1223
+        },
+        {
+          "id": "erj145",
+          "name": "Embraer ERJ 145",
+          "aliases": [
+            "erj 145",
+            "emb 145",
+            "e145",
+            "erj145xr",
+            "erj145lr",
+            "erj"
+          ],
+          "p": 0.1223
+        },
+        {
+          "id": "e170",
+          "name": "Embraer E170",
+          "aliases": [
+            "e170",
+            "embraer 170",
+            "emb 170",
+            "erj 170"
+          ],
+          "p": 0.0815
+        },
+        {
+          "id": "e195e2",
+          "name": "Embraer E195-E2",
+          "aliases": [
+            "e195-e2",
+            "e195 e2",
+            "e2"
+          ],
+          "p": 0.0815
+        },
+        {
+          "id": "e190e2",
+          "name": "Embraer E190-E2",
+          "aliases": [
+            "e190-e2"
+          ],
+          "p": 0.0612
+        },
+        {
+          "id": "erj135",
+          "name": "Embraer ERJ 135",
+          "aliases": [
+            "erj 135",
+            "emb 135",
+            "e135"
+          ],
+          "p": 0.051
+        },
+        {
+          "id": "emb120",
+          "name": "Embraer EMB 120 Brasilia",
+          "aliases": [
+            "emb 120",
+            "brasilia"
+          ],
+          "p": 0.0408
+        },
+        {
+          "id": "emb110",
+          "name": "Embraer EMB 110 Bandeirante",
+          "aliases": [
+            "emb 110",
+            "bandeirante"
+          ],
+          "p": 0.0306
+        },
+        {
+          "id": "e175e2",
+          "name": "Embraer E175-E2",
+          "aliases": [
+            "e175-e2"
+          ],
+          "p": 0.0306
+        },
+        {
+          "id": "erj140",
+          "name": "Embraer ERJ 140",
+          "aliases": [
+            "erj 140",
+            "e140"
+          ],
+          "p": 0.0204
+        },
+        {
+          "id": "cba123",
+          "name": "Embraer/FMA CBA 123 Vector",
+          "aliases": [
+            "cba 123",
+            "cba-123 vector",
+            "vector"
+          ],
+          "p": 0.001
+        }
+      ],
+      "review": "CBA 123 Vector (two prototypes, 1990) included. Military C-390 excluded."
+    }
+  ]
+}
