@@ -2,7 +2,11 @@
 
 The daily aviation word game. Seven prompts a day, the same for every pilot. Any valid answer counts, but **rarer answers climb higher**.
 
-Built with SvelteKit (Svelte 5) and Tailwind, deployed on Vercel, with Postgres (Neon) for the shared rarity stats.
+**Play it:** [avillion.vercel.app](https://avillion.vercel.app)
+
+![AVILLION on a phone: the daily flight home screen, a prompt in play, and the flight debrief](docs/screenshots/avillion.jpg)
+
+Built with SvelteKit (Svelte 5) and Tailwind, deployed on Vercel, with Postgres (Neon) for the shared rarity stats. Mobile Lighthouse: 97+ performance and 100 accessibility, with 43 KB of initial JavaScript. Playwright end-to-end tests play a full flight on a phone viewport.
 
 ## Run it
 
