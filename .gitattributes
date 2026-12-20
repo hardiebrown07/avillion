@@ -1,0 +1,3 @@
+# Keep GitHub's language stats about the app, not the reports and design references.
+lighthouse/** linguist-generated
+design/** linguist-documentation
